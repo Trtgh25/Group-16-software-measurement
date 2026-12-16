@@ -11,6 +11,8 @@ testWholeFloat (ar682.test.whitebox.branchBased.testAgeBranches.ageBranchTests.t
 testYoungDriver (ar682.test.whitebox.branchBased.testAgeBranches.ageBranchTests.testYoungDriver) ... ok
 
 ----------------------------------------------------------------------
-Ran 11 tests in 0.001s
+Ran 11 tests in 0.002s
 
 OK
+
+Exit code: 0 (PASS)

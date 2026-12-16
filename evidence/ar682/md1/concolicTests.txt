@@ -10,6 +10,8 @@ testC09FlipBool (ar682.test.whitebox.concolic.testAgeConcolic.ageConcolicTests.t
 testC10FlipNotNone (ar682.test.whitebox.concolic.testAgeConcolic.ageConcolicTests.testC10FlipNotNone) ... ok
 
 ----------------------------------------------------------------------
-Ran 10 tests in 0.001s
+Ran 10 tests in 0.002s
 
 OK
+
+Exit code: 0 (PASS)
