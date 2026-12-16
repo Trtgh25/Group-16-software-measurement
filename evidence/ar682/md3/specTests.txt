@@ -1,0 +1,13 @@
+testAgeBoundary (ar682.test.blackbox.specBased.testYearsHeldSpec.yearsHeldSpecTests.testAgeBoundary) ... ok
+testImpossibleDates (ar682.test.blackbox.specBased.testYearsHeldSpec.yearsHeldSpecTests.testImpossibleDates) ... ok
+testInvalidInputs (ar682.test.blackbox.specBased.testYearsHeldSpec.yearsHeldSpecTests.testInvalidInputs) ... ok
+testMissingIssueDate (ar682.test.blackbox.specBased.testYearsHeldSpec.yearsHeldSpecTests.testMissingIssueDate) ... ok
+testOlderDriverPartitions (ar682.test.blackbox.specBased.testYearsHeldSpec.yearsHeldSpecTests.testOlderDriverPartitions) ... ok
+testSpecialVehicle (ar682.test.blackbox.specBased.testYearsHeldSpec.yearsHeldSpecTests.testSpecialVehicle) ... ok
+testYoungDriverBoundary (ar682.test.blackbox.specBased.testYearsHeldSpec.yearsHeldSpecTests.testYoungDriverBoundary) ... ok
+testYoungDriverPartitions (ar682.test.blackbox.specBased.testYearsHeldSpec.yearsHeldSpecTests.testYoungDriverPartitions) ... ok
+
+----------------------------------------------------------------------
+Ran 8 tests in 0.001s
+
+OK

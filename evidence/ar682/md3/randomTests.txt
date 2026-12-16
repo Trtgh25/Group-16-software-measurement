@@ -1,0 +1,10 @@
+testRandomFutureIssueDates (ar682.test.blackbox.randomBased.testYearsHeldRandom.yearsHeldRandomTests.testRandomFutureIssueDates) ... ok
+testRandomInvalidInputs (ar682.test.blackbox.randomBased.testYearsHeldRandom.yearsHeldRandomTests.testRandomInvalidInputs) ... ok
+testRandomIssuedBeforeSeventeen (ar682.test.blackbox.randomBased.testYearsHeldRandom.yearsHeldRandomTests.testRandomIssuedBeforeSeventeen) ... ok
+testRandomMissingIssueDates (ar682.test.blackbox.randomBased.testYearsHeldRandom.yearsHeldRandomTests.testRandomMissingIssueDates) ... ok
+testRandomValidDrivers (ar682.test.blackbox.randomBased.testYearsHeldRandom.yearsHeldRandomTests.testRandomValidDrivers) ... ok
+
+----------------------------------------------------------------------
+Ran 5 tests in 0.002s
+
+OK

@@ -1,0 +1,18 @@
+testC01Seed (ar682.test.whitebox.concolic.testYearsHeldConcolic.yearsHeldConcolicTests.testC01Seed) ... ok
+testC02FlipTwoYears (ar682.test.whitebox.concolic.testYearsHeldConcolic.yearsHeldConcolicTests.testC02FlipTwoYears) ... ok
+testC03FlipCategory (ar682.test.whitebox.concolic.testYearsHeldConcolic.yearsHeldConcolicTests.testC03FlipCategory) ... ok
+testC04FlipMinimum (ar682.test.whitebox.concolic.testYearsHeldConcolic.yearsHeldConcolicTests.testC04FlipMinimum) ... ok
+testC05FlipAge25 (ar682.test.whitebox.concolic.testYearsHeldConcolic.yearsHeldConcolicTests.testC05FlipAge25) ... ok
+testC06FlipSeventeen (ar682.test.whitebox.concolic.testYearsHeldConcolic.yearsHeldConcolicTests.testC06FlipSeventeen) ... ok
+testC07FlipFuture (ar682.test.whitebox.concolic.testYearsHeldConcolic.yearsHeldConcolicTests.testC07FlipFuture) ... ok
+testC08FlipIssueDate (ar682.test.whitebox.concolic.testYearsHeldConcolic.yearsHeldConcolicTests.testC08FlipIssueDate) ... ok
+testC09FlipIssueGiven (ar682.test.whitebox.concolic.testYearsHeldConcolic.yearsHeldConcolicTests.testC09FlipIssueGiven) ... ok
+testC10FlipCode (ar682.test.whitebox.concolic.testYearsHeldConcolic.yearsHeldConcolicTests.testC10FlipCode) ... ok
+testC11FlipCategoryValid (ar682.test.whitebox.concolic.testYearsHeldConcolic.yearsHeldConcolicTests.testC11FlipCategoryValid) ... ok
+testC12FlipToday (ar682.test.whitebox.concolic.testYearsHeldConcolic.yearsHeldConcolicTests.testC12FlipToday) ... ok
+testC13FlipAge (ar682.test.whitebox.concolic.testYearsHeldConcolic.yearsHeldConcolicTests.testC13FlipAge) ... ok
+
+----------------------------------------------------------------------
+Ran 13 tests in 0.001s
+
+OK

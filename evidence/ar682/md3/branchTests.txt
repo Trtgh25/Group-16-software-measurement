@@ -1,0 +1,18 @@
+testAllCars (ar682.test.whitebox.branchBased.testYearsHeldBranches.yearsHeldBranchTests.testAllCars) ... ok
+testBadCategory (ar682.test.whitebox.branchBased.testYearsHeldBranches.yearsHeldBranchTests.testBadCategory) ... ok
+testBoolAge (ar682.test.whitebox.branchBased.testYearsHeldBranches.yearsHeldBranchTests.testBoolAge) ... ok
+testFutureIssue (ar682.test.whitebox.branchBased.testYearsHeldBranches.yearsHeldBranchTests.testFutureIssue) ... ok
+testIssueNotDate (ar682.test.whitebox.branchBased.testYearsHeldBranches.yearsHeldBranchTests.testIssueNotDate) ... ok
+testIssuedTooYoung (ar682.test.whitebox.branchBased.testYearsHeldBranches.yearsHeldBranchTests.testIssuedTooYoung) ... ok
+testNoIssueNoCode (ar682.test.whitebox.branchBased.testYearsHeldBranches.yearsHeldBranchTests.testNoIssueNoCode) ... ok
+testNoIssueWithCode (ar682.test.whitebox.branchBased.testYearsHeldBranches.yearsHeldBranchTests.testNoIssueWithCode) ... ok
+testNoToday (ar682.test.whitebox.branchBased.testYearsHeldBranches.yearsHeldBranchTests.testNoToday) ... ok
+testNormalUnderTwoYears (ar682.test.whitebox.branchBased.testYearsHeldBranches.yearsHeldBranchTests.testNormalUnderTwoYears) ... ok
+testNotLongEnough (ar682.test.whitebox.branchBased.testYearsHeldBranches.yearsHeldBranchTests.testNotLongEnough) ... ok
+testSpecialUnderTwoYears (ar682.test.whitebox.branchBased.testYearsHeldBranches.yearsHeldBranchTests.testSpecialUnderTwoYears) ... ok
+testTextAge (ar682.test.whitebox.branchBased.testYearsHeldBranches.yearsHeldBranchTests.testTextAge) ... ok
+
+----------------------------------------------------------------------
+Ran 13 tests in 0.001s
+
+OK
