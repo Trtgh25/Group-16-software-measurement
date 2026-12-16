@@ -1,0 +1,17 @@
+testC01Seed (ar682.test.whitebox.concolic.testAgeConcolic.ageConcolicTests.testC01Seed) ... ok
+testC02FlipOver29 (ar682.test.whitebox.concolic.testAgeConcolic.ageConcolicTests.testC02FlipOver29) ... ok
+testC03FlipOver24 (ar682.test.whitebox.concolic.testAgeConcolic.ageConcolicTests.testC03FlipOver24) ... ok
+testC04FlipAtLeast21 (ar682.test.whitebox.concolic.testAgeConcolic.ageConcolicTests.testC04FlipAtLeast21) ... ok
+testC05FlipAtMost100 (ar682.test.whitebox.concolic.testAgeConcolic.ageConcolicTests.testC05FlipAtMost100) ... ok
+testC06FlipNonNegative (ar682.test.whitebox.concolic.testAgeConcolic.ageConcolicTests.testC06FlipNonNegative) ... ok
+testC07FlipWholeNumber (ar682.test.whitebox.concolic.testAgeConcolic.ageConcolicTests.testC07FlipWholeNumber) ... ok
+testC08FlipIsNumber (ar682.test.whitebox.concolic.testAgeConcolic.ageConcolicTests.testC08FlipIsNumber) ... ok
+testC09FlipBool (ar682.test.whitebox.concolic.testAgeConcolic.ageConcolicTests.testC09FlipBool) ... ok
+testC10FlipNotNone (ar682.test.whitebox.concolic.testAgeConcolic.ageConcolicTests.testC10FlipNotNone) ... ok
+
+----------------------------------------------------------------------
+Ran 10 tests in 0.002s
+
+OK
+
+Exit code: 0 (PASS)

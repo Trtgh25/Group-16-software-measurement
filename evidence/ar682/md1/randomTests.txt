@@ -1,0 +1,11 @@
+testRandomNonWholeAges (ar682.test.blackbox.randomBased.testAgeRandom.ageRandomTests.testRandomNonWholeAges) ... ok
+testRandomOutOfRangeAges (ar682.test.blackbox.randomBased.testAgeRandom.ageRandomTests.testRandomOutOfRangeAges) ... ok
+testRandomValidAges (ar682.test.blackbox.randomBased.testAgeRandom.ageRandomTests.testRandomValidAges) ... ok
+testRandomWrongTypes (ar682.test.blackbox.randomBased.testAgeRandom.ageRandomTests.testRandomWrongTypes) ... ok
+
+----------------------------------------------------------------------
+Ran 4 tests in 0.004s
+
+OK
+
+Exit code: 0 (PASS)
