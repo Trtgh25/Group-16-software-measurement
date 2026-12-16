@@ -48,6 +48,10 @@ class BookingManager:
         if not valid:
             return message
 
+        # Check for booking clashes
+        if self.check_booking_clash(vehicle_id, start_time, end_time):
+            return "Vehicle is already booked for this period"
+
         # Generate a booking ID
         booking_id = str(uuid4())
 
@@ -109,8 +113,24 @@ class BookingManager:
         return True, "Valid booking period"
 
     # BK3
-    def check_booking_clash(self, member_id, vehicle_id, start_time, end_time):
-        pass
+    def check_booking_clash(self, vehicle_id, start_time, end_time):
+
+        # Check existing bookings
+        for booking in self.bookings.values():
+
+            # Ignore bookings for other vehicles
+            if booking["vehicle_id"] != vehicle_id:
+                continue
+
+            # Ignore cancelled and completed bookings
+            if booking["status"] in ("cancelled", "completed"):
+                continue
+
+            # Check for overlapping booking times
+            if start_time < booking["end_time"] and end_time > booking["start_time"]:
+                return True
+
+        return False
 
     # BK4
     def view_booking_history(self, member_id, filters=None):
