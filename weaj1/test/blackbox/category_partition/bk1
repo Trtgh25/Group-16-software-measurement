@@ -1,0 +1,21 @@
+Member:
+  Eligible.
+  Missing.[error]
+  Unknown.[error]
+  Ineligible.[error]
+Vehicle:
+  Available.
+  Missing.[error]
+  Unknown.[error]
+  Unavailable.[error]
+Start:
+  Future.
+  Missing.[error]
+  Malformed.[error]
+  Past.[error]
+End:
+  After start.
+  Missing.[error]
+  Malformed.[error]
+  Before start.[error]
+  Equal to start.[error]
