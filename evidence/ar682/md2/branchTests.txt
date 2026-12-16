@@ -1,0 +1,25 @@
+testApproved (ar682.test.whitebox.branchBased.testLicenceBranches.licenceBranchTests.testApproved) ... ok
+testAutoOnlyAutomatic (ar682.test.whitebox.branchBased.testLicenceBranches.licenceBranchTests.testAutoOnlyAutomatic) ... ok
+testAutoOnlyManual (ar682.test.whitebox.branchBased.testLicenceBranches.licenceBranchTests.testAutoOnlyManual) ... ok
+testAutoOnlyNotBoolean (ar682.test.whitebox.branchBased.testLicenceBranches.licenceBranchTests.testAutoOnlyNotBoolean) ... ok
+testDateTimeNotADate (ar682.test.whitebox.branchBased.testLicenceBranches.licenceBranchTests.testDateTimeNotADate) ... ok
+testDobMismatch (ar682.test.whitebox.branchBased.testLicenceBranches.licenceBranchTests.testDobMismatch) ... ok
+testEndBeforeStart (ar682.test.whitebox.branchBased.testLicenceBranches.licenceBranchTests.testEndBeforeStart) ... ok
+testExpiresTooSoon (ar682.test.whitebox.branchBased.testLicenceBranches.licenceBranchTests.testExpiresTooSoon) ... ok
+testMissing (ar682.test.whitebox.branchBased.testLicenceBranches.licenceBranchTests.testMissing) ... ok
+testNameBlank (ar682.test.whitebox.branchBased.testLicenceBranches.licenceBranchTests.testNameBlank) ... ok
+testNameMismatch (ar682.test.whitebox.branchBased.testLicenceBranches.licenceBranchTests.testNameMismatch) ... ok
+testNameNotText (ar682.test.whitebox.branchBased.testLicenceBranches.licenceBranchTests.testNameNotText) ... ok
+testNoPhysical (ar682.test.whitebox.branchBased.testLicenceBranches.licenceBranchTests.testNoPhysical) ... ok
+testNotADate (ar682.test.whitebox.branchBased.testLicenceBranches.licenceBranchTests.testNotADate) ... ok
+testPhysicalNotBoolean (ar682.test.whitebox.branchBased.testLicenceBranches.licenceBranchTests.testPhysicalNotBoolean) ... ok
+testProvisional (ar682.test.whitebox.branchBased.testLicenceBranches.licenceBranchTests.testProvisional) ... ok
+testUnknownTransmission (ar682.test.whitebox.branchBased.testLicenceBranches.licenceBranchTests.testUnknownTransmission) ... ok
+testUnknownType (ar682.test.whitebox.branchBased.testLicenceBranches.licenceBranchTests.testUnknownType) ... ok
+
+----------------------------------------------------------------------
+Ran 18 tests in 0.002s
+
+OK
+
+Exit code: 0 (PASS)
