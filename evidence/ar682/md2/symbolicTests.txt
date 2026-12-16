@@ -1,18 +1,22 @@
-testP10Expired (ar682.test.whitebox.symbolic.testLicenceSymbolic.licenceSymbolicTests.testP10Expired) ... ok
-testP11AutoOnlyManual (ar682.test.whitebox.symbolic.testLicenceSymbolic.licenceSymbolicTests.testP11AutoOnlyManual) ... ok
-testP12AutoOnlyAutomatic (ar682.test.whitebox.symbolic.testLicenceSymbolic.licenceSymbolicTests.testP12AutoOnlyAutomatic) ... ok
-testP13Approved (ar682.test.whitebox.symbolic.testLicenceSymbolic.licenceSymbolicTests.testP13Approved) ... ok
+testP10DobMismatch (ar682.test.whitebox.symbolic.testLicenceSymbolic.licenceSymbolicTests.testP10DobMismatch) ... ok
+testP11NotPhysical (ar682.test.whitebox.symbolic.testLicenceSymbolic.licenceSymbolicTests.testP11NotPhysical) ... ok
+testP12Expired (ar682.test.whitebox.symbolic.testLicenceSymbolic.licenceSymbolicTests.testP12Expired) ... ok
+testP13AutoOnlyManual (ar682.test.whitebox.symbolic.testLicenceSymbolic.licenceSymbolicTests.testP13AutoOnlyManual) ... ok
+testP14AutoOnlyAutomatic (ar682.test.whitebox.symbolic.testLicenceSymbolic.licenceSymbolicTests.testP14AutoOnlyAutomatic) ... ok
+testP15Approved (ar682.test.whitebox.symbolic.testLicenceSymbolic.licenceSymbolicTests.testP15Approved) ... ok
 testP1Missing (ar682.test.whitebox.symbolic.testLicenceSymbolic.licenceSymbolicTests.testP1Missing) ... ok
 testP2NotDate (ar682.test.whitebox.symbolic.testLicenceSymbolic.licenceSymbolicTests.testP2NotDate) ... ok
-testP3EndBeforeStart (ar682.test.whitebox.symbolic.testLicenceSymbolic.licenceSymbolicTests.testP3EndBeforeStart) ... ok
-testP4BadTransmission (ar682.test.whitebox.symbolic.testLicenceSymbolic.licenceSymbolicTests.testP4BadTransmission) ... ok
-testP5Provisional (ar682.test.whitebox.symbolic.testLicenceSymbolic.licenceSymbolicTests.testP5Provisional) ... ok
-testP6UnknownType (ar682.test.whitebox.symbolic.testLicenceSymbolic.licenceSymbolicTests.testP6UnknownType) ... ok
-testP7NameMismatch (ar682.test.whitebox.symbolic.testLicenceSymbolic.licenceSymbolicTests.testP7NameMismatch) ... ok
-testP8DobMismatch (ar682.test.whitebox.symbolic.testLicenceSymbolic.licenceSymbolicTests.testP8DobMismatch) ... ok
-testP9NotPhysical (ar682.test.whitebox.symbolic.testLicenceSymbolic.licenceSymbolicTests.testP9NotPhysical) ... ok
+testP3NotBoolean (ar682.test.whitebox.symbolic.testLicenceSymbolic.licenceSymbolicTests.testP3NotBoolean) ... ok
+testP4BadName (ar682.test.whitebox.symbolic.testLicenceSymbolic.licenceSymbolicTests.testP4BadName) ... ok
+testP5EndBeforeStart (ar682.test.whitebox.symbolic.testLicenceSymbolic.licenceSymbolicTests.testP5EndBeforeStart) ... ok
+testP6BadTransmission (ar682.test.whitebox.symbolic.testLicenceSymbolic.licenceSymbolicTests.testP6BadTransmission) ... ok
+testP7Provisional (ar682.test.whitebox.symbolic.testLicenceSymbolic.licenceSymbolicTests.testP7Provisional) ... ok
+testP8UnknownType (ar682.test.whitebox.symbolic.testLicenceSymbolic.licenceSymbolicTests.testP8UnknownType) ... ok
+testP9NameMismatch (ar682.test.whitebox.symbolic.testLicenceSymbolic.licenceSymbolicTests.testP9NameMismatch) ... ok
 
 ----------------------------------------------------------------------
-Ran 13 tests in 0.001s
+Ran 15 tests in 0.002s
 
 OK
+
+Exit code: 0 (PASS)

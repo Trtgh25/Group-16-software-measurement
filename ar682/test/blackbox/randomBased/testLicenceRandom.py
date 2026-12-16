@@ -3,7 +3,7 @@
 
 import random
 import unittest
-from datetime import date, timedelta
+from datetime import date, datetime, timedelta
 
 from drivers.licence import checkLicenceValidity
 
@@ -97,9 +97,14 @@ class licenceRandomTests(unittest.TestCase):
             {"licenceType": "learner"},
             {"carTransmission": "electric"},
             {"expiryDate": "2030-01-01"},
+            {"rentalEnd": datetime(2026, 6, 1, 9, 0)},
+            {"autoOnly": "false"},
+            {"bringsPhysical": 0},
+            {"nameOnLicence": 12345},
+            {"accountName": "   "},
         ]
 
-        for sample in range(30):
+        for sample in range(60):
             details = self.randomDetails()
             details.update(self.rng.choice(changes))
 

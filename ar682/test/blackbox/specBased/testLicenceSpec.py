@@ -2,7 +2,7 @@
 # Techniques: equivalence partitioning and boundary value analysis
 
 import unittest
-from datetime import date, timedelta
+from datetime import date, datetime, timedelta
 
 from drivers.licence import checkLicenceValidity
 
@@ -142,6 +142,41 @@ class licenceSpecTests(unittest.TestCase):
     # Invalid partition: dates given as text
     def testDatesAsText(self):
         result = checkLicenceValidity(**validLicence(expiryDate="2030-01-01"))
+        self.assertEqual(result["result"], "invalid")
+
+    # Invalid partition: date and time given instead of a date
+    def testDateTimeInputs(self):
+        for field in ("dobOnLicence", "expiryDate", "rentalStart", "rentalEnd"):
+            with self.subTest(field=field):
+                value = datetime(2026, 12, 21, 10, 30)
+                result = checkLicenceValidity(**validLicence(**{field: value}))
+                self.assertEqual(result["result"], "invalid")
+
+    # Invalid partition: yes/no answers given as text or numbers
+    def testYesNoAnswersMustBeTrueOrFalse(self):
+        for field in ("autoOnly", "bringsPhysical"):
+            for value in ("false", "true", 0, 1):
+                with self.subTest(field=field, value=value):
+                    result = checkLicenceValidity(
+                        **validLicence(**{field: value})
+                    )
+                    self.assertEqual(result["result"], "invalid")
+
+    # Invalid partition: names that are numbers, empty or only spaces
+    def testNamesMustBeText(self):
+        for field in ("nameOnLicence", "accountName"):
+            for value in (123, "", "   "):
+                with self.subTest(field=field, value=value):
+                    result = checkLicenceValidity(
+                        **validLicence(**{field: value})
+                    )
+                    self.assertEqual(result["result"], "invalid")
+
+    # Blank names on both sides must not count as a match
+    def testBothNamesBlank(self):
+        result = checkLicenceValidity(
+            **validLicence(nameOnLicence="", accountName="")
+        )
         self.assertEqual(result["result"], "invalid")
 
 

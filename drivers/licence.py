@@ -14,8 +14,17 @@ def checkLicenceValidity(licenceType, autoOnly, carTransmission, nameOnLicence,
 
     dates = (dobOnLicence, accountDob, expiryDate, rentalStart, rentalEnd)
 
-    if not all(isinstance(value, date) for value in dates):
+    if not all(type(value) is date for value in dates):
         return {"result": "invalid", "reason": "Dates must be real dates."}
+
+    if not isinstance(autoOnly, bool) or not isinstance(bringsPhysical, bool):
+        return {"result": "invalid",
+                "reason": "Automatic only and physical licence must be yes or no."}
+
+    names = (nameOnLicence, accountName)
+
+    if not all(isinstance(name, str) and name.strip() for name in names):
+        return {"result": "invalid", "reason": "Names must be filled in as text."}
 
     if rentalEnd < rentalStart:
         return {"result": "invalid",

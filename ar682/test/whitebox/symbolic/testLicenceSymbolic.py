@@ -5,7 +5,7 @@
 # symbolic execution tree, with its path condition written above it.
 
 import unittest
-from datetime import date
+from datetime import date, datetime
 
 from drivers.licence import checkLicenceValidity
 
@@ -37,66 +37,80 @@ class licenceSymbolicTests(unittest.TestCase):
     def testP1Missing(self):
         self.assertEqual(self.result(licenceType=None)["result"], "invalid")
 
-    # Path 2: none missing AND some date input is not a date
+    # Path 2: none missing AND some date input is not exactly a date
     def testP2NotDate(self):
         self.assertEqual(self.result(accountDob="2000-05-01")["result"], "invalid")
+        self.assertEqual(
+            self.result(rentalStart=datetime(2026, 12, 20, 8, 0))["result"],
+            "invalid",
+        )
 
-    # Path 3: dates valid AND F < S
-    def testP3EndBeforeStart(self):
+    # Path 3: dates valid AND (A not a bool OR P not a bool)
+    def testP3NotBoolean(self):
+        self.assertEqual(self.result(autoOnly="false")["result"], "invalid")
+        self.assertEqual(self.result(bringsPhysical=1)["result"], "invalid")
+
+    # Path 4: A, P bools AND (N or M not text, or blank)
+    def testP4BadName(self):
+        self.assertEqual(self.result(nameOnLicence=42)["result"], "invalid")
+        self.assertEqual(self.result(accountName=" ")["result"], "invalid")
+
+    # Path 5: N, M non-blank text AND F < S
+    def testP5EndBeforeStart(self):
         self.assertEqual(
             self.result(rentalEnd=date(2026, 12, 1))["result"], "invalid"
         )
 
-    # Path 4: F >= S AND C not in {manual, automatic}
-    def testP4BadTransmission(self):
+    # Path 6: F >= S AND C not in {manual, automatic}
+    def testP6BadTransmission(self):
         self.assertEqual(self.result(carTransmission="x")["result"], "invalid")
 
-    # Path 5: C valid AND T = provisional
-    def testP5Provisional(self):
+    # Path 7: C valid AND T = provisional
+    def testP7Provisional(self):
         self.assertEqual(
             self.result(licenceType="provisional")["result"], "rejected"
         )
 
-    # Path 6: C valid AND T not provisional AND T != full
-    def testP6UnknownType(self):
+    # Path 8: C valid AND T not provisional AND T != full
+    def testP8UnknownType(self):
         self.assertEqual(self.result(licenceType="foreign")["result"], "invalid")
 
-    # Path 7: T = full AND N != M
-    def testP7NameMismatch(self):
+    # Path 9: T = full AND N != M
+    def testP9NameMismatch(self):
         self.assertIn(
             "Name", self.result(accountName="Different")["reason"]
         )
 
-    # Path 8: T = full AND N = M AND D != B
-    def testP8DobMismatch(self):
+    # Path 10: T = full AND N = M AND D != B
+    def testP10DobMismatch(self):
         self.assertIn(
             "Date of birth",
             self.result(dobOnLicence=date(1999, 1, 1))["reason"],
         )
 
-    # Path 9: N = M AND D = B AND P is false
-    def testP9NotPhysical(self):
+    # Path 11: N = M AND D = B AND P is false
+    def testP11NotPhysical(self):
         self.assertIn("physical", self.result(bringsPhysical=False)["reason"])
 
-    # Path 10: P true AND E < F
-    def testP10Expired(self):
+    # Path 12: P true AND E < F
+    def testP12Expired(self):
         self.assertIn(
             "expires", self.result(expiryDate=date(2026, 12, 1))["reason"]
         )
 
-    # Path 11: E >= F AND A true AND C = manual
-    def testP11AutoOnlyManual(self):
+    # Path 13: E >= F AND A true AND C = manual
+    def testP13AutoOnlyManual(self):
         self.assertEqual(self.result(autoOnly=True)["result"], "rejected")
 
-    # Path 12: E >= F AND A true AND C = automatic
-    def testP12AutoOnlyAutomatic(self):
+    # Path 14: E >= F AND A true AND C = automatic
+    def testP14AutoOnlyAutomatic(self):
         self.assertEqual(
             self.result(autoOnly=True, carTransmission="automatic")["result"],
             "automaticCarsOnly",
         )
 
-    # Path 13: E >= F AND A false
-    def testP13Approved(self):
+    # Path 15: E >= F AND A false
+    def testP15Approved(self):
         self.assertEqual(self.result()["result"], "approved")
 
 

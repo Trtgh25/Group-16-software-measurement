@@ -9,10 +9,14 @@ testC08FlipFull (ar682.test.whitebox.concolic.testLicenceConcolic.licenceConcoli
 testC09FlipProvisional (ar682.test.whitebox.concolic.testLicenceConcolic.licenceConcolicTests.testC09FlipProvisional) ... ok
 testC10FlipTransmission (ar682.test.whitebox.concolic.testLicenceConcolic.licenceConcolicTests.testC10FlipTransmission) ... ok
 testC11FlipRentalDates (ar682.test.whitebox.concolic.testLicenceConcolic.licenceConcolicTests.testC11FlipRentalDates) ... ok
-testC12FlipRealDates (ar682.test.whitebox.concolic.testLicenceConcolic.licenceConcolicTests.testC12FlipRealDates) ... ok
-testC13FlipMissing (ar682.test.whitebox.concolic.testLicenceConcolic.licenceConcolicTests.testC13FlipMissing) ... ok
+testC12FlipNamesText (ar682.test.whitebox.concolic.testLicenceConcolic.licenceConcolicTests.testC12FlipNamesText) ... ok
+testC13FlipBooleans (ar682.test.whitebox.concolic.testLicenceConcolic.licenceConcolicTests.testC13FlipBooleans) ... ok
+testC14FlipRealDates (ar682.test.whitebox.concolic.testLicenceConcolic.licenceConcolicTests.testC14FlipRealDates) ... ok
+testC15FlipMissing (ar682.test.whitebox.concolic.testLicenceConcolic.licenceConcolicTests.testC15FlipMissing) ... ok
 
 ----------------------------------------------------------------------
-Ran 13 tests in 0.001s
+Ran 15 tests in 0.001s
 
 OK
+
+Exit code: 0 (PASS)

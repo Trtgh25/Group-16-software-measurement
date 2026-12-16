@@ -3,7 +3,7 @@
 # condition on that path at a time and solve for a new concrete input.
 
 import unittest
-from datetime import date
+from datetime import date, datetime
 
 from drivers.licence import checkLicenceValidity
 
@@ -32,8 +32,9 @@ class licenceConcolicTests(unittest.TestCase):
         return checkLicenceValidity(**validLicence(**changes))
 
     # C01 seed: the valid licence above
-    # Path: none missing, real dates, end >= start, transmission valid,
-    # full, names match, DOB match, physical, expiry >= end, not autoOnly
+    # Path: none missing, real dates, yes/no answers are booleans, names are
+    # text, end >= start, transmission valid, full, names match, DOB match,
+    # physical, expiry >= end, not autoOnly
     def testC01Seed(self):
         self.assertEqual(self.result()["result"], "approved")
 
@@ -91,14 +92,25 @@ class licenceConcolicTests(unittest.TestCase):
             self.result(rentalEnd=date(2026, 12, 19))["reason"],
         )
 
-    # C12 flip "real dates" -> a date given as text
-    def testC12FlipRealDates(self):
+    # C12 flip "names are text" -> blank account name
+    def testC12FlipNamesText(self):
+        self.assertIn("Names", self.result(accountName="")["reason"])
+
+    # C13 flip "yes/no answers are booleans" -> physical given as text
+    def testC13FlipBooleans(self):
         self.assertIn(
-            "real dates", self.result(rentalEnd="2026-12-22")["reason"]
+            "yes or no", self.result(bringsPhysical="false")["reason"]
         )
 
-    # C13 flip "none missing" -> a missing field
-    def testC13FlipMissing(self):
+    # C14 flip "real dates" -> a date and time instead of a date
+    def testC14FlipRealDates(self):
+        self.assertIn(
+            "real dates",
+            self.result(rentalEnd=datetime(2026, 12, 22, 9, 0))["reason"],
+        )
+
+    # C15 flip "none missing" -> a missing field
+    def testC15FlipMissing(self):
         self.assertIn("missing", self.result(bringsPhysical=None)["reason"])
 
 

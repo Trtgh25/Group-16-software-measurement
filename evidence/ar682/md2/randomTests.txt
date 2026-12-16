@@ -5,6 +5,8 @@ testRandomRejectionReasons (ar682.test.blackbox.randomBased.testLicenceRandom.li
 testRandomRentalEndBeforeStart (ar682.test.blackbox.randomBased.testLicenceRandom.licenceRandomTests.testRandomRentalEndBeforeStart) ... ok
 
 ----------------------------------------------------------------------
-Ran 5 tests in 0.002s
+Ran 5 tests in 0.004s
 
 OK
+
+Exit code: 0 (PASS)
