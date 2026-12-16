@@ -1,0 +1,28 @@
+﻿testAboveAllowance (testMileageBranches.mileageBranchTests.testAboveAllowance) ... ok
+testBelowAllowance (testMileageBranches.mileageBranchTests.testBelowAllowance) ... ok
+testCategoryType (testMileageBranches.mileageBranchTests.testCategoryType) ... ok
+testEndBelowStart (testMileageBranches.mileageBranchTests.testEndBelowStart) ... ok
+testEndBool (testMileageBranches.mileageBranchTests.testEndBool) ... ok
+testEndNegative (testMileageBranches.mileageBranchTests.testEndNegative) ... ok
+testEndNonFinite (testMileageBranches.mileageBranchTests.testEndNonFinite) ... ok
+testEndType (testMileageBranches.mileageBranchTests.testEndType) ... ok
+testStartBool (testMileageBranches.mileageBranchTests.testStartBool) ... ok
+testStartNegative (testMileageBranches.mileageBranchTests.testStartNegative) ... ok
+testStartNonFinite (testMileageBranches.mileageBranchTests.testStartNonFinite) ... ok
+testStartType (testMileageBranches.mileageBranchTests.testStartType) ... ok
+testUnknownCategory (testMileageBranches.mileageBranchTests.testUnknownCategory) ... ok
+testDailyCapApplies (testPricingBranches.pricingBranchTests.testDailyCapApplies) ... ok
+testRejectsEndBeforeStart (testPricingBranches.pricingBranchTests.testRejectsEndBeforeStart) ... ok
+testRejectsInvalidEndTime (testPricingBranches.pricingBranchTests.testRejectsInvalidEndTime) ... ok
+testRejectsInvalidStartTime (testPricingBranches.pricingBranchTests.testRejectsInvalidStartTime) ... ok
+testRejectsMixedTimeZones (testPricingBranches.pricingBranchTests.testRejectsMixedTimeZones) ... ok
+testRejectsNonTextCategory (testPricingBranches.pricingBranchTests.testRejectsNonTextCategory) ... ok
+testRejectsShortBooking (testPricingBranches.pricingBranchTests.testRejectsShortBooking) ... ok
+testRejectsUnknownCategory (testPricingBranches.pricingBranchTests.testRejectsUnknownCategory) ... ok
+testValidPartialHourBooking (testPricingBranches.pricingBranchTests.testValidPartialHourBooking) ... ok
+testValidWholeHourBooking (testPricingBranches.pricingBranchTests.testValidWholeHourBooking) ... ok
+System.Management.Automation.RemoteException
+----------------------------------------------------------------------
+Ran 23 tests in 0.004s
+System.Management.Automation.RemoteException
+OK
