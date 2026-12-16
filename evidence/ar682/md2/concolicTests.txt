@@ -1,0 +1,18 @@
+testC01Seed (ar682.test.whitebox.concolic.testLicenceConcolic.licenceConcolicTests.testC01Seed) ... ok
+testC02FlipAutoOnly (ar682.test.whitebox.concolic.testLicenceConcolic.licenceConcolicTests.testC02FlipAutoOnly) ... ok
+testC03FlipManual (ar682.test.whitebox.concolic.testLicenceConcolic.licenceConcolicTests.testC03FlipManual) ... ok
+testC04FlipExpiry (ar682.test.whitebox.concolic.testLicenceConcolic.licenceConcolicTests.testC04FlipExpiry) ... ok
+testC05FlipPhysical (ar682.test.whitebox.concolic.testLicenceConcolic.licenceConcolicTests.testC05FlipPhysical) ... ok
+testC06FlipDob (ar682.test.whitebox.concolic.testLicenceConcolic.licenceConcolicTests.testC06FlipDob) ... ok
+testC07FlipName (ar682.test.whitebox.concolic.testLicenceConcolic.licenceConcolicTests.testC07FlipName) ... ok
+testC08FlipFull (ar682.test.whitebox.concolic.testLicenceConcolic.licenceConcolicTests.testC08FlipFull) ... ok
+testC09FlipProvisional (ar682.test.whitebox.concolic.testLicenceConcolic.licenceConcolicTests.testC09FlipProvisional) ... ok
+testC10FlipTransmission (ar682.test.whitebox.concolic.testLicenceConcolic.licenceConcolicTests.testC10FlipTransmission) ... ok
+testC11FlipRentalDates (ar682.test.whitebox.concolic.testLicenceConcolic.licenceConcolicTests.testC11FlipRentalDates) ... ok
+testC12FlipRealDates (ar682.test.whitebox.concolic.testLicenceConcolic.licenceConcolicTests.testC12FlipRealDates) ... ok
+testC13FlipMissing (ar682.test.whitebox.concolic.testLicenceConcolic.licenceConcolicTests.testC13FlipMissing) ... ok
+
+----------------------------------------------------------------------
+Ran 13 tests in 0.001s
+
+OK

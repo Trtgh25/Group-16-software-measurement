@@ -1,0 +1,18 @@
+testApproved (ar682.test.whitebox.branchBased.testLicenceBranches.licenceBranchTests.testApproved) ... ok
+testAutoOnlyAutomatic (ar682.test.whitebox.branchBased.testLicenceBranches.licenceBranchTests.testAutoOnlyAutomatic) ... ok
+testAutoOnlyManual (ar682.test.whitebox.branchBased.testLicenceBranches.licenceBranchTests.testAutoOnlyManual) ... ok
+testDobMismatch (ar682.test.whitebox.branchBased.testLicenceBranches.licenceBranchTests.testDobMismatch) ... ok
+testEndBeforeStart (ar682.test.whitebox.branchBased.testLicenceBranches.licenceBranchTests.testEndBeforeStart) ... ok
+testExpiresTooSoon (ar682.test.whitebox.branchBased.testLicenceBranches.licenceBranchTests.testExpiresTooSoon) ... ok
+testMissing (ar682.test.whitebox.branchBased.testLicenceBranches.licenceBranchTests.testMissing) ... ok
+testNameMismatch (ar682.test.whitebox.branchBased.testLicenceBranches.licenceBranchTests.testNameMismatch) ... ok
+testNoPhysical (ar682.test.whitebox.branchBased.testLicenceBranches.licenceBranchTests.testNoPhysical) ... ok
+testNotADate (ar682.test.whitebox.branchBased.testLicenceBranches.licenceBranchTests.testNotADate) ... ok
+testProvisional (ar682.test.whitebox.branchBased.testLicenceBranches.licenceBranchTests.testProvisional) ... ok
+testUnknownTransmission (ar682.test.whitebox.branchBased.testLicenceBranches.licenceBranchTests.testUnknownTransmission) ... ok
+testUnknownType (ar682.test.whitebox.branchBased.testLicenceBranches.licenceBranchTests.testUnknownType) ... ok
+
+----------------------------------------------------------------------
+Ran 13 tests in 0.001s
+
+OK

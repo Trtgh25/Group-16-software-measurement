@@ -1,0 +1,17 @@
+testAutomaticOnlyLicence (ar682.test.blackbox.specBased.testLicenceSpec.licenceSpecTests.testAutomaticOnlyLicence) ... ok
+testAutomaticOnlyManualCar (ar682.test.blackbox.specBased.testLicenceSpec.licenceSpecTests.testAutomaticOnlyManualCar) ... ok
+testDatesAsText (ar682.test.blackbox.specBased.testLicenceSpec.licenceSpecTests.testDatesAsText) ... ok
+testDobMismatch (ar682.test.blackbox.specBased.testLicenceSpec.licenceSpecTests.testDobMismatch) ... ok
+testExpiryBoundaries (ar682.test.blackbox.specBased.testLicenceSpec.licenceSpecTests.testExpiryBoundaries) ... ok
+testLicenceTypes (ar682.test.blackbox.specBased.testLicenceSpec.licenceSpecTests.testLicenceTypes) ... ok
+testMissingFields (ar682.test.blackbox.specBased.testLicenceSpec.licenceSpecTests.testMissingFields) ... ok
+testNameMatching (ar682.test.blackbox.specBased.testLicenceSpec.licenceSpecTests.testNameMatching) ... ok
+testPhysicalLicence (ar682.test.blackbox.specBased.testLicenceSpec.licenceSpecTests.testPhysicalLicence) ... ok
+testRentalDateBoundaries (ar682.test.blackbox.specBased.testLicenceSpec.licenceSpecTests.testRentalDateBoundaries) ... ok
+testTransmissions (ar682.test.blackbox.specBased.testLicenceSpec.licenceSpecTests.testTransmissions) ... ok
+testValidFullLicence (ar682.test.blackbox.specBased.testLicenceSpec.licenceSpecTests.testValidFullLicence) ... ok
+
+----------------------------------------------------------------------
+Ran 12 tests in 0.002s
+
+OK
