@@ -10,4 +10,7 @@ class TestBoundary(BookingChecks):
         self.reject("End time must be after start time", end_time=self.at(0))
 
     def test_one_minute(self):
-        self.confirm(end_time=self.at(1))
+        self.reject(
+            "Booking must last at least 30 minutes",
+            end_time=self.at(1)
+        )

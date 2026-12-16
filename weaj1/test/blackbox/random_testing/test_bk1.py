@@ -9,7 +9,7 @@ class TestRandom(BookingChecks):
         for i in range(40):
             # Use disjoint slots so a previous success cannot cause a clash.
             start = 120 * i
-            end = start + rng.randint(1, 90)
+            end = start + rng.randint(30, 90)
             with self.subTest(i=i):
                 request = dict(start_time=self.at(start), end_time=self.at(end))
                 choice = rng.randrange(4)
