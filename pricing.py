@@ -118,3 +118,49 @@ def calcMileageCharge(carCategory, startMileage, endMileage):
         "chargedMiles": chargedMiles,
         "mileageCharge": mileageCharge
     }
+
+def calcMembershipDiscount(membershipLevel, timeCharge):
+    discounts = {
+        "basic": 0,
+        "silver": 5,
+        "gold": 10
+    }
+
+    if not isinstance(membershipLevel, str):
+        raise ValueError("Membership level must be text.")
+
+    membershipLevel = membershipLevel.strip().lower()
+
+    if membershipLevel not in discounts:
+        raise ValueError("Unknown membership level.")
+
+    if isinstance(timeCharge, bool) or not isinstance(timeCharge, (int, float, Decimal)):
+        raise ValueError("Time charge must be a number.")
+
+    timeCharge = Decimal(str(timeCharge))
+
+    if not timeCharge.is_finite():
+        raise ValueError("Time charge must be finite.")
+
+    if timeCharge < 0:
+        raise ValueError("Time charge cannot be negative.")
+
+    timeCharge = timeCharge.quantize(
+        Decimal("0.01"), rounding=ROUND_HALF_UP
+    )
+
+    discountPct = discounts[membershipLevel]
+    discountAmt = timeCharge * discountPct / Decimal("100")
+    discountAmt = discountAmt.quantize(
+        Decimal("0.01"), rounding=ROUND_HALF_UP
+    )
+
+    finalTimeCharge = timeCharge - discountAmt
+
+    return {
+        "membershipLevel": membershipLevel,
+        "timeCharge": timeCharge,
+        "discountPct": discountPct,
+        "discountAmt": discountAmt,
+        "finalTimeCharge": finalTimeCharge
+    }

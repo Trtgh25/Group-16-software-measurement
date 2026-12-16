@@ -1,0 +1,18 @@
+﻿testRandomNegativeCharges (testMembershipRandom.membershipRandomTests.testRandomNegativeCharges) ... ok
+testRandomUnknownMemberships (testMembershipRandom.membershipRandomTests.testRandomUnknownMemberships) ... ok
+testRandomValidCharges (testMembershipRandom.membershipRandomTests.testRandomValidCharges) ... ok
+testRandomWrongTypes (testMembershipRandom.membershipRandomTests.testRandomWrongTypes) ... ok
+testRandomChargedMileage (testMileageRandom.mileageRandomTests.testRandomChargedMileage) ... ok
+testRandomNegativeReadings (testMileageRandom.mileageRandomTests.testRandomNegativeReadings) ... ok
+testRandomReversedReadings (testMileageRandom.mileageRandomTests.testRandomReversedReadings) ... ok
+testRandomUnknownCategories (testMileageRandom.mileageRandomTests.testRandomUnknownCategories) ... ok
+testRandomWithinAllowance (testMileageRandom.mileageRandomTests.testRandomWithinAllowance) ... ok
+testRandomNonPositiveDurations (testPricingRandom.pricingRandomTests.testRandomNonPositiveDurations) ... ok
+testRandomShortBookings (testPricingRandom.pricingRandomTests.testRandomShortBookings) ... ok
+testRandomUnknownCategories (testPricingRandom.pricingRandomTests.testRandomUnknownCategories) ... ok
+testRandomValidPrices (testPricingRandom.pricingRandomTests.testRandomValidPrices) ... ok
+System.Management.Automation.RemoteException
+----------------------------------------------------------------------
+Ran 13 tests in 0.024s
+System.Management.Automation.RemoteException
+OK
