@@ -1,0 +1,108 @@
+
+Test Case 1  		(Key = 1.1.1.)
+   Vehicle        :  Same vehicle
+   Booking status :  Confirmed
+   Booking period :  Overlapping
+
+
+Test Case 2  		(Key = 1.1.2.)
+   Vehicle        :  Same vehicle
+   Booking status :  Confirmed
+   Booking period :  Consecutive
+
+
+Test Case 3  		(Key = 1.1.3.)
+   Vehicle        :  Same vehicle
+   Booking status :  Confirmed
+   Booking period :  Separate
+
+
+Test Case 4  		(Key = 1.2.1.)
+   Vehicle        :  Same vehicle
+   Booking status :  Cancelled
+   Booking period :  Overlapping
+
+
+Test Case 5  		(Key = 1.2.2.)
+   Vehicle        :  Same vehicle
+   Booking status :  Cancelled
+   Booking period :  Consecutive
+
+
+Test Case 6  		(Key = 1.2.3.)
+   Vehicle        :  Same vehicle
+   Booking status :  Cancelled
+   Booking period :  Separate
+
+
+Test Case 7  		(Key = 1.3.1.)
+   Vehicle        :  Same vehicle
+   Booking status :  Completed
+   Booking period :  Overlapping
+
+
+Test Case 8  		(Key = 1.3.2.)
+   Vehicle        :  Same vehicle
+   Booking status :  Completed
+   Booking period :  Consecutive
+
+
+Test Case 9  		(Key = 1.3.3.)
+   Vehicle        :  Same vehicle
+   Booking status :  Completed
+   Booking period :  Separate
+
+
+Test Case 10 		(Key = 2.1.1.)
+   Vehicle        :  Different vehicle
+   Booking status :  Confirmed
+   Booking period :  Overlapping
+
+
+Test Case 11 		(Key = 2.1.2.)
+   Vehicle        :  Different vehicle
+   Booking status :  Confirmed
+   Booking period :  Consecutive
+
+
+Test Case 12 		(Key = 2.1.3.)
+   Vehicle        :  Different vehicle
+   Booking status :  Confirmed
+   Booking period :  Separate
+
+
+Test Case 13 		(Key = 2.2.1.)
+   Vehicle        :  Different vehicle
+   Booking status :  Cancelled
+   Booking period :  Overlapping
+
+
+Test Case 14 		(Key = 2.2.2.)
+   Vehicle        :  Different vehicle
+   Booking status :  Cancelled
+   Booking period :  Consecutive
+
+
+Test Case 15 		(Key = 2.2.3.)
+   Vehicle        :  Different vehicle
+   Booking status :  Cancelled
+   Booking period :  Separate
+
+
+Test Case 16 		(Key = 2.3.1.)
+   Vehicle        :  Different vehicle
+   Booking status :  Completed
+   Booking period :  Overlapping
+
+
+Test Case 17 		(Key = 2.3.2.)
+   Vehicle        :  Different vehicle
+   Booking status :  Completed
+   Booking period :  Consecutive
+
+
+Test Case 18 		(Key = 2.3.3.)
+   Vehicle        :  Different vehicle
+   Booking status :  Completed
+   Booking period :  Separate
+
