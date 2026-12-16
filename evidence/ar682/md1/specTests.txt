@@ -1,0 +1,12 @@
+testBoundaries (ar682.test.blackbox.specBased.testAgeSpec.ageSpecTests.testBoundaries) ... ok
+testInvalidBoundaries (ar682.test.blackbox.specBased.testAgeSpec.ageSpecTests.testInvalidBoundaries) ... ok
+testInvalidTypes (ar682.test.blackbox.specBased.testAgeSpec.ageSpecTests.testInvalidTypes) ... ok
+testNonWholeNumbers (ar682.test.blackbox.specBased.testAgeSpec.ageSpecTests.testNonWholeNumbers) ... ok
+testPartitions (ar682.test.blackbox.specBased.testAgeSpec.ageSpecTests.testPartitions) ... ok
+testReasonGiven (ar682.test.blackbox.specBased.testAgeSpec.ageSpecTests.testReasonGiven) ... ok
+testWholeNumberFloat (ar682.test.blackbox.specBased.testAgeSpec.ageSpecTests.testWholeNumberFloat) ... ok
+
+----------------------------------------------------------------------
+Ran 7 tests in 0.001s
+
+OK

@@ -1,0 +1,16 @@
+testAllCars (ar682.test.whitebox.branchBased.testAgeBranches.ageBranchTests.testAllCars) ... ok
+testBoolAge (ar682.test.whitebox.branchBased.testAgeBranches.ageBranchTests.testBoolAge) ... ok
+testMissingAge (ar682.test.whitebox.branchBased.testAgeBranches.ageBranchTests.testMissingAge) ... ok
+testNegative (ar682.test.whitebox.branchBased.testAgeBranches.ageBranchTests.testNegative) ... ok
+testNonWholeFloat (ar682.test.whitebox.branchBased.testAgeBranches.ageBranchTests.testNonWholeFloat) ... ok
+testOverHundred (ar682.test.whitebox.branchBased.testAgeBranches.ageBranchTests.testOverHundred) ... ok
+testTextAge (ar682.test.whitebox.branchBased.testAgeBranches.ageBranchTests.testTextAge) ... ok
+testUnder21 (ar682.test.whitebox.branchBased.testAgeBranches.ageBranchTests.testUnder21) ... ok
+testUnder30 (ar682.test.whitebox.branchBased.testAgeBranches.ageBranchTests.testUnder30) ... ok
+testWholeFloat (ar682.test.whitebox.branchBased.testAgeBranches.ageBranchTests.testWholeFloat) ... ok
+testYoungDriver (ar682.test.whitebox.branchBased.testAgeBranches.ageBranchTests.testYoungDriver) ... ok
+
+----------------------------------------------------------------------
+Ran 11 tests in 0.001s
+
+OK
