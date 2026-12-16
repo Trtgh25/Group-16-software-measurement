@@ -2,7 +2,7 @@
 # One test per decision outcome so every branch is taken at least once
 
 import unittest
-from datetime import date
+from datetime import date, datetime
 
 from drivers.yearsHeld import checkYearsHeld
 
@@ -17,15 +17,34 @@ class yearsHeldBranchTests(unittest.TestCase):
 
     # Branch 1 true via the bool operand
     def testBoolAge(self):
-        self.assertEqual(self.reason(age=False), "Age must be a whole number.")
+        self.assertEqual(
+            self.reason(age=False), "Age must be a whole number from 0 to 100."
+        )
 
     # Branch 1 true via the int operand
     def testTextAge(self):
-        self.assertEqual(self.reason(age="30"), "Age must be a whole number.")
+        self.assertEqual(
+            self.reason(age="30"), "Age must be a whole number from 0 to 100."
+        )
+
+    # Branch 1 true via the range operand
+    def testAgeOutOfRange(self):
+        self.assertEqual(
+            self.reason(age=150), "Age must be a whole number from 0 to 100."
+        )
 
     # Branch 2 true: today is not a date
     def testNoToday(self):
-        self.assertEqual(self.reason(today=None), "Today's date is missing.")
+        self.assertEqual(
+            self.reason(today=None), "Today's date must be a real date."
+        )
+
+    # Branch 2 true: today is a date and time
+    def testTodayDateTime(self):
+        self.assertEqual(
+            self.reason(today=datetime(2026, 12, 16, 9, 0)),
+            "Today's date must be a real date.",
+        )
 
     # Branch 3 true: unknown category
     def testBadCategory(self):
@@ -40,6 +59,20 @@ class yearsHeldBranchTests(unittest.TestCase):
             "No issue date and no DVLA check code given.",
         )
 
+    # Branch 4 true and branch 5 true: code is only spaces
+    def testNoIssueBlankCode(self):
+        self.assertEqual(
+            self.reason(issue=None, code="   "),
+            "No issue date and no DVLA check code given.",
+        )
+
+    # Branch 4 true and branch 5 true: code is not text
+    def testNoIssueNumberCode(self):
+        self.assertEqual(
+            self.reason(issue=None, code=1234),
+            "No issue date and no DVLA check code given.",
+        )
+
     # Branch 4 true and branch 5 false: no issue date but a code
     def testNoIssueWithCode(self):
         self.assertEqual(
@@ -51,6 +84,13 @@ class yearsHeldBranchTests(unittest.TestCase):
     def testIssueNotDate(self):
         self.assertEqual(
             self.reason(issue="2020"), "Issue date must be a real date."
+        )
+
+    # Branch 6 true: issue date is a date and time
+    def testIssueDateTime(self):
+        self.assertEqual(
+            self.reason(issue=datetime(2020, 1, 1, 9, 0)),
+            "Issue date must be a real date.",
         )
 
     # Branch 7 true: issue date in the future

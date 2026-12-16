@@ -13,6 +13,8 @@ testP8IssuedTooYoung (ar682.test.whitebox.symbolic.testYearsHeldSymbolic.yearsHe
 testP9YoungNotLongEnough (ar682.test.whitebox.symbolic.testYearsHeldSymbolic.yearsHeldSymbolicTests.testP9YoungNotLongEnough) ... ok
 
 ----------------------------------------------------------------------
-Ran 13 tests in 0.001s
+Ran 13 tests in 0.004s
 
 OK
+
+Exit code: 0 (PASS)

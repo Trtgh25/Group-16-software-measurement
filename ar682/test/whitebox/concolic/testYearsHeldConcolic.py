@@ -3,7 +3,7 @@
 # condition on that path at a time and solve for a new concrete input.
 
 import unittest
-from datetime import date
+from datetime import date, datetime
 
 from drivers.yearsHeld import checkYearsHeld
 
@@ -55,29 +55,38 @@ class yearsHeldConcolicTests(unittest.TestCase):
     def testC07FlipFuture(self):
         self.assertIn("future", self.result(issue=date(2026, 12, 17))["reason"])
 
-    # C08 flip "issue is a date" -> issue as text
+    # C08 flip "issue is a date" -> issue as a date and time
     def testC08FlipIssueDate(self):
-        self.assertEqual(self.result(issue="1/1/2020")["result"], "invalid")
+        self.assertEqual(
+            self.result(issue=datetime(2020, 1, 1, 9, 0))["result"], "invalid"
+        )
 
     # C09 flip "issue given" -> None, with a DVLA code
     def testC09FlipIssueGiven(self):
         self.assertEqual(self.result(issue=None, code="Q9")["result"], "pending")
 
-    # C10 from C09 flip "code given" -> no code
+    # C10 from C09 flip "code given" -> code is only spaces
     def testC10FlipCode(self):
-        self.assertEqual(self.result(issue=None)["result"], "rejected")
+        self.assertEqual(self.result(issue=None, code="  ")["result"], "rejected")
 
     # C11 flip "category valid" -> unknown category
     def testC11FlipCategoryValid(self):
         self.assertEqual(self.result(category="lorry")["result"], "invalid")
 
-    # C12 flip "today is a date" -> today missing
+    # C12 flip "today is a date" -> today as a date and time
     def testC12FlipToday(self):
-        self.assertEqual(self.result(today=None)["result"], "invalid")
+        self.assertEqual(
+            self.result(today=datetime(2026, 12, 16, 9, 0))["result"], "invalid"
+        )
 
     # C13 flip "age is whole" -> age as text
     def testC13FlipAge(self):
         self.assertEqual(self.result(age="thirty")["result"], "invalid")
+
+
+    # C14 flip "0 <= age <= 100" -> age 101
+    def testC14FlipAgeRange(self):
+        self.assertEqual(self.result(age=101)["result"], "invalid")
 
 
 if __name__ == "__main__":

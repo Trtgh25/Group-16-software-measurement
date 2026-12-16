@@ -3,11 +3,12 @@ from datetime import date
 
 def checkYearsHeld(age, issueDate, carCategory, today, dvlaCode):
     """MD3: Has the driver held their licence long enough?"""
-    if isinstance(age, bool) or not isinstance(age, int):
-        return {"result": "invalid", "reason": "Age must be a whole number."}
+    if isinstance(age, bool) or not isinstance(age, int) or not 0 <= age <= 100:
+        return {"result": "invalid",
+                "reason": "Age must be a whole number from 0 to 100."}
 
-    if not isinstance(today, date):
-        return {"result": "invalid", "reason": "Today's date is missing."}
+    if type(today) is not date:
+        return {"result": "invalid", "reason": "Today's date must be a real date."}
 
     category = str(carCategory).strip().lower()
 
@@ -16,14 +17,14 @@ def checkYearsHeld(age, issueDate, carCategory, today, dvlaCode):
                 "reason": "Car category must be normal or special."}
 
     if issueDate is None:
-        if not dvlaCode:
+        if not isinstance(dvlaCode, str) or not dvlaCode.strip():
             return {"result": "rejected",
                     "reason": "No issue date and no DVLA check code given."}
 
         return {"result": "pending",
                 "reason": "Years held will be confirmed with the DVLA check code."}
 
-    if not isinstance(issueDate, date):
+    if type(issueDate) is not date:
         return {"result": "invalid", "reason": "Issue date must be a real date."}
 
     if issueDate > today:

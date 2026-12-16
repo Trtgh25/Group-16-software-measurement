@@ -6,17 +6,17 @@ Y = whole years between I and T.
 ```
 checkYearsHeld(A, I, K, T, V)
 |
-+-- A is bool or not int ................................. P1  invalid (age)
-+-- A whole number
-    +-- T not a date ..................................... P2  invalid (today)
++-- A is bool, not int, or outside 0..100 ................ P1  invalid (age)
++-- A whole number 0..100
+    +-- T not exactly a date ............................. P2  invalid (today)
     +-- T a date
         +-- K not normal/special ......................... P3  invalid (category)
         +-- K valid
             +-- I is None
-            |   +-- V empty .............................. P4  rejected (no date, no code)
-            |   +-- V given .............................. P5  pending (DVLA check)
+            |   +-- V not non-blank text ................. P4  rejected (no date, no code)
+            |   +-- V non-blank text ..................... P5  pending (DVLA check)
             +-- I given
-                +-- I not a date ......................... P6  invalid (issue date)
+                +-- I not exactly a date ................. P6  invalid (issue date)
                 +-- I a date
                     +-- I > T ............................ P7  rejected (future)
                     +-- I <= T
@@ -34,12 +34,12 @@ checkYearsHeld(A, I, K, T, V)
 
 | Path | Path condition (in addition to the conditions above it) | Chosen input | Expected |
 | --- | --- | --- | --- |
-| P1 | A not a whole number | A = 30.0 | invalid |
-| P2 | T not a date | T = "today" | invalid |
+| P1 | A not a whole number, or outside 0..100 | A = 30.0; A = 101 | invalid |
+| P2 | T not exactly a date (text, or a date and time) | T = "today"; T = 16 Dec 2026 09:00 | invalid |
 | P3 | K not in {normal, special} | K = "suv" | invalid |
-| P4 | I is None AND V empty | I = None, V = None | rejected |
-| P5 | I is None AND V given | I = None, V = "C1" | pending |
-| P6 | I not a date | I = 20200101 | invalid |
+| P4 | I is None AND V not non-blank text | I = None, V = None; V = " " | rejected |
+| P5 | I is None AND V is non-blank text | I = None, V = "C1" | pending |
+| P6 | I not exactly a date (number, or a date and time) | I = 20200101; I = 1 Jan 2020 09:00 | invalid |
 | P7 | I > T | I = 17 Dec 2026 | rejected |
 | P8 | Y > A - 17 | A = 21, I = 1 Jan 2020 (Y = 6) | rejected |
 | P9 | A < 25 AND Y < 2 | A = 22, I = 1 Jun 2025 (Y = 1) | rejected |
@@ -48,4 +48,4 @@ checkYearsHeld(A, I, K, T, V)
 | P12 | Y >= minimum AND Y < 2 AND K = normal | A = 30, I = 1 Jun 2025 | normalCarsOnly |
 | P13 | Y >= 2 | A = 30, I = 1 Jan 2020 | allCars |
 
-T is fixed at 16 Dec 2026 in the tests. Cyclomatic complexity: 14.
+T is fixed at 16 Dec 2026 in the tests. Cyclomatic complexity: 16.

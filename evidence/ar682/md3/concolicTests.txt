@@ -11,8 +11,11 @@ testC10FlipCode (ar682.test.whitebox.concolic.testYearsHeldConcolic.yearsHeldCon
 testC11FlipCategoryValid (ar682.test.whitebox.concolic.testYearsHeldConcolic.yearsHeldConcolicTests.testC11FlipCategoryValid) ... ok
 testC12FlipToday (ar682.test.whitebox.concolic.testYearsHeldConcolic.yearsHeldConcolicTests.testC12FlipToday) ... ok
 testC13FlipAge (ar682.test.whitebox.concolic.testYearsHeldConcolic.yearsHeldConcolicTests.testC13FlipAge) ... ok
+testC14FlipAgeRange (ar682.test.whitebox.concolic.testYearsHeldConcolic.yearsHeldConcolicTests.testC14FlipAgeRange) ... ok
 
 ----------------------------------------------------------------------
-Ran 13 tests in 0.001s
+Ran 14 tests in 0.003s
 
 OK
+
+Exit code: 0 (PASS)

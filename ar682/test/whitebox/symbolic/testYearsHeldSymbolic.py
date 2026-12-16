@@ -4,7 +4,7 @@
 # through the symbolic execution tree, with its path condition above it.
 
 import unittest
-from datetime import date
+from datetime import date, datetime
 
 from drivers.yearsHeld import checkYearsHeld
 
@@ -17,29 +17,37 @@ class yearsHeldSymbolicTests(unittest.TestCase):
                today=TODAY, code=None):
         return checkYearsHeld(age, issue, category, today, code)
 
-    # Path 1: A is not a whole number
+    # Path 1: A is not a whole number, or A outside 0 to 100
     def testP1BadAge(self):
         self.assertEqual(self.result(age=30.0)["result"], "invalid")
+        self.assertEqual(self.result(age=101)["result"], "invalid")
 
-    # Path 2: A valid AND T not a date
+    # Path 2: A valid AND T not exactly a date
     def testP2BadToday(self):
         self.assertEqual(self.result(today="today")["result"], "invalid")
+        self.assertEqual(
+            self.result(today=datetime(2026, 12, 16, 9, 0))["result"], "invalid"
+        )
 
     # Path 3: T valid AND K not in {normal, special}
     def testP3BadCategory(self):
         self.assertEqual(self.result(category="suv")["result"], "invalid")
 
-    # Path 4: K valid AND I is None AND V is empty
+    # Path 4: K valid AND I is None AND V not non-blank text
     def testP4NoIssueNoCode(self):
         self.assertEqual(self.result(issue=None)["result"], "rejected")
+        self.assertEqual(self.result(issue=None, code=" ")["result"], "rejected")
 
-    # Path 5: K valid AND I is None AND V given
+    # Path 5: K valid AND I is None AND V is non-blank text
     def testP5NoIssueWithCode(self):
         self.assertEqual(self.result(issue=None, code="C1")["result"], "pending")
 
-    # Path 6: I given AND I not a date
+    # Path 6: I given AND I not exactly a date
     def testP6IssueNotDate(self):
         self.assertEqual(self.result(issue=20200101)["result"], "invalid")
+        self.assertEqual(
+            self.result(issue=datetime(2020, 1, 1, 9, 0))["result"], "invalid"
+        )
 
     # Path 7: I a date AND I > T
     def testP7FutureIssue(self):

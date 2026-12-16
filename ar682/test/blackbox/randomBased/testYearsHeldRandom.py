@@ -3,7 +3,7 @@
 
 import random
 import unittest
-from datetime import date, timedelta
+from datetime import date, datetime, timedelta
 
 from drivers.yearsHeld import checkYearsHeld
 
@@ -55,8 +55,11 @@ class yearsHeldRandomTests(unittest.TestCase):
 
     def testRandomMissingIssueDates(self):
         for sample in range(30):
-            code = self.rng.choice([None, "", "DVLA" + str(self.rng.randint(1000, 9999))])
-            expected = "pending" if code else "rejected"
+            code = self.rng.choice([
+                None, "", "   ", self.rng.randint(1000, 9999),
+                "DVLA" + str(self.rng.randint(1000, 9999)),
+            ])
+            expected = "pending" if isinstance(code, str) and code.strip() else "rejected"
 
             with self.subTest(code=code):
                 self.assertEqual(
@@ -82,13 +85,16 @@ class yearsHeldRandomTests(unittest.TestCase):
             choice = self.rng.randint(0, 3)
 
             if choice == 0:
-                age = self.rng.choice([str(self.rng.randint(21, 90)), True, 30.5])
+                age = self.rng.choice([
+                    str(self.rng.randint(21, 90)), True, 30.5,
+                    self.rng.randint(101, 500), -self.rng.randint(1, 50),
+                ])
             elif choice == 1:
-                today = self.rng.choice([None, "2026-12-16"])
+                today = self.rng.choice([None, "2026-12-16", datetime(2026, 12, 16, 12, 0)])
             elif choice == 2:
                 category = self.rng.choice(["van", "", "luxury"])
             else:
-                issue = self.rng.choice(["2020-01-01", 2020])
+                issue = self.rng.choice(["2020-01-01", 2020, datetime(2020, 1, 1, 8, 0)])
 
             with self.subTest(choice=choice, sample=sample):
                 self.assertEqual(

@@ -2,7 +2,7 @@
 # Techniques: equivalence partitioning and boundary value analysis
 
 import unittest
-from datetime import date
+from datetime import date, datetime
 
 from drivers.yearsHeld import checkYearsHeld
 
@@ -81,6 +81,8 @@ class yearsHeldSpecTests(unittest.TestCase):
         cases = [
             (None, "rejected"),
             ("", "rejected"),
+            ("   ", "rejected"),
+            (12345, "rejected"),
             ("ABC123", "pending"),
         ]
 
@@ -111,12 +113,29 @@ class yearsHeldSpecTests(unittest.TestCase):
             (30, yearsAgo(5), "normal", None),
             (30, yearsAgo(5), "van", TODAY),
             (30, "2020-01-01", "normal", TODAY),
+            (30, datetime(2020, 1, 1, 9, 0), "normal", TODAY),
+            (30, yearsAgo(5), "normal", datetime(2026, 12, 16, 9, 0)),
+            (-1, yearsAgo(5), "normal", TODAY),
+            (101, yearsAgo(5), "normal", TODAY),
         ]
 
         for age, issue, category, today in cases:
             with self.subTest(age=age, issue=issue, category=category):
                 result = checkYearsHeld(age, issue, category, today, None)
                 self.assertEqual(result["result"], "invalid")
+
+
+    # Age range boundaries: 100 is accepted, 101 is not
+    def testAgeRangeBoundaries(self):
+        cases = [
+            (100, "allCars"),
+            (101, "invalid"),
+        ]
+
+        for age, expected in cases:
+            with self.subTest(age=age):
+                result = checkYearsHeld(age, yearsAgo(5), "normal", TODAY, None)
+                self.assertEqual(result["result"], expected)
 
 
 if __name__ == "__main__":
