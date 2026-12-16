@@ -1,4 +1,4 @@
-from datetime import datetime
+from datetime import datetime, timedelta
 from uuid import uuid4
 
 class BookingManager:
@@ -42,25 +42,11 @@ class BookingManager:
         if not self.vehicles[vehicle_id]["available"]:
             return "Vehicle is unavailable"
 
-        # Check if booking dates are provided
-        if not start_time or not end_time:
-            return "Booking dates and times are required"
+        # Validate booking dates and duration
+        valid, message = self.validate_booking_window(start_time, end_time)
 
-        # convert booking dates into datetime objects
-        try:
-            start = datetime.strptime(start_time, "%Y-%m-%d %H:%M")
-            end = datetime.strptime(end_time, "%Y-%m-%d %H:%M")
-
-        except (ValueError, TypeError):
-            return "Invalid date or time format"
-
-        # Reject bookings in the past
-        if start < datetime.now():
-            return "Booking cannot start in the past"
-
-        # Check booking duration
-        if end <= start:
-            return "End time must be after start time"
+        if not valid:
+            return message
 
         # Generate a booking ID
         booking_id = str(uuid4())
@@ -78,8 +64,49 @@ class BookingManager:
         return booking_id
 
     # BK2
-    def validate_booking_window(self, start_time, end_time):
-        pass
+    def validate_booking_window(self, start_time, end_time, *, now=None):
+
+        # Check both dates are provided
+        if not start_time or not end_time:
+            return False, "Booking dates and times are required"
+
+        fmt = "%Y-%m-%d %H:%M"
+
+        try:
+            start = datetime.strptime(start_time, fmt)
+            end = datetime.strptime(end_time, fmt)
+
+        except (ValueError, TypeError):
+            return False, "Invalid date or time format"
+
+        if start.strftime(fmt) != start_time or end.strftime(fmt) != end_time:
+            return False, "Invalid date or time format"
+
+        if now is None:
+            now = datetime.now()
+
+        # Reject past bookings
+        if start < now:
+            return False, "Booking cannot start in the past"
+
+        if end <= start:
+            return False, "End time must be after start time"
+
+        duration = end - start
+
+        # Minimum booking duration
+        if duration < timedelta(minutes=30):
+            return False, "Booking must last at least 30 minutes"
+
+        # Maximum booking duration
+        if duration > timedelta(days=7):
+            return False, "Booking cannot exceed 7 days"
+
+        # Advance booking limit
+        if start - now > timedelta(days=30):
+            return False, "Booking cannot start more than 30 days in advance"
+
+        return True, "Valid booking period"
 
     # BK3
     def check_booking_clash(self, member_id, vehicle_id, start_time, end_time):
