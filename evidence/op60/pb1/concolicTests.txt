@@ -1,0 +1,16 @@
+testC01WholeHourSeed (testPricingConcolic.pricingConcolicTests.testC01WholeHourSeed) ... ok
+testC02FlipCapCondition (testPricingConcolic.pricingConcolicTests.testC02FlipCapCondition) ... ok
+testC03FlipRoundingCondition (testPricingConcolic.pricingConcolicTests.testC03FlipRoundingCondition) ... ok
+testC04FlipCapAfterRounding (testPricingConcolic.pricingConcolicTests.testC04FlipCapAfterRounding) ... ok
+testC05FlipMinimumDurationCondition (testPricingConcolic.pricingConcolicTests.testC05FlipMinimumDurationCondition) ... ok
+testC06FlipPositiveDurationCondition (testPricingConcolic.pricingConcolicTests.testC06FlipPositiveDurationCondition) ... ok
+testC07FlipCategoryTypeCondition (testPricingConcolic.pricingConcolicTests.testC07FlipCategoryTypeCondition) ... ok
+testC08FlipKnownCategoryCondition (testPricingConcolic.pricingConcolicTests.testC08FlipKnownCategoryCondition) ... ok
+testC09FlipStartTypeCondition (testPricingConcolic.pricingConcolicTests.testC09FlipStartTypeCondition) ... ok
+testC10FlipEndTypeCondition (testPricingConcolic.pricingConcolicTests.testC10FlipEndTypeCondition) ... ok
+testC11FlipTimeZoneCompatibility (testPricingConcolic.pricingConcolicTests.testC11FlipTimeZoneCompatibility) ... ok
+
+----------------------------------------------------------------------
+Ran 11 tests in 0.003s
+
+OK
