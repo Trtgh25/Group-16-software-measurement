@@ -1,4 +1,4 @@
-from datetime import date, datetime, timedelta
+from datetime import date, datetime, timedelta, timezone
 from decimal import Decimal, ROUND_HALF_UP
 
 
@@ -249,4 +249,68 @@ def calcPromoDiscount(promoCode, timeCharge, bookingDate):
         "discountValue": promo["discountValue"],
         "discountAmt": discountAmt,
         "finalTimeCharge": finalTimeCharge
+    }
+def calcCancelFee(timeCharge, startTime, cancelTime, noShow=False):
+    if isinstance(timeCharge, bool) or not isinstance(timeCharge, (int, float, Decimal)):
+        raise ValueError("Time charge must be a number.")
+
+    timeCharge = Decimal(str(timeCharge))
+
+    if not timeCharge.is_finite():
+        raise ValueError("Time charge must be finite.")
+
+    if timeCharge < 0:
+        raise ValueError("Time charge cannot be negative.")
+
+    if not isinstance(startTime, datetime):
+        raise ValueError("Start time must be a datetime.")
+
+    if not isinstance(cancelTime, datetime):
+        raise ValueError("Cancellation time must be a datetime.")
+
+    if not isinstance(noShow, bool):
+        raise ValueError("No-show flag must be a boolean.")
+
+    try:
+        notice = startTime - cancelTime
+
+        if startTime.utcoffset() is not None:
+            notice = (
+                startTime.astimezone(timezone.utc)
+                - cancelTime.astimezone(timezone.utc)
+            )
+    except TypeError:
+        raise ValueError(
+            "Start and cancellation times must use compatible time zones."
+        ) from None
+
+    if noShow and notice > timedelta(0):
+        raise ValueError("A no-show cannot be recorded before the start time.")
+
+    timeCharge = timeCharge.quantize(
+        Decimal("0.01"), rounding=ROUND_HALF_UP
+    )
+
+    if noShow:
+        feePct = 100
+    elif notice >= timedelta(hours=24):
+        feePct = 0
+    elif notice >= timedelta(hours=2):
+        feePct = 25
+    elif notice > timedelta(0):
+        feePct = 50
+    else:
+        feePct = 100
+
+    feeAmt = timeCharge * feePct / Decimal("100")
+    feeAmt = feeAmt.quantize(
+        Decimal("0.01"), rounding=ROUND_HALF_UP
+    )
+
+    return {
+        "timeCharge": timeCharge,
+        "noticeHrs": notice / timedelta(hours=1),
+        "noShow": noShow,
+        "feePct": feePct,
+        "feeAmt": feeAmt
     }
