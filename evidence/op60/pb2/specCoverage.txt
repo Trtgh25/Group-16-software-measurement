@@ -1,5 +1,5 @@
-﻿Name         Stmts   Miss Branch BrPart  Cover   Missing
+Name         Stmts   Miss Branch BrPart  Cover   Missing
 --------------------------------------------------------
-pricing.py      64      0     36      0   100%
+pricing.py      63      0     36      0   100%
 --------------------------------------------------------
-TOTAL           64      0     36      0   100%
+TOTAL           63      0     36      0   100%
