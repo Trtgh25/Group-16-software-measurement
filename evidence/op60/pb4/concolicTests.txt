@@ -1,0 +1,49 @@
+testC01Seed (testMembershipConcolic.membershipConcolicTests.testC01Seed) ... ok
+testC02FlipNonNegative (testMembershipConcolic.membershipConcolicTests.testC02FlipNonNegative) ... ok
+testC03FlipFinite (testMembershipConcolic.membershipConcolicTests.testC03FlipFinite) ... ok
+testC04FlipChargeType (testMembershipConcolic.membershipConcolicTests.testC04FlipChargeType) ... ok
+testC05FlipChargeBool (testMembershipConcolic.membershipConcolicTests.testC05FlipChargeBool) ... ok
+testC06FlipKnownMembership (testMembershipConcolic.membershipConcolicTests.testC06FlipKnownMembership) ... ok
+testC07FlipMembershipType (testMembershipConcolic.membershipConcolicTests.testC07FlipMembershipType) ... ok
+testC01Seed (testMileageConcolic.mileageConcolicTests.testC01Seed) ... ok
+testC02FlipAllowance (testMileageConcolic.mileageConcolicTests.testC02FlipAllowance) ... ok
+testC03FlipReadingOrder (testMileageConcolic.mileageConcolicTests.testC03FlipReadingOrder) ... ok
+testC04FlipEndNonNegative (testMileageConcolic.mileageConcolicTests.testC04FlipEndNonNegative) ... ok
+testC05FlipStartNonNegative (testMileageConcolic.mileageConcolicTests.testC05FlipStartNonNegative) ... ok
+testC06FlipEndFinite (testMileageConcolic.mileageConcolicTests.testC06FlipEndFinite) ... ok
+testC07FlipStartFinite (testMileageConcolic.mileageConcolicTests.testC07FlipStartFinite) ... ok
+testC08FlipEndType (testMileageConcolic.mileageConcolicTests.testC08FlipEndType) ... ok
+testC09FlipStartType (testMileageConcolic.mileageConcolicTests.testC09FlipStartType) ... ok
+testC10FlipKnownCategory (testMileageConcolic.mileageConcolicTests.testC10FlipKnownCategory) ... ok
+testC11FlipCategoryType (testMileageConcolic.mileageConcolicTests.testC11FlipCategoryType) ... ok
+testC01WholeHourSeed (testPricingConcolic.pricingConcolicTests.testC01WholeHourSeed) ... ok
+testC02FlipCapCondition (testPricingConcolic.pricingConcolicTests.testC02FlipCapCondition) ... ok
+testC03FlipRoundingCondition (testPricingConcolic.pricingConcolicTests.testC03FlipRoundingCondition) ... ok
+testC04FlipCapAfterRounding (testPricingConcolic.pricingConcolicTests.testC04FlipCapAfterRounding) ... ok
+testC05FlipMinimumDurationCondition (testPricingConcolic.pricingConcolicTests.testC05FlipMinimumDurationCondition) ... ok
+testC06FlipPositiveDurationCondition (testPricingConcolic.pricingConcolicTests.testC06FlipPositiveDurationCondition) ... ok
+testC07FlipCategoryTypeCondition (testPricingConcolic.pricingConcolicTests.testC07FlipCategoryTypeCondition) ... ok
+testC08FlipKnownCategoryCondition (testPricingConcolic.pricingConcolicTests.testC08FlipKnownCategoryCondition) ... ok
+testC09FlipStartTypeCondition (testPricingConcolic.pricingConcolicTests.testC09FlipStartTypeCondition) ... ok
+testC10FlipEndTypeCondition (testPricingConcolic.pricingConcolicTests.testC10FlipEndTypeCondition) ... ok
+testC11FlipTimeZoneCompatibility (testPricingConcolic.pricingConcolicTests.testC11FlipTimeZoneCompatibility) ... ok
+testC01PercentSeed (testPromoConcolic.promoConcolicTests.testC01PercentSeed) ... ok
+testC02FlipDiscountType (testPromoConcolic.promoConcolicTests.testC02FlipDiscountType) ... ok
+testC03FlipMinimumCharge (testPromoConcolic.promoConcolicTests.testC03FlipMinimumCharge) ... ok
+testC04FlipExpiryDate (testPromoConcolic.promoConcolicTests.testC04FlipExpiryDate) ... ok
+testC05FlipStartDate (testPromoConcolic.promoConcolicTests.testC05FlipStartDate) ... ok
+testC06FlipActiveStatus (testPromoConcolic.promoConcolicTests.testC06FlipActiveStatus) ... ok
+testC07FlipBookingDateType (testPromoConcolic.promoConcolicTests.testC07FlipBookingDateType) ... ok
+testC08FlipDateWithoutTime (testPromoConcolic.promoConcolicTests.testC08FlipDateWithoutTime) ... ok
+testC09FlipNonNegativeCharge (testPromoConcolic.promoConcolicTests.testC09FlipNonNegativeCharge) ... ok
+testC10FlipFiniteCharge (testPromoConcolic.promoConcolicTests.testC10FlipFiniteCharge) ... ok
+testC11FlipChargeType (testPromoConcolic.promoConcolicTests.testC11FlipChargeType) ... ok
+testC12FlipChargeBool (testPromoConcolic.promoConcolicTests.testC12FlipChargeBool) ... ok
+testC13FlipKnownCode (testPromoConcolic.promoConcolicTests.testC13FlipKnownCode) ... ok
+testC14FlipNonBlankCode (testPromoConcolic.promoConcolicTests.testC14FlipNonBlankCode) ... ok
+testC15FlipCodeType (testPromoConcolic.promoConcolicTests.testC15FlipCodeType) ... ok
+
+----------------------------------------------------------------------
+Ran 44 tests in 0.013s
+
+OK
