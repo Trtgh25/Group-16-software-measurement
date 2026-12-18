@@ -1,4 +1,4 @@
-from datetime import datetime, timedelta
+from datetime import date, datetime, timedelta
 from decimal import Decimal, ROUND_HALF_UP
 
 
@@ -161,6 +161,92 @@ def calcMembershipDiscount(membershipLevel, timeCharge):
         "membershipLevel": membershipLevel,
         "timeCharge": timeCharge,
         "discountPct": discountPct,
+        "discountAmt": discountAmt,
+        "finalTimeCharge": finalTimeCharge
+    }
+promoCodes = {
+    "SAVE10": {
+        "discountType": "percent",
+        "discountValue": Decimal("10"),
+        "minCharge": Decimal("20.00"),
+        "startDate": date(2026, 12, 1),
+        "expiryDate": date(2027, 1, 31),
+        "active": True
+    },
+    "SAVE5": {
+        "discountType": "fixed",
+        "discountValue": Decimal("5.00"),
+        "minCharge": Decimal("20.00"),
+        "startDate": date(2026, 12, 1),
+        "expiryDate": date(2027, 1, 31),
+        "active": True
+    }
+}
+
+
+def calcPromoDiscount(promoCode, timeCharge, bookingDate):
+    if not isinstance(promoCode, str):
+        raise ValueError("Promo code must be text.")
+
+    promoCode = promoCode.strip().upper()
+
+    if not promoCode:
+        raise ValueError("Promo code cannot be blank.")
+
+    if promoCode not in promoCodes:
+        raise ValueError("Unknown promo code.")
+
+    if isinstance(timeCharge, bool) or not isinstance(timeCharge, (int, float, Decimal)):
+        raise ValueError("Time charge must be a number.")
+
+    timeCharge = Decimal(str(timeCharge))
+
+    if not timeCharge.is_finite():
+        raise ValueError("Time charge must be finite.")
+
+    if timeCharge < 0:
+        raise ValueError("Time charge cannot be negative.")
+
+    if not isinstance(bookingDate, date) or isinstance(bookingDate, datetime):
+        raise ValueError("Booking date must be a date without a time.")
+
+    timeCharge = timeCharge.quantize(
+        Decimal("0.01"), rounding=ROUND_HALF_UP
+    )
+
+    promo = promoCodes[promoCode]
+
+    if not promo["active"]:
+        raise ValueError("Promo code is inactive.")
+
+    if bookingDate < promo["startDate"]:
+        raise ValueError("Promo code has not started.")
+
+    if bookingDate > promo["expiryDate"]:
+        raise ValueError("Promo code has expired.")
+
+    if timeCharge < promo["minCharge"]:
+        raise ValueError(
+            f"Minimum time charge for this promo code is £{promo['minCharge']:.2f}."
+        )
+
+    if promo["discountType"] == "percent":
+        discountAmt = timeCharge * promo["discountValue"] / Decimal("100")
+    else:
+        discountAmt = promo["discountValue"]
+
+    discountAmt = discountAmt.quantize(
+        Decimal("0.01"), rounding=ROUND_HALF_UP
+    )
+
+    finalTimeCharge = timeCharge - discountAmt
+
+    return {
+        "promoCode": promoCode,
+        "bookingDate": bookingDate,
+        "timeCharge": timeCharge,
+        "discountType": promo["discountType"],
+        "discountValue": promo["discountValue"],
         "discountAmt": discountAmt,
         "finalTimeCharge": finalTimeCharge
     }

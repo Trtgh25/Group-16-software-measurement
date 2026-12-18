@@ -1,0 +1,46 @@
+testS01MembershipType (testMembershipSymbolic.membershipSymbolicTests.testS01MembershipType) ... ok
+testS02UnknownMembership (testMembershipSymbolic.membershipSymbolicTests.testS02UnknownMembership) ... ok
+testS03ChargeType (testMembershipSymbolic.membershipSymbolicTests.testS03ChargeType) ... ok
+testS04ChargeNonFinite (testMembershipSymbolic.membershipSymbolicTests.testS04ChargeNonFinite) ... ok
+testS05ChargeNegative (testMembershipSymbolic.membershipSymbolicTests.testS05ChargeNegative) ... ok
+testS06ValidDiscount (testMembershipSymbolic.membershipSymbolicTests.testS06ValidDiscount) ... ok
+testS01CategoryType (testMileageSymbolic.mileageSymbolicTests.testS01CategoryType) ... ok
+testS02UnknownCategory (testMileageSymbolic.mileageSymbolicTests.testS02UnknownCategory) ... ok
+testS03StartType (testMileageSymbolic.mileageSymbolicTests.testS03StartType) ... ok
+testS04EndType (testMileageSymbolic.mileageSymbolicTests.testS04EndType) ... ok
+testS05StartNonFinite (testMileageSymbolic.mileageSymbolicTests.testS05StartNonFinite) ... ok
+testS06EndNonFinite (testMileageSymbolic.mileageSymbolicTests.testS06EndNonFinite) ... ok
+testS07StartNegative (testMileageSymbolic.mileageSymbolicTests.testS07StartNegative) ... ok
+testS08EndNegative (testMileageSymbolic.mileageSymbolicTests.testS08EndNegative) ... ok
+testS09ReversedReadings (testMileageSymbolic.mileageSymbolicTests.testS09ReversedReadings) ... ok
+testS10BelowAllowance (testMileageSymbolic.mileageSymbolicTests.testS10BelowAllowance) ... ok
+testS11AboveAllowance (testMileageSymbolic.mileageSymbolicTests.testS11AboveAllowance) ... ok
+testS10PartialHoursWithoutCap (testPricingSymbolic.pricingSymbolicTests.testS10PartialHoursWithoutCap) ... ok
+testS11PartialHoursWithCap (testPricingSymbolic.pricingSymbolicTests.testS11PartialHoursWithCap) ... ok
+testS1NonTextCategory (testPricingSymbolic.pricingSymbolicTests.testS1NonTextCategory) ... ok
+testS2UnknownCategory (testPricingSymbolic.pricingSymbolicTests.testS2UnknownCategory) ... ok
+testS3InvalidStartTime (testPricingSymbolic.pricingSymbolicTests.testS3InvalidStartTime) ... ok
+testS4InvalidEndTime (testPricingSymbolic.pricingSymbolicTests.testS4InvalidEndTime) ... ok
+testS5IncompatibleTimeZones (testPricingSymbolic.pricingSymbolicTests.testS5IncompatibleTimeZones) ... ok
+testS6NonPositiveDuration (testPricingSymbolic.pricingSymbolicTests.testS6NonPositiveDuration) ... ok
+testS7BelowMinimumDuration (testPricingSymbolic.pricingSymbolicTests.testS7BelowMinimumDuration) ... ok
+testS8WholeHoursWithoutCap (testPricingSymbolic.pricingSymbolicTests.testS8WholeHoursWithoutCap) ... ok
+testS9WholeHoursWithCap (testPricingSymbolic.pricingSymbolicTests.testS9WholeHoursWithCap) ... ok
+testS01CodeType (testPromoSymbolic.promoSymbolicTests.testS01CodeType) ... ok
+testS02BlankCode (testPromoSymbolic.promoSymbolicTests.testS02BlankCode) ... ok
+testS03UnknownCode (testPromoSymbolic.promoSymbolicTests.testS03UnknownCode) ... ok
+testS04ChargeType (testPromoSymbolic.promoSymbolicTests.testS04ChargeType) ... ok
+testS05ChargeNonFinite (testPromoSymbolic.promoSymbolicTests.testS05ChargeNonFinite) ... ok
+testS06ChargeNegative (testPromoSymbolic.promoSymbolicTests.testS06ChargeNegative) ... ok
+testS07BookingDateType (testPromoSymbolic.promoSymbolicTests.testS07BookingDateType) ... ok
+testS08InactiveCode (testPromoSymbolic.promoSymbolicTests.testS08InactiveCode) ... ok
+testS09BeforeStartDate (testPromoSymbolic.promoSymbolicTests.testS09BeforeStartDate) ... ok
+testS10AfterExpiryDate (testPromoSymbolic.promoSymbolicTests.testS10AfterExpiryDate) ... ok
+testS11BelowMinimumCharge (testPromoSymbolic.promoSymbolicTests.testS11BelowMinimumCharge) ... ok
+testS12PercentDiscount (testPromoSymbolic.promoSymbolicTests.testS12PercentDiscount) ... ok
+testS13FixedDiscount (testPromoSymbolic.promoSymbolicTests.testS13FixedDiscount) ... ok
+
+----------------------------------------------------------------------
+Ran 41 tests in 0.014s
+
+OK
