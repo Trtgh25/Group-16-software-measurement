@@ -1,10 +1,4 @@
-python : testCategoryNormalisation (testPricing.pricingSpecTests.testCategoryNormalisation) ... ok
-At line:8 char:5
-+     python -m coverage run --branch --source=pricing --data-file=$dat ...
-+     ~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
-    + CategoryInfo          : NotSpecified: (testCategoryNor...isation) ... ok:String) [], RemoteException
-    + FullyQualifiedErrorId : NativeCommandError
- 
+testCategoryNormalisation (testPricing.pricingSpecTests.testCategoryNormalisation) ... ok
 testChargeBreakdown (testPricing.pricingSpecTests.testChargeBreakdown) ... ok
 testDailyCaps (testPricing.pricingSpecTests.testDailyCaps) ... ok
 testEndMustFollowStartTime (testPricing.pricingSpecTests.testEndMustFollowStartTime) ... ok
@@ -17,6 +11,6 @@ testMixedTimeZones (testPricing.pricingSpecTests.testMixedTimeZones) ... ok
 testVehicleRates (testPricing.pricingSpecTests.testVehicleRates) ... ok
 
 ----------------------------------------------------------------------
-Ran 11 tests in 0.004s
+Ran 11 tests in 0.009s
 
 OK

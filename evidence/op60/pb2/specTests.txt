@@ -1,4 +1,4 @@
-﻿testCategoryNormalisation (testMileageSpec.mileageSpecTests.testCategoryNormalisation) ... ok
+testCategoryNormalisation (testMileageSpec.mileageSpecTests.testCategoryNormalisation) ... ok
 testChargeBreakdown (testMileageSpec.mileageSpecTests.testChargeBreakdown) ... ok
 testEndCannotBeBelowStart (testMileageSpec.mileageSpecTests.testEndCannotBeBelowStart) ... ok
 testIncludedMileage (testMileageSpec.mileageSpecTests.testIncludedMileage) ... ok
@@ -22,8 +22,8 @@ testInvalidStartTimes (testPricing.pricingSpecTests.testInvalidStartTimes) ... o
 testMinimumDuration (testPricing.pricingSpecTests.testMinimumDuration) ... ok
 testMixedTimeZones (testPricing.pricingSpecTests.testMixedTimeZones) ... ok
 testVehicleRates (testPricing.pricingSpecTests.testVehicleRates) ... ok
-System.Management.Automation.RemoteException
+
 ----------------------------------------------------------------------
-Ran 24 tests in 0.005s
-System.Management.Automation.RemoteException
+Ran 24 tests in 0.004s
+
 OK

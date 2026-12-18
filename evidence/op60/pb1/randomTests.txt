@@ -1,15 +1,14 @@
-python : testRandomNonPositiveDurations (testPricingRandom.pricingRandomTests.testRandomNonPositiveDurations) ... ok
-At line:8 char:5
-+     python -m coverage run --branch --source=pricing --data-file=$dat ...
-+     ~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
-    + CategoryInfo          : NotSpecified: (testRandomNonPo...rations) ... ok:String) [], RemoteException
-    + FullyQualifiedErrorId : NativeCommandError
- 
+testRandomInvalidEndTypes (testPricingRandom.pricingRandomTests.testRandomInvalidEndTypes) ... ok
+testRandomInvalidStartTypes (testPricingRandom.pricingRandomTests.testRandomInvalidStartTypes) ... ok
+testRandomMixedTimeZones (testPricingRandom.pricingRandomTests.testRandomMixedTimeZones) ... ok
+testRandomNonPositiveDurations (testPricingRandom.pricingRandomTests.testRandomNonPositiveDurations) ... ok
+testRandomNonTextCategories (testPricingRandom.pricingRandomTests.testRandomNonTextCategories) ... ok
 testRandomShortBookings (testPricingRandom.pricingRandomTests.testRandomShortBookings) ... ok
 testRandomUnknownCategories (testPricingRandom.pricingRandomTests.testRandomUnknownCategories) ... ok
 testRandomValidPrices (testPricingRandom.pricingRandomTests.testRandomValidPrices) ... ok
+testRandomWholeHourBookings (testPricingRandom.pricingRandomTests.testRandomWholeHourBookings) ... ok
 
 ----------------------------------------------------------------------
-Ran 4 tests in 0.016s
+Ran 9 tests in 0.046s
 
 OK

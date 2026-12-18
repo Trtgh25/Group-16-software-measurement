@@ -1,4 +1,4 @@
-﻿testS01CategoryType (testMileageSymbolic.mileageSymbolicTests.testS01CategoryType) ... ok
+testS01CategoryType (testMileageSymbolic.mileageSymbolicTests.testS01CategoryType) ... ok
 testS02UnknownCategory (testMileageSymbolic.mileageSymbolicTests.testS02UnknownCategory) ... ok
 testS03StartType (testMileageSymbolic.mileageSymbolicTests.testS03StartType) ... ok
 testS04EndType (testMileageSymbolic.mileageSymbolicTests.testS04EndType) ... ok
@@ -20,8 +20,8 @@ testS6NonPositiveDuration (testPricingSymbolic.pricingSymbolicTests.testS6NonPos
 testS7BelowMinimumDuration (testPricingSymbolic.pricingSymbolicTests.testS7BelowMinimumDuration) ... ok
 testS8WholeHoursWithoutCap (testPricingSymbolic.pricingSymbolicTests.testS8WholeHoursWithoutCap) ... ok
 testS9WholeHoursWithCap (testPricingSymbolic.pricingSymbolicTests.testS9WholeHoursWithCap) ... ok
-System.Management.Automation.RemoteException
+
 ----------------------------------------------------------------------
-Ran 22 tests in 0.006s
-System.Management.Automation.RemoteException
+Ran 22 tests in 0.008s
+
 OK

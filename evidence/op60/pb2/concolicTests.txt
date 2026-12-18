@@ -1,4 +1,4 @@
-﻿testC01Seed (testMileageConcolic.mileageConcolicTests.testC01Seed) ... ok
+testC01Seed (testMileageConcolic.mileageConcolicTests.testC01Seed) ... ok
 testC02FlipAllowance (testMileageConcolic.mileageConcolicTests.testC02FlipAllowance) ... ok
 testC03FlipReadingOrder (testMileageConcolic.mileageConcolicTests.testC03FlipReadingOrder) ... ok
 testC04FlipEndNonNegative (testMileageConcolic.mileageConcolicTests.testC04FlipEndNonNegative) ... ok
@@ -20,8 +20,8 @@ testC08FlipKnownCategoryCondition (testPricingConcolic.pricingConcolicTests.test
 testC09FlipStartTypeCondition (testPricingConcolic.pricingConcolicTests.testC09FlipStartTypeCondition) ... ok
 testC10FlipEndTypeCondition (testPricingConcolic.pricingConcolicTests.testC10FlipEndTypeCondition) ... ok
 testC11FlipTimeZoneCompatibility (testPricingConcolic.pricingConcolicTests.testC11FlipTimeZoneCompatibility) ... ok
-System.Management.Automation.RemoteException
+
 ----------------------------------------------------------------------
-Ran 22 tests in 0.005s
-System.Management.Automation.RemoteException
+Ran 22 tests in 0.033s
+
 OK
