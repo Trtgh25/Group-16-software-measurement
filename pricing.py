@@ -1,5 +1,5 @@
 from datetime import datetime, timedelta
-from decimal import Decimal
+from decimal import Decimal, ROUND_HALF_UP
 
 
 def calcTimeCharge(carCategory, startTime, endTime):
@@ -58,4 +58,63 @@ def calcTimeCharge(carCategory, startTime, endTime):
         "durationHrs": duration / timedelta(hours=1),
         "chargedHrs": chargedHrs,
         "timeCharge": timeCharge
+    }
+def calcMileageCharge(carCategory, startMileage, endMileage):
+    tariffs = {
+        "economy": 20,
+        "standard": 25,
+        "premium": 35
+    }
+
+    includedMiles = Decimal("20")
+
+    if not isinstance(carCategory, str):
+        raise ValueError("Vehicle category must be text.")
+
+    carCategory = carCategory.strip().lower()
+
+    if carCategory not in tariffs:
+        raise ValueError("Unknown vehicle category.")
+
+    if isinstance(startMileage, bool) or not isinstance(startMileage, (int, float, Decimal)):
+        raise ValueError("Start mileage must be a number.")
+
+    if isinstance(endMileage, bool) or not isinstance(endMileage, (int, float, Decimal)):
+        raise ValueError("End mileage must be a number.")
+
+    startMileage = Decimal(str(startMileage))
+    endMileage = Decimal(str(endMileage))
+
+    if not startMileage.is_finite():
+        raise ValueError("Start mileage must be finite.")
+
+    if not endMileage.is_finite():
+        raise ValueError("End mileage must be finite.")
+
+    if startMileage < 0:
+        raise ValueError("Start mileage cannot be negative.")
+
+    if endMileage < 0:
+        raise ValueError("End mileage cannot be negative.")
+
+    if endMileage < startMileage:
+        raise ValueError("End mileage cannot be below start mileage.")
+
+    milesDriven = endMileage - startMileage
+    chargedMiles = milesDriven - includedMiles
+
+    if chargedMiles < 0:
+        chargedMiles = Decimal("0")
+
+    mileageCharge = chargedMiles * tariffs[carCategory] / Decimal("100")
+    mileageCharge = mileageCharge.quantize(
+        Decimal("0.01"), rounding=ROUND_HALF_UP
+    )
+
+    return {
+        "carCategory": carCategory,
+        "milesDriven": milesDriven,
+        "includedMiles": includedMiles,
+        "chargedMiles": chargedMiles,
+        "mileageCharge": mileageCharge
     }
