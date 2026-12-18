@@ -1,4 +1,4 @@
-﻿testChargeBool (testMembershipBranches.membershipBranchTests.testChargeBool) ... ok
+testChargeBool (testMembershipBranches.membershipBranchTests.testChargeBool) ... ok
 testChargeNegative (testMembershipBranches.membershipBranchTests.testChargeNegative) ... ok
 testChargeNonFinite (testMembershipBranches.membershipBranchTests.testChargeNonFinite) ... ok
 testChargeType (testMembershipBranches.membershipBranchTests.testChargeType) ... ok
@@ -28,8 +28,8 @@ testRejectsShortBooking (testPricingBranches.pricingBranchTests.testRejectsShort
 testRejectsUnknownCategory (testPricingBranches.pricingBranchTests.testRejectsUnknownCategory) ... ok
 testValidPartialHourBooking (testPricingBranches.pricingBranchTests.testValidPartialHourBooking) ... ok
 testValidWholeHourBooking (testPricingBranches.pricingBranchTests.testValidWholeHourBooking) ... ok
-System.Management.Automation.RemoteException
+
 ----------------------------------------------------------------------
 Ran 30 tests in 0.005s
-System.Management.Automation.RemoteException
+
 OK

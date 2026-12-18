@@ -1,4 +1,4 @@
-﻿testS01MembershipType (testMembershipSymbolic.membershipSymbolicTests.testS01MembershipType) ... ok
+testS01MembershipType (testMembershipSymbolic.membershipSymbolicTests.testS01MembershipType) ... ok
 testS02UnknownMembership (testMembershipSymbolic.membershipSymbolicTests.testS02UnknownMembership) ... ok
 testS03ChargeType (testMembershipSymbolic.membershipSymbolicTests.testS03ChargeType) ... ok
 testS04ChargeNonFinite (testMembershipSymbolic.membershipSymbolicTests.testS04ChargeNonFinite) ... ok
@@ -26,8 +26,8 @@ testS6NonPositiveDuration (testPricingSymbolic.pricingSymbolicTests.testS6NonPos
 testS7BelowMinimumDuration (testPricingSymbolic.pricingSymbolicTests.testS7BelowMinimumDuration) ... ok
 testS8WholeHoursWithoutCap (testPricingSymbolic.pricingSymbolicTests.testS8WholeHoursWithoutCap) ... ok
 testS9WholeHoursWithCap (testPricingSymbolic.pricingSymbolicTests.testS9WholeHoursWithCap) ... ok
-System.Management.Automation.RemoteException
+
 ----------------------------------------------------------------------
 Ran 28 tests in 0.005s
-System.Management.Automation.RemoteException
+
 OK

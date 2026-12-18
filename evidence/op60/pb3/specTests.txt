@@ -1,4 +1,4 @@
-﻿testChargeBreakdown (testMembershipSpec.membershipSpecTests.testChargeBreakdown) ... ok
+testChargeBreakdown (testMembershipSpec.membershipSpecTests.testChargeBreakdown) ... ok
 testDiscountRounding (testMembershipSpec.membershipSpecTests.testDiscountRounding) ... ok
 testInvalidChargeTypes (testMembershipSpec.membershipSpecTests.testInvalidChargeTypes) ... ok
 testInvalidMembershipLevels (testMembershipSpec.membershipSpecTests.testInvalidMembershipLevels) ... ok
@@ -33,8 +33,8 @@ testInvalidStartTimes (testPricing.pricingSpecTests.testInvalidStartTimes) ... o
 testMinimumDuration (testPricing.pricingSpecTests.testMinimumDuration) ... ok
 testMixedTimeZones (testPricing.pricingSpecTests.testMixedTimeZones) ... ok
 testVehicleRates (testPricing.pricingSpecTests.testVehicleRates) ... ok
-System.Management.Automation.RemoteException
+
 ----------------------------------------------------------------------
-Ran 35 tests in 0.005s
-System.Management.Automation.RemoteException
+Ran 35 tests in 0.006s
+
 OK

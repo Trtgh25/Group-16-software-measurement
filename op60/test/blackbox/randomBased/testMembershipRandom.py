@@ -64,3 +64,32 @@ class membershipRandomTests(unittest.TestCase):
             with self.subTest(sample=sample, timeCharge=timeCharge):
                 with self.assertRaises(ValueError):
                     calcMembershipDiscount("silver", timeCharge)
+
+    def testRandomNonTextMemberships(self):
+        invalidLevels = [None, True, False, 42, 3.5, [], {}]
+
+        for sample in range(20):
+            membershipLevel = self.rng.choice(invalidLevels)
+
+            with self.subTest(
+                membershipLevel=membershipLevel, sample=sample
+            ):
+                with self.assertRaisesRegex(
+                    ValueError, "Membership level must be text."
+                ):
+                    calcMembershipDiscount(membershipLevel, 100)
+
+    def testRandomNonFiniteCharges(self):
+        invalidCharges = [
+            float("nan"), float("inf"), float("-inf"),
+            Decimal("NaN"), Decimal("Infinity"), Decimal("-Infinity")
+        ]
+
+        for sample in range(20):
+            timeCharge = self.rng.choice(invalidCharges)
+
+            with self.subTest(timeCharge=timeCharge, sample=sample):
+                with self.assertRaisesRegex(
+                    ValueError, "Time charge must be finite."
+                ):
+                    calcMembershipDiscount("silver", timeCharge)
