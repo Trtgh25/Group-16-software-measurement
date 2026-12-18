@@ -1,10 +1,4 @@
-python : testC01WholeHourSeed (testPricingConcolic.pricingConcolicTests.testC01WholeHourSeed) ... ok
-At line:8 char:5
-+     python -m coverage run --branch --source=pricing --data-file=$dat ...
-+     ~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
-    + CategoryInfo          : NotSpecified: (testC01WholeHou...ourSeed) ... ok:String) [], RemoteException
-    + FullyQualifiedErrorId : NativeCommandError
- 
+testC01WholeHourSeed (testPricingConcolic.pricingConcolicTests.testC01WholeHourSeed) ... ok
 testC02FlipCapCondition (testPricingConcolic.pricingConcolicTests.testC02FlipCapCondition) ... ok
 testC03FlipRoundingCondition (testPricingConcolic.pricingConcolicTests.testC03FlipRoundingCondition) ... ok
 testC04FlipCapAfterRounding (testPricingConcolic.pricingConcolicTests.testC04FlipCapAfterRounding) ... ok
@@ -17,6 +11,6 @@ testC10FlipEndTypeCondition (testPricingConcolic.pricingConcolicTests.testC10Fli
 testC11FlipTimeZoneCompatibility (testPricingConcolic.pricingConcolicTests.testC11FlipTimeZoneCompatibility) ... ok
 
 ----------------------------------------------------------------------
-Ran 11 tests in 0.005s
+Ran 11 tests in 0.003s
 
 OK

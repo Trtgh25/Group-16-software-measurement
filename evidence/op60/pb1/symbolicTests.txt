@@ -1,10 +1,4 @@
-python : testS10PartialHoursWithoutCap (testPricingSymbolic.pricingSymbolicTests.testS10PartialHoursWithoutCap) ... ok
-At line:8 char:5
-+     python -m coverage run --branch --source=pricing --data-file=$dat ...
-+     ~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
-    + CategoryInfo          : NotSpecified: (testS10PartialH...houtCap) ... ok:String) [], RemoteException
-    + FullyQualifiedErrorId : NativeCommandError
- 
+testS10PartialHoursWithoutCap (testPricingSymbolic.pricingSymbolicTests.testS10PartialHoursWithoutCap) ... ok
 testS11PartialHoursWithCap (testPricingSymbolic.pricingSymbolicTests.testS11PartialHoursWithCap) ... ok
 testS1NonTextCategory (testPricingSymbolic.pricingSymbolicTests.testS1NonTextCategory) ... ok
 testS2UnknownCategory (testPricingSymbolic.pricingSymbolicTests.testS2UnknownCategory) ... ok
@@ -17,6 +11,6 @@ testS8WholeHoursWithoutCap (testPricingSymbolic.pricingSymbolicTests.testS8Whole
 testS9WholeHoursWithCap (testPricingSymbolic.pricingSymbolicTests.testS9WholeHoursWithCap) ... ok
 
 ----------------------------------------------------------------------
-Ran 11 tests in 0.004s
+Ran 11 tests in 0.007s
 
 OK
