@@ -1,0 +1,53 @@
+testRandomAwareTimes (testCancellationRandom.cancellationRandomTests.testRandomAwareTimes) ... ok
+testRandomCancellationBands (testCancellationRandom.cancellationRandomTests.testRandomCancellationBands) ... ok
+testRandomEarlyNoShows (testCancellationRandom.cancellationRandomTests.testRandomEarlyNoShows) ... ok
+testRandomInvalidCancellationTimes (testCancellationRandom.cancellationRandomTests.testRandomInvalidCancellationTimes) ... ok
+testRandomInvalidNoShowFlags (testCancellationRandom.cancellationRandomTests.testRandomInvalidNoShowFlags) ... ok
+testRandomInvalidStartTimes (testCancellationRandom.cancellationRandomTests.testRandomInvalidStartTimes) ... ok
+testRandomMixedTimeZones (testCancellationRandom.cancellationRandomTests.testRandomMixedTimeZones) ... ok
+testRandomNegativeCharges (testCancellationRandom.cancellationRandomTests.testRandomNegativeCharges) ... ok
+testRandomNoShows (testCancellationRandom.cancellationRandomTests.testRandomNoShows) ... ok
+testRandomNonFiniteCharges (testCancellationRandom.cancellationRandomTests.testRandomNonFiniteCharges) ... ok
+testRandomWrongChargeTypes (testCancellationRandom.cancellationRandomTests.testRandomWrongChargeTypes) ... ok
+testRandomNegativeCharges (testMembershipRandom.membershipRandomTests.testRandomNegativeCharges) ... ok
+testRandomNonFiniteCharges (testMembershipRandom.membershipRandomTests.testRandomNonFiniteCharges) ... ok
+testRandomNonTextMemberships (testMembershipRandom.membershipRandomTests.testRandomNonTextMemberships) ... ok
+testRandomUnknownMemberships (testMembershipRandom.membershipRandomTests.testRandomUnknownMemberships) ... ok
+testRandomValidCharges (testMembershipRandom.membershipRandomTests.testRandomValidCharges) ... ok
+testRandomWrongTypes (testMembershipRandom.membershipRandomTests.testRandomWrongTypes) ... ok
+testRandomChargedMileage (testMileageRandom.mileageRandomTests.testRandomChargedMileage) ... ok
+testRandomInvalidEndTypes (testMileageRandom.mileageRandomTests.testRandomInvalidEndTypes) ... ok
+testRandomInvalidStartTypes (testMileageRandom.mileageRandomTests.testRandomInvalidStartTypes) ... ok
+testRandomNegativeReadings (testMileageRandom.mileageRandomTests.testRandomNegativeReadings) ... ok
+testRandomNonFiniteEndReadings (testMileageRandom.mileageRandomTests.testRandomNonFiniteEndReadings) ... ok
+testRandomNonFiniteStartReadings (testMileageRandom.mileageRandomTests.testRandomNonFiniteStartReadings) ... ok
+testRandomNonTextCategories (testMileageRandom.mileageRandomTests.testRandomNonTextCategories) ... ok
+testRandomReversedReadings (testMileageRandom.mileageRandomTests.testRandomReversedReadings) ... ok
+testRandomUnknownCategories (testMileageRandom.mileageRandomTests.testRandomUnknownCategories) ... ok
+testRandomWithinAllowance (testMileageRandom.mileageRandomTests.testRandomWithinAllowance) ... ok
+testRandomInvalidEndTypes (testPricingRandom.pricingRandomTests.testRandomInvalidEndTypes) ... ok
+testRandomInvalidStartTypes (testPricingRandom.pricingRandomTests.testRandomInvalidStartTypes) ... ok
+testRandomMixedTimeZones (testPricingRandom.pricingRandomTests.testRandomMixedTimeZones) ... ok
+testRandomNonPositiveDurations (testPricingRandom.pricingRandomTests.testRandomNonPositiveDurations) ... ok
+testRandomNonTextCategories (testPricingRandom.pricingRandomTests.testRandomNonTextCategories) ... ok
+testRandomShortBookings (testPricingRandom.pricingRandomTests.testRandomShortBookings) ... ok
+testRandomUnknownCategories (testPricingRandom.pricingRandomTests.testRandomUnknownCategories) ... ok
+testRandomValidPrices (testPricingRandom.pricingRandomTests.testRandomValidPrices) ... ok
+testRandomWholeHourBookings (testPricingRandom.pricingRandomTests.testRandomWholeHourBookings) ... ok
+testRandomAfterExpiryDates (testPromoRandom.promoRandomTests.testRandomAfterExpiryDates) ... ok
+testRandomBeforeStartDates (testPromoRandom.promoRandomTests.testRandomBeforeStartDates) ... ok
+testRandomBelowMinimumCharges (testPromoRandom.promoRandomTests.testRandomBelowMinimumCharges) ... ok
+testRandomBlankCodes (testPromoRandom.promoRandomTests.testRandomBlankCodes) ... ok
+testRandomInactiveCodes (testPromoRandom.promoRandomTests.testRandomInactiveCodes) ... ok
+testRandomNegativeCharges (testPromoRandom.promoRandomTests.testRandomNegativeCharges) ... ok
+testRandomNonFiniteCharges (testPromoRandom.promoRandomTests.testRandomNonFiniteCharges) ... ok
+testRandomNonTextCodes (testPromoRandom.promoRandomTests.testRandomNonTextCodes) ... ok
+testRandomUnknownCodes (testPromoRandom.promoRandomTests.testRandomUnknownCodes) ... ok
+testRandomValidDiscounts (testPromoRandom.promoRandomTests.testRandomValidDiscounts) ... ok
+testRandomWrongChargeTypes (testPromoRandom.promoRandomTests.testRandomWrongChargeTypes) ... ok
+testRandomWrongDateTypes (testPromoRandom.promoRandomTests.testRandomWrongDateTypes) ... ok
+
+----------------------------------------------------------------------
+Ran 48 tests in 0.100s
+
+OK
