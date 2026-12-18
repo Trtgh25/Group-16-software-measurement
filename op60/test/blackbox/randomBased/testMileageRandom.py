@@ -97,3 +97,69 @@ class mileageRandomTests(unittest.TestCase):
             with self.subTest(sample=sample, carCategory=carCategory):
                 with self.assertRaises(ValueError):
                     calcMileageCharge(carCategory, 1000, 1050)
+
+    def testRandomNonTextCategories(self):
+        invalidCategories = [None, True, False, 42, 3.5, [], {}]
+
+        for sample in range(20):
+            carCategory = self.rng.choice(invalidCategories)
+
+            with self.subTest(carCategory=carCategory, sample=sample):
+                with self.assertRaisesRegex(
+                    ValueError, "Vehicle category must be text."
+                ):
+                    calcMileageCharge(carCategory, 1000, 1050)
+
+    def testRandomInvalidStartTypes(self):
+        invalidReadings = [None, True, False, "1000", [], {}]
+
+        for sample in range(20):
+            startMileage = self.rng.choice(invalidReadings)
+
+            with self.subTest(startMileage=startMileage, sample=sample):
+                with self.assertRaisesRegex(
+                    ValueError, "Start mileage must be a number."
+                ):
+                    calcMileageCharge("economy", startMileage, 1050)
+
+    def testRandomInvalidEndTypes(self):
+        invalidReadings = [None, True, False, "1050", [], {}]
+
+        for sample in range(20):
+            endMileage = self.rng.choice(invalidReadings)
+
+            with self.subTest(endMileage=endMileage, sample=sample):
+                with self.assertRaisesRegex(
+                    ValueError, "End mileage must be a number."
+                ):
+                    calcMileageCharge("economy", 1000, endMileage)
+
+    def testRandomNonFiniteStartReadings(self):
+        invalidReadings = [
+            float("nan"), float("inf"), float("-inf"),
+            Decimal("NaN"), Decimal("Infinity"), Decimal("-Infinity")
+        ]
+
+        for sample in range(20):
+            startMileage = self.rng.choice(invalidReadings)
+
+            with self.subTest(startMileage=startMileage, sample=sample):
+                with self.assertRaisesRegex(
+                    ValueError, "Start mileage must be finite."
+                ):
+                    calcMileageCharge("economy", startMileage, 1050)
+
+    def testRandomNonFiniteEndReadings(self):
+        invalidReadings = [
+            float("nan"), float("inf"), float("-inf"),
+            Decimal("NaN"), Decimal("Infinity"), Decimal("-Infinity")
+        ]
+
+        for sample in range(20):
+            endMileage = self.rng.choice(invalidReadings)
+
+            with self.subTest(endMileage=endMileage, sample=sample):
+                with self.assertRaisesRegex(
+                    ValueError, "End mileage must be finite."
+                ):
+                    calcMileageCharge("economy", 1000, endMileage)
