@@ -1,0 +1,15 @@
+testP1BadTypes (kb513.test.whitebox.symbolic.testIsAvailableSymbolic.isAvailableSymbolicTests.testP1BadTypes) ... ok
+testP2EndNotAfterStart (kb513.test.whitebox.symbolic.testIsAvailableSymbolic.isAvailableSymbolicTests.testP2EndNotAfterStart) ... ok
+testP3BadDuration (kb513.test.whitebox.symbolic.testIsAvailableSymbolic.isAvailableSymbolicTests.testP3BadDuration) ... ok
+testP4StatusNotAvailable (kb513.test.whitebox.symbolic.testIsAvailableSymbolic.isAvailableSymbolicTests.testP4StatusNotAvailable) ... ok
+testP5BookingClash (kb513.test.whitebox.symbolic.testIsAvailableSymbolic.isAvailableSymbolicTests.testP5BookingClash) ... ok
+testP6MaintenanceClash (kb513.test.whitebox.symbolic.testIsAvailableSymbolic.isAvailableSymbolicTests.testP6MaintenanceClash) ... ok
+testP7Free (kb513.test.whitebox.symbolic.testIsAvailableSymbolic.isAvailableSymbolicTests.testP7Free) ... ok
+testP7FreeNoLists (kb513.test.whitebox.symbolic.testIsAvailableSymbolic.isAvailableSymbolicTests.testP7FreeNoLists) ... ok
+
+----------------------------------------------------------------------
+Ran 8 tests in 0.001s
+
+OK
+
+Exit code: 0 (PASS)

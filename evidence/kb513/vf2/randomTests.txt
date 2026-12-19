@@ -1,0 +1,13 @@
+testRandomBadDurations (kb513.test.blackbox.randomBased.testIsAvailableRandom.isAvailableRandomTests.testRandomBadDurations) ... ok
+testRandomBadStatus (kb513.test.blackbox.randomBased.testIsAvailableRandom.isAvailableRandomTests.testRandomBadStatus) ... ok
+testRandomBadTimes (kb513.test.blackbox.randomBased.testIsAvailableRandom.isAvailableRandomTests.testRandomBadTimes) ... ok
+testRandomBookingClashes (kb513.test.blackbox.randomBased.testIsAvailableRandom.isAvailableRandomTests.testRandomBookingClashes) ... ok
+testRandomFreeVehicles (kb513.test.blackbox.randomBased.testIsAvailableRandom.isAvailableRandomTests.testRandomFreeVehicles) ... ok
+testRandomMaintenanceClashes (kb513.test.blackbox.randomBased.testIsAvailableRandom.isAvailableRandomTests.testRandomMaintenanceClashes) ... ok
+
+----------------------------------------------------------------------
+Ran 6 tests in 0.008s
+
+OK
+
+Exit code: 0 (PASS)

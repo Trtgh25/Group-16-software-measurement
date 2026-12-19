@@ -1,0 +1,19 @@
+testBadTimes (kb513.test.blackbox.specBased.testIsAvailableSpec.isAvailableSpecTests.testBadTimes) ... ok
+testBookingClashPartitions (kb513.test.blackbox.specBased.testIsAvailableSpec.isAvailableSpecTests.testBookingClashPartitions) ... ok
+testCleaningGapAfter (kb513.test.blackbox.specBased.testIsAvailableSpec.isAvailableSpecTests.testCleaningGapAfter) ... ok
+testCleaningGapBefore (kb513.test.blackbox.specBased.testIsAvailableSpec.isAvailableSpecTests.testCleaningGapBefore) ... ok
+testDurationBoundary (kb513.test.blackbox.specBased.testIsAvailableSpec.isAvailableSpecTests.testDurationBoundary) ... ok
+testEndNotAfterStart (kb513.test.blackbox.specBased.testIsAvailableSpec.isAvailableSpecTests.testEndNotAfterStart) ... ok
+testFarBookingsIgnored (kb513.test.blackbox.specBased.testIsAvailableSpec.isAvailableSpecTests.testFarBookingsIgnored) ... ok
+testFarMaintenanceIgnored (kb513.test.blackbox.specBased.testIsAvailableSpec.isAvailableSpecTests.testFarMaintenanceIgnored) ... ok
+testFreeVehicle (kb513.test.blackbox.specBased.testIsAvailableSpec.isAvailableSpecTests.testFreeVehicle) ... ok
+testMaintenanceClash (kb513.test.blackbox.specBased.testIsAvailableSpec.isAvailableSpecTests.testMaintenanceClash) ... ok
+testMaintenanceTouching (kb513.test.blackbox.specBased.testIsAvailableSpec.isAvailableSpecTests.testMaintenanceTouching) ... ok
+testStatusPartitions (kb513.test.blackbox.specBased.testIsAvailableSpec.isAvailableSpecTests.testStatusPartitions) ... ok
+
+----------------------------------------------------------------------
+Ran 12 tests in 0.002s
+
+OK
+
+Exit code: 0 (PASS)

@@ -1,0 +1,20 @@
+testC01Seed (kb513.test.whitebox.concolic.testIsAvailableConcolic.isAvailableConcolicTests.testC01Seed) ... ok
+testC02FlipMaintenance (kb513.test.whitebox.concolic.testIsAvailableConcolic.isAvailableConcolicTests.testC02FlipMaintenance) ... ok
+testC03MaintenanceAfter (kb513.test.whitebox.concolic.testIsAvailableConcolic.isAvailableConcolicTests.testC03MaintenanceAfter) ... ok
+testC04FlipMaintenanceStart (kb513.test.whitebox.concolic.testIsAvailableConcolic.isAvailableConcolicTests.testC04FlipMaintenanceStart) ... ok
+testC05FlipBooking (kb513.test.whitebox.concolic.testIsAvailableConcolic.isAvailableConcolicTests.testC05FlipBooking) ... ok
+testC06BookingAfter (kb513.test.whitebox.concolic.testIsAvailableConcolic.isAvailableConcolicTests.testC06BookingAfter) ... ok
+testC07FlipBookingStart (kb513.test.whitebox.concolic.testIsAvailableConcolic.isAvailableConcolicTests.testC07FlipBookingStart) ... ok
+testC08FlipStatus (kb513.test.whitebox.concolic.testIsAvailableConcolic.isAvailableConcolicTests.testC08FlipStatus) ... ok
+testC09FlipUpperHours (kb513.test.whitebox.concolic.testIsAvailableConcolic.isAvailableConcolicTests.testC09FlipUpperHours) ... ok
+testC10FlipLowerHours (kb513.test.whitebox.concolic.testIsAvailableConcolic.isAvailableConcolicTests.testC10FlipLowerHours) ... ok
+testC11FlipEnd (kb513.test.whitebox.concolic.testIsAvailableConcolic.isAvailableConcolicTests.testC11FlipEnd) ... ok
+testC12FlipEndType (kb513.test.whitebox.concolic.testIsAvailableConcolic.isAvailableConcolicTests.testC12FlipEndType) ... ok
+testC13FlipStartType (kb513.test.whitebox.concolic.testIsAvailableConcolic.isAvailableConcolicTests.testC13FlipStartType) ... ok
+
+----------------------------------------------------------------------
+Ran 13 tests in 0.002s
+
+OK
+
+Exit code: 0 (PASS)

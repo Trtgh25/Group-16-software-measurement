@@ -1,0 +1,22 @@
+testBookingClash (kb513.test.whitebox.branchBased.testIsAvailableBranches.isAvailableBranchTests.testBookingClash) ... ok
+testBookingMuchEarlier (kb513.test.whitebox.branchBased.testIsAvailableBranches.isAvailableBranchTests.testBookingMuchEarlier) ... ok
+testBookingMuchLater (kb513.test.whitebox.branchBased.testIsAvailableBranches.isAvailableBranchTests.testBookingMuchLater) ... ok
+testEndNotAfterStart (kb513.test.whitebox.branchBased.testIsAvailableBranches.isAvailableBranchTests.testEndNotAfterStart) ... ok
+testEndNotDateTime (kb513.test.whitebox.branchBased.testIsAvailableBranches.isAvailableBranchTests.testEndNotDateTime) ... ok
+testFree (kb513.test.whitebox.branchBased.testIsAvailableBranches.isAvailableBranchTests.testFree) ... ok
+testMaintenanceClash (kb513.test.whitebox.branchBased.testIsAvailableBranches.isAvailableBranchTests.testMaintenanceClash) ... ok
+testMaintenanceEarlier (kb513.test.whitebox.branchBased.testIsAvailableBranches.isAvailableBranchTests.testMaintenanceEarlier) ... ok
+testMaintenanceLater (kb513.test.whitebox.branchBased.testIsAvailableBranches.isAvailableBranchTests.testMaintenanceLater) ... ok
+testNoBookings (kb513.test.whitebox.branchBased.testIsAvailableBranches.isAvailableBranchTests.testNoBookings) ... ok
+testNoMaintenance (kb513.test.whitebox.branchBased.testIsAvailableBranches.isAvailableBranchTests.testNoMaintenance) ... ok
+testStartNotDateTime (kb513.test.whitebox.branchBased.testIsAvailableBranches.isAvailableBranchTests.testStartNotDateTime) ... ok
+testStatusNotAvailable (kb513.test.whitebox.branchBased.testIsAvailableBranches.isAvailableBranchTests.testStatusNotAvailable) ... ok
+testTooLong (kb513.test.whitebox.branchBased.testIsAvailableBranches.isAvailableBranchTests.testTooLong) ... ok
+testTooShort (kb513.test.whitebox.branchBased.testIsAvailableBranches.isAvailableBranchTests.testTooShort) ... ok
+
+----------------------------------------------------------------------
+Ran 15 tests in 0.002s
+
+OK
+
+Exit code: 0 (PASS)
