@@ -1,0 +1,19 @@
+testBookedToAvailable (kb513.test.whitebox.branchBased.testChangeStatusBranches.changeStatusBranchTests.testBookedToAvailable) ... ok
+testBookedToMaintenance (kb513.test.whitebox.branchBased.testChangeStatusBranches.changeStatusBranchTests.testBookedToMaintenance) ... ok
+testCurrentUnknown (kb513.test.whitebox.branchBased.testChangeStatusBranches.changeStatusBranchTests.testCurrentUnknown) ... ok
+testInspectionDone (kb513.test.whitebox.branchBased.testChangeStatusBranches.changeStatusBranchTests.testInspectionDone) ... ok
+testMaintenanceBadTarget (kb513.test.whitebox.branchBased.testChangeStatusBranches.changeStatusBranchTests.testMaintenanceBadTarget) ... ok
+testMaintenanceGoodTarget (kb513.test.whitebox.branchBased.testChangeStatusBranches.changeStatusBranchTests.testMaintenanceGoodTarget) ... ok
+testNewUnknown (kb513.test.whitebox.branchBased.testChangeStatusBranches.changeStatusBranchTests.testNewUnknown) ... ok
+testNoInspection (kb513.test.whitebox.branchBased.testChangeStatusBranches.changeStatusBranchTests.testNoInspection) ... ok
+testNotInMaintenance (kb513.test.whitebox.branchBased.testChangeStatusBranches.changeStatusBranchTests.testNotInMaintenance) ... ok
+testOutOfServiceToBooked (kb513.test.whitebox.branchBased.testChangeStatusBranches.changeStatusBranchTests.testOutOfServiceToBooked) ... ok
+testRetired (kb513.test.whitebox.branchBased.testChangeStatusBranches.changeStatusBranchTests.testRetired) ... ok
+testSameStatus (kb513.test.whitebox.branchBased.testChangeStatusBranches.changeStatusBranchTests.testSameStatus) ... ok
+
+----------------------------------------------------------------------
+Ran 12 tests in 0.001s
+
+OK
+
+Exit code: 0 (PASS)

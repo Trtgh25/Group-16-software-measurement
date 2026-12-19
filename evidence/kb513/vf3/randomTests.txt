@@ -1,0 +1,10 @@
+testRandomJunk (kb513.test.blackbox.randomBased.testChangeStatusRandom.changeStatusRandomTests.testRandomJunk) ... ok
+testRandomMessyText (kb513.test.blackbox.randomBased.testChangeStatusRandom.changeStatusRandomTests.testRandomMessyText) ... ok
+testRandomValidStatuses (kb513.test.blackbox.randomBased.testChangeStatusRandom.changeStatusRandomTests.testRandomValidStatuses) ... ok
+
+----------------------------------------------------------------------
+Ran 3 tests in 0.008s
+
+OK
+
+Exit code: 0 (PASS)
