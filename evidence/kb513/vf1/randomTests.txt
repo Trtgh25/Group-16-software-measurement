@@ -1,0 +1,16 @@
+testRandomBadPlates (kb513.test.blackbox.randomBased.testRegisterVehicleRandom.registerVehicleRandomTests.testRandomBadPlates) ... ok
+testRandomBadSeats (kb513.test.blackbox.randomBased.testRegisterVehicleRandom.registerVehicleRandomTests.testRandomBadSeats) ... ok
+testRandomBadTypeAndFuel (kb513.test.blackbox.randomBased.testRegisterVehicleRandom.registerVehicleRandomTests.testRandomBadTypeAndFuel) ... ok
+testRandomBadVinLengths (kb513.test.blackbox.randomBased.testRegisterVehicleRandom.registerVehicleRandomTests.testRandomBadVinLengths) ... ok
+testRandomBadYears (kb513.test.blackbox.randomBased.testRegisterVehicleRandom.registerVehicleRandomTests.testRandomBadYears) ... ok
+testRandomDuplicatePlates (kb513.test.blackbox.randomBased.testRegisterVehicleRandom.registerVehicleRandomTests.testRandomDuplicatePlates) ... ok
+testRandomSeatTypes (kb513.test.blackbox.randomBased.testRegisterVehicleRandom.registerVehicleRandomTests.testRandomSeatTypes) ... ok
+testRandomValidVehicles (kb513.test.blackbox.randomBased.testRegisterVehicleRandom.registerVehicleRandomTests.testRandomValidVehicles) ... ok
+testRandomYearTypes (kb513.test.blackbox.randomBased.testRegisterVehicleRandom.registerVehicleRandomTests.testRandomYearTypes) ... ok
+
+----------------------------------------------------------------------
+Ran 9 tests in 0.020s
+
+OK
+
+Exit code: 0 (PASS)

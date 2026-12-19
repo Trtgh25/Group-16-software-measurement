@@ -1,0 +1,21 @@
+testC01Seed (kb513.test.whitebox.concolic.testRegisterVehicleConcolic.registerVehicleConcolicTests.testC01Seed) ... ok
+testC02FlipFuel (kb513.test.whitebox.concolic.testRegisterVehicleConcolic.registerVehicleConcolicTests.testC02FlipFuel) ... ok
+testC03FlipType (kb513.test.whitebox.concolic.testRegisterVehicleConcolic.registerVehicleConcolicTests.testC03FlipType) ... ok
+testC04FlipSeatsUpper (kb513.test.whitebox.concolic.testRegisterVehicleConcolic.registerVehicleConcolicTests.testC04FlipSeatsUpper) ... ok
+testC05FlipSeatsLower (kb513.test.whitebox.concolic.testRegisterVehicleConcolic.registerVehicleConcolicTests.testC05FlipSeatsLower) ... ok
+testC06FlipSeatsType (kb513.test.whitebox.concolic.testRegisterVehicleConcolic.registerVehicleConcolicTests.testC06FlipSeatsType) ... ok
+testC07FlipYearUpper (kb513.test.whitebox.concolic.testRegisterVehicleConcolic.registerVehicleConcolicTests.testC07FlipYearUpper) ... ok
+testC08FlipYearLower (kb513.test.whitebox.concolic.testRegisterVehicleConcolic.registerVehicleConcolicTests.testC08FlipYearLower) ... ok
+testC09FlipYearType (kb513.test.whitebox.concolic.testRegisterVehicleConcolic.registerVehicleConcolicTests.testC09FlipYearType) ... ok
+testC10FlipVinLength (kb513.test.whitebox.concolic.testRegisterVehicleConcolic.registerVehicleConcolicTests.testC10FlipVinLength) ... ok
+testC11FlipVinType (kb513.test.whitebox.concolic.testRegisterVehicleConcolic.registerVehicleConcolicTests.testC11FlipVinType) ... ok
+testC12FlipDuplicate (kb513.test.whitebox.concolic.testRegisterVehicleConcolic.registerVehicleConcolicTests.testC12FlipDuplicate) ... ok
+testC13FlipBlankPlate (kb513.test.whitebox.concolic.testRegisterVehicleConcolic.registerVehicleConcolicTests.testC13FlipBlankPlate) ... ok
+testC14FlipPlateType (kb513.test.whitebox.concolic.testRegisterVehicleConcolic.registerVehicleConcolicTests.testC14FlipPlateType) ... ok
+
+----------------------------------------------------------------------
+Ran 14 tests in 0.001s
+
+OK
+
+Exit code: 0 (PASS)

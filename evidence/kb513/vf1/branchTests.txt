@@ -1,0 +1,23 @@
+testPlateBlank (kb513.test.whitebox.branchBased.testRegisterVehicleBranches.registerVehicleBranchTests.testPlateBlank) ... ok
+testPlateDuplicate (kb513.test.whitebox.branchBased.testRegisterVehicleBranches.registerVehicleBranchTests.testPlateDuplicate) ... ok
+testPlateNotText (kb513.test.whitebox.branchBased.testRegisterVehicleBranches.registerVehicleBranchTests.testPlateNotText) ... ok
+testRegistered (kb513.test.whitebox.branchBased.testRegisterVehicleBranches.registerVehicleBranchTests.testRegistered) ... ok
+testSeatsIsBool (kb513.test.whitebox.branchBased.testRegisterVehicleBranches.registerVehicleBranchTests.testSeatsIsBool) ... ok
+testSeatsIsText (kb513.test.whitebox.branchBased.testRegisterVehicleBranches.registerVehicleBranchTests.testSeatsIsText) ... ok
+testSeatsTooFew (kb513.test.whitebox.branchBased.testRegisterVehicleBranches.registerVehicleBranchTests.testSeatsTooFew) ... ok
+testSeatsTooMany (kb513.test.whitebox.branchBased.testRegisterVehicleBranches.registerVehicleBranchTests.testSeatsTooMany) ... ok
+testUnknownFuel (kb513.test.whitebox.branchBased.testRegisterVehicleBranches.registerVehicleBranchTests.testUnknownFuel) ... ok
+testUnknownType (kb513.test.whitebox.branchBased.testRegisterVehicleBranches.registerVehicleBranchTests.testUnknownType) ... ok
+testVinNotText (kb513.test.whitebox.branchBased.testRegisterVehicleBranches.registerVehicleBranchTests.testVinNotText) ... ok
+testVinWrongLength (kb513.test.whitebox.branchBased.testRegisterVehicleBranches.registerVehicleBranchTests.testVinWrongLength) ... ok
+testYearInFuture (kb513.test.whitebox.branchBased.testRegisterVehicleBranches.registerVehicleBranchTests.testYearInFuture) ... ok
+testYearIsBool (kb513.test.whitebox.branchBased.testRegisterVehicleBranches.registerVehicleBranchTests.testYearIsBool) ... ok
+testYearIsText (kb513.test.whitebox.branchBased.testRegisterVehicleBranches.registerVehicleBranchTests.testYearIsText) ... ok
+testYearTooOld (kb513.test.whitebox.branchBased.testRegisterVehicleBranches.registerVehicleBranchTests.testYearTooOld) ... ok
+
+----------------------------------------------------------------------
+Ran 16 tests in 0.001s
+
+OK
+
+Exit code: 0 (PASS)
