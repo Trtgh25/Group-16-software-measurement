@@ -1,0 +1,21 @@
+testBadVehicle (kb513.test.whitebox.branchBased.testMaintenanceDueBranches.maintenanceDueBranchTests.testBadVehicle) ... ok
+testElectricLongerInterval (kb513.test.whitebox.branchBased.testMaintenanceDueBranches.maintenanceDueBranchTests.testElectricLongerInterval) ... ok
+testLastInFuture (kb513.test.whitebox.branchBased.testMaintenanceDueBranches.maintenanceDueBranchTests.testLastInFuture) ... ok
+testLastNotDate (kb513.test.whitebox.branchBased.testMaintenanceDueBranches.maintenanceDueBranchTests.testLastNotDate) ... ok
+testMileageCritical (kb513.test.whitebox.branchBased.testMaintenanceDueBranches.maintenanceDueBranchTests.testMileageCritical) ... ok
+testMileageDueSoon (kb513.test.whitebox.branchBased.testMaintenanceDueBranches.maintenanceDueBranchTests.testMileageDueSoon) ... ok
+testMileageOk (kb513.test.whitebox.branchBased.testMaintenanceDueBranches.maintenanceDueBranchTests.testMileageOk) ... ok
+testMileageOverdue (kb513.test.whitebox.branchBased.testMaintenanceDueBranches.maintenanceDueBranchTests.testMileageOverdue) ... ok
+testMilesNegative (kb513.test.whitebox.branchBased.testMaintenanceDueBranches.maintenanceDueBranchTests.testMilesNegative) ... ok
+testMilesNotNumber (kb513.test.whitebox.branchBased.testMaintenanceDueBranches.maintenanceDueBranchTests.testMilesNotNumber) ... ok
+testTimeDueSoon (kb513.test.whitebox.branchBased.testMaintenanceDueBranches.maintenanceDueBranchTests.testTimeDueSoon) ... ok
+testTimeOk (kb513.test.whitebox.branchBased.testMaintenanceDueBranches.maintenanceDueBranchTests.testTimeOk) ... ok
+testTimeOverdue (kb513.test.whitebox.branchBased.testMaintenanceDueBranches.maintenanceDueBranchTests.testTimeOverdue) ... ok
+testTodayNotDate (kb513.test.whitebox.branchBased.testMaintenanceDueBranches.maintenanceDueBranchTests.testTodayNotDate) ... ok
+
+----------------------------------------------------------------------
+Ran 14 tests in 0.001s
+
+OK
+
+Exit code: 0 (PASS)

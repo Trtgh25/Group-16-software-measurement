@@ -1,0 +1,12 @@
+testElectricVanInterval (kb513.test.whitebox.symbolic.testMaintenanceDueSymbolic.maintenanceDueSymbolicTests.testElectricVanInterval) ... ok
+testP1BadVehicle (kb513.test.whitebox.symbolic.testMaintenanceDueSymbolic.maintenanceDueSymbolicTests.testP1BadVehicle) ... ok
+testP2BadMiles (kb513.test.whitebox.symbolic.testMaintenanceDueSymbolic.maintenanceDueSymbolicTests.testP2BadMiles) ... ok
+testP3BadDates (kb513.test.whitebox.symbolic.testMaintenanceDueSymbolic.maintenanceDueSymbolicTests.testP3BadDates) ... ok
+testP4toP15 (kb513.test.whitebox.symbolic.testMaintenanceDueSymbolic.maintenanceDueSymbolicTests.testP4toP15) ... ok
+
+----------------------------------------------------------------------
+Ran 5 tests in 0.001s
+
+OK
+
+Exit code: 0 (PASS)

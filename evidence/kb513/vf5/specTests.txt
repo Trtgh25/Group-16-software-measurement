@@ -1,0 +1,18 @@
+testBadDates (kb513.test.blackbox.specBased.testMaintenanceDueSpec.maintenanceDueSpecTests.testBadDates) ... ok
+testBadMiles (kb513.test.blackbox.specBased.testMaintenanceDueSpec.maintenanceDueSpecTests.testBadMiles) ... ok
+testBadVehicle (kb513.test.blackbox.specBased.testMaintenanceDueSpec.maintenanceDueSpecTests.testBadVehicle) ... ok
+testCarMileage (kb513.test.blackbox.specBased.testMaintenanceDueSpec.maintenanceDueSpecTests.testCarMileage) ... ok
+testElectricCarMileage (kb513.test.blackbox.specBased.testMaintenanceDueSpec.maintenanceDueSpecTests.testElectricCarMileage) ... ok
+testElectricVanMileage (kb513.test.blackbox.specBased.testMaintenanceDueSpec.maintenanceDueSpecTests.testElectricVanMileage) ... ok
+testFuelsAndTidyText (kb513.test.blackbox.specBased.testMaintenanceDueSpec.maintenanceDueSpecTests.testFuelsAndTidyText) ... ok
+testServiceToday (kb513.test.blackbox.specBased.testMaintenanceDueSpec.maintenanceDueSpecTests.testServiceToday) ... ok
+testTimeBoundaries (kb513.test.blackbox.specBased.testMaintenanceDueSpec.maintenanceDueSpecTests.testTimeBoundaries) ... ok
+testVanMileage (kb513.test.blackbox.specBased.testMaintenanceDueSpec.maintenanceDueSpecTests.testVanMileage) ... ok
+testWorseOfTheTwo (kb513.test.blackbox.specBased.testMaintenanceDueSpec.maintenanceDueSpecTests.testWorseOfTheTwo) ... ok
+
+----------------------------------------------------------------------
+Ran 11 tests in 0.002s
+
+OK
+
+Exit code: 0 (PASS)

@@ -1,0 +1,21 @@
+testC01Seed (kb513.test.whitebox.concolic.testMaintenanceDueConcolic.maintenanceDueConcolicTests.testC01Seed) ... ok
+testC02FlipDueSoonMiles (kb513.test.whitebox.concolic.testMaintenanceDueConcolic.maintenanceDueConcolicTests.testC02FlipDueSoonMiles) ... ok
+testC03FlipOverdueMiles (kb513.test.whitebox.concolic.testMaintenanceDueConcolic.maintenanceDueConcolicTests.testC03FlipOverdueMiles) ... ok
+testC04FlipCriticalMiles (kb513.test.whitebox.concolic.testMaintenanceDueConcolic.maintenanceDueConcolicTests.testC04FlipCriticalMiles) ... ok
+testC05FlipDueSoonTime (kb513.test.whitebox.concolic.testMaintenanceDueConcolic.maintenanceDueConcolicTests.testC05FlipDueSoonTime) ... ok
+testC06FlipOverdueTime (kb513.test.whitebox.concolic.testMaintenanceDueConcolic.maintenanceDueConcolicTests.testC06FlipOverdueTime) ... ok
+testC07FlipElectric (kb513.test.whitebox.concolic.testMaintenanceDueConcolic.maintenanceDueConcolicTests.testC07FlipElectric) ... ok
+testC08FlipFutureService (kb513.test.whitebox.concolic.testMaintenanceDueConcolic.maintenanceDueConcolicTests.testC08FlipFutureService) ... ok
+testC09FlipTodayType (kb513.test.whitebox.concolic.testMaintenanceDueConcolic.maintenanceDueConcolicTests.testC09FlipTodayType) ... ok
+testC10FlipLastType (kb513.test.whitebox.concolic.testMaintenanceDueConcolic.maintenanceDueConcolicTests.testC10FlipLastType) ... ok
+testC11FlipNegativeMiles (kb513.test.whitebox.concolic.testMaintenanceDueConcolic.maintenanceDueConcolicTests.testC11FlipNegativeMiles) ... ok
+testC12FlipMilesType (kb513.test.whitebox.concolic.testMaintenanceDueConcolic.maintenanceDueConcolicTests.testC12FlipMilesType) ... ok
+testC13FlipVehicle (kb513.test.whitebox.concolic.testMaintenanceDueConcolic.maintenanceDueConcolicTests.testC13FlipVehicle) ... ok
+testC14Van (kb513.test.whitebox.concolic.testMaintenanceDueConcolic.maintenanceDueConcolicTests.testC14Van) ... ok
+
+----------------------------------------------------------------------
+Ran 14 tests in 0.001s
+
+OK
+
+Exit code: 0 (PASS)
