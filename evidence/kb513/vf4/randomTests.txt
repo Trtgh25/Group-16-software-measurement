@@ -1,0 +1,16 @@
+testRandomBadDates (kb513.test.blackbox.randomBased.testScheduleMaintenanceRandom.scheduleMaintenanceRandomTests.testRandomBadDates) ... ok
+testRandomBadHours (kb513.test.blackbox.randomBased.testScheduleMaintenanceRandom.scheduleMaintenanceRandomTests.testRandomBadHours) ... ok
+testRandomBadKinds (kb513.test.blackbox.randomBased.testScheduleMaintenanceRandom.scheduleMaintenanceRandomTests.testRandomBadKinds) ... ok
+testRandomBadVehicleCounts (kb513.test.blackbox.randomBased.testScheduleMaintenanceRandom.scheduleMaintenanceRandomTests.testRandomBadVehicleCounts) ... ok
+testRandomClashes (kb513.test.blackbox.randomBased.testScheduleMaintenanceRandom.scheduleMaintenanceRandomTests.testRandomClashes) ... ok
+testRandomFullDays (kb513.test.blackbox.randomBased.testScheduleMaintenanceRandom.scheduleMaintenanceRandomTests.testRandomFullDays) ... ok
+testRandomGoodBookings (kb513.test.blackbox.randomBased.testScheduleMaintenanceRandom.scheduleMaintenanceRandomTests.testRandomGoodBookings) ... ok
+testRandomPastDates (kb513.test.blackbox.randomBased.testScheduleMaintenanceRandom.scheduleMaintenanceRandomTests.testRandomPastDates) ... ok
+testRandomUrgentRepairs (kb513.test.blackbox.randomBased.testScheduleMaintenanceRandom.scheduleMaintenanceRandomTests.testRandomUrgentRepairs) ... ok
+
+----------------------------------------------------------------------
+Ran 9 tests in 0.009s
+
+OK
+
+Exit code: 0 (PASS)
