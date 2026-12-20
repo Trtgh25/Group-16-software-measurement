@@ -1,0 +1,15 @@
+testP1BadDates (kb513.test.whitebox.symbolic.testScheduleMaintenanceSymbolic.scheduleMaintenanceSymbolicTests.testP1BadDates) ... ok
+testP2Past (kb513.test.whitebox.symbolic.testScheduleMaintenanceSymbolic.scheduleMaintenanceSymbolicTests.testP2Past) ... ok
+testP3BadKind (kb513.test.whitebox.symbolic.testScheduleMaintenanceSymbolic.scheduleMaintenanceSymbolicTests.testP3BadKind) ... ok
+testP4BadHours (kb513.test.whitebox.symbolic.testScheduleMaintenanceSymbolic.scheduleMaintenanceSymbolicTests.testP4BadHours) ... ok
+testP5BadCount (kb513.test.whitebox.symbolic.testScheduleMaintenanceSymbolic.scheduleMaintenanceSymbolicTests.testP5BadCount) ... ok
+testP6ClashNotUrgent (kb513.test.whitebox.symbolic.testScheduleMaintenanceSymbolic.scheduleMaintenanceSymbolicTests.testP6ClashNotUrgent) ... ok
+testP7DayFull (kb513.test.whitebox.symbolic.testScheduleMaintenanceSymbolic.scheduleMaintenanceSymbolicTests.testP7DayFull) ... ok
+testP8Scheduled (kb513.test.whitebox.symbolic.testScheduleMaintenanceSymbolic.scheduleMaintenanceSymbolicTests.testP8Scheduled) ... ok
+
+----------------------------------------------------------------------
+Ran 8 tests in 0.002s
+
+OK
+
+Exit code: 0 (PASS)

@@ -1,0 +1,21 @@
+testBadKind (kb513.test.whitebox.branchBased.testScheduleMaintenanceBranches.scheduleMaintenanceBranchTests.testBadKind) ... ok
+testBooked (kb513.test.whitebox.branchBased.testScheduleMaintenanceBranches.scheduleMaintenanceBranchTests.testBooked) ... ok
+testClashNotUrgent (kb513.test.whitebox.branchBased.testScheduleMaintenanceBranches.scheduleMaintenanceBranchTests.testClashNotUrgent) ... ok
+testCountNegative (kb513.test.whitebox.branchBased.testScheduleMaintenanceBranches.scheduleMaintenanceBranchTests.testCountNegative) ... ok
+testCountNotInt (kb513.test.whitebox.branchBased.testScheduleMaintenanceBranches.scheduleMaintenanceBranchTests.testCountNotInt) ... ok
+testDateNotDate (kb513.test.whitebox.branchBased.testScheduleMaintenanceBranches.scheduleMaintenanceBranchTests.testDateNotDate) ... ok
+testDayFull (kb513.test.whitebox.branchBased.testScheduleMaintenanceBranches.scheduleMaintenanceBranchTests.testDayFull) ... ok
+testHoursNotNumber (kb513.test.whitebox.branchBased.testScheduleMaintenanceBranches.scheduleMaintenanceBranchTests.testHoursNotNumber) ... ok
+testHoursOutOfRange (kb513.test.whitebox.branchBased.testScheduleMaintenanceBranches.scheduleMaintenanceBranchTests.testHoursOutOfRange) ... ok
+testNoClash (kb513.test.whitebox.branchBased.testScheduleMaintenanceBranches.scheduleMaintenanceBranchTests.testNoClash) ... ok
+testPastDate (kb513.test.whitebox.branchBased.testScheduleMaintenanceBranches.scheduleMaintenanceBranchTests.testPastDate) ... ok
+testRepairLater (kb513.test.whitebox.branchBased.testScheduleMaintenanceBranches.scheduleMaintenanceBranchTests.testRepairLater) ... ok
+testTodayNotDate (kb513.test.whitebox.branchBased.testScheduleMaintenanceBranches.scheduleMaintenanceBranchTests.testTodayNotDate) ... ok
+testUrgentRepair (kb513.test.whitebox.branchBased.testScheduleMaintenanceBranches.scheduleMaintenanceBranchTests.testUrgentRepair) ... ok
+
+----------------------------------------------------------------------
+Ran 14 tests in 0.002s
+
+OK
+
+Exit code: 0 (PASS)

@@ -1,0 +1,21 @@
+testC01Seed (kb513.test.whitebox.concolic.testScheduleMaintenanceConcolic.scheduleMaintenanceConcolicTests.testC01Seed) ... ok
+testC02FlipVehicles (kb513.test.whitebox.concolic.testScheduleMaintenanceConcolic.scheduleMaintenanceConcolicTests.testC02FlipVehicles) ... ok
+testC03FlipClash (kb513.test.whitebox.concolic.testScheduleMaintenanceConcolic.scheduleMaintenanceConcolicTests.testC03FlipClash) ... ok
+testC04FlipUrgent (kb513.test.whitebox.concolic.testScheduleMaintenanceConcolic.scheduleMaintenanceConcolicTests.testC04FlipUrgent) ... ok
+testC05FlipUrgentDate (kb513.test.whitebox.concolic.testScheduleMaintenanceConcolic.scheduleMaintenanceConcolicTests.testC05FlipUrgentDate) ... ok
+testC06FlipNegativeCount (kb513.test.whitebox.concolic.testScheduleMaintenanceConcolic.scheduleMaintenanceConcolicTests.testC06FlipNegativeCount) ... ok
+testC07FlipCountType (kb513.test.whitebox.concolic.testScheduleMaintenanceConcolic.scheduleMaintenanceConcolicTests.testC07FlipCountType) ... ok
+testC08FlipHighHours (kb513.test.whitebox.concolic.testScheduleMaintenanceConcolic.scheduleMaintenanceConcolicTests.testC08FlipHighHours) ... ok
+testC09FlipLowHours (kb513.test.whitebox.concolic.testScheduleMaintenanceConcolic.scheduleMaintenanceConcolicTests.testC09FlipLowHours) ... ok
+testC10FlipHoursType (kb513.test.whitebox.concolic.testScheduleMaintenanceConcolic.scheduleMaintenanceConcolicTests.testC10FlipHoursType) ... ok
+testC11FlipKind (kb513.test.whitebox.concolic.testScheduleMaintenanceConcolic.scheduleMaintenanceConcolicTests.testC11FlipKind) ... ok
+testC12FlipPast (kb513.test.whitebox.concolic.testScheduleMaintenanceConcolic.scheduleMaintenanceConcolicTests.testC12FlipPast) ... ok
+testC13FlipDateType (kb513.test.whitebox.concolic.testScheduleMaintenanceConcolic.scheduleMaintenanceConcolicTests.testC13FlipDateType) ... ok
+testC14FlipTodayType (kb513.test.whitebox.concolic.testScheduleMaintenanceConcolic.scheduleMaintenanceConcolicTests.testC14FlipTodayType) ... ok
+
+----------------------------------------------------------------------
+Ran 14 tests in 0.002s
+
+OK
+
+Exit code: 0 (PASS)

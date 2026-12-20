@@ -1,0 +1,22 @@
+testBadDates (kb513.test.blackbox.specBased.testScheduleMaintenanceSpec.scheduleMaintenanceSpecTests.testBadDates) ... ok
+testBadHours (kb513.test.blackbox.specBased.testScheduleMaintenanceSpec.scheduleMaintenanceSpecTests.testBadHours) ... ok
+testBadKinds (kb513.test.blackbox.specBased.testScheduleMaintenanceSpec.scheduleMaintenanceSpecTests.testBadKinds) ... ok
+testBadToday (kb513.test.blackbox.specBased.testScheduleMaintenanceSpec.scheduleMaintenanceSpecTests.testBadToday) ... ok
+testBadVehicleCount (kb513.test.blackbox.specBased.testScheduleMaintenanceSpec.scheduleMaintenanceSpecTests.testBadVehicleCount) ... ok
+testClashRejected (kb513.test.blackbox.specBased.testScheduleMaintenanceSpec.scheduleMaintenanceSpecTests.testClashRejected) ... ok
+testDateBoundary (kb513.test.blackbox.specBased.testScheduleMaintenanceSpec.scheduleMaintenanceSpecTests.testDateBoundary) ... ok
+testHoursBoundary (kb513.test.blackbox.specBased.testScheduleMaintenanceSpec.scheduleMaintenanceSpecTests.testHoursBoundary) ... ok
+testInspectionToday (kb513.test.blackbox.specBased.testScheduleMaintenanceSpec.scheduleMaintenanceSpecTests.testInspectionToday) ... ok
+testKinds (kb513.test.blackbox.specBased.testScheduleMaintenanceSpec.scheduleMaintenanceSpecTests.testKinds) ... ok
+testNormalBooking (kb513.test.blackbox.specBased.testScheduleMaintenanceSpec.scheduleMaintenanceSpecTests.testNormalBooking) ... ok
+testRepairNotToday (kb513.test.blackbox.specBased.testScheduleMaintenanceSpec.scheduleMaintenanceSpecTests.testRepairNotToday) ... ok
+testUrgentRepairAllowed (kb513.test.blackbox.specBased.testScheduleMaintenanceSpec.scheduleMaintenanceSpecTests.testUrgentRepairAllowed) ... ok
+testUrgentRepairStillLimited (kb513.test.blackbox.specBased.testScheduleMaintenanceSpec.scheduleMaintenanceSpecTests.testUrgentRepairStillLimited) ... ok
+testVehiclesBoundary (kb513.test.blackbox.specBased.testScheduleMaintenanceSpec.scheduleMaintenanceSpecTests.testVehiclesBoundary) ... ok
+
+----------------------------------------------------------------------
+Ran 15 tests in 0.003s
+
+OK
+
+Exit code: 0 (PASS)
