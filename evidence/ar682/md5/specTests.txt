@@ -1,0 +1,16 @@
+testAllValid (ar682.test.blackbox.specBased.testDocumentsSpec.documentsSpecTests.testAllValid) ... ok
+testBadTypes (ar682.test.blackbox.specBased.testDocumentsSpec.documentsSpecTests.testBadTypes) ... ok
+testIdExpiryBoundaries (ar682.test.blackbox.specBased.testDocumentsSpec.documentsSpecTests.testIdExpiryBoundaries) ... ok
+testIdTypes (ar682.test.blackbox.specBased.testDocumentsSpec.documentsSpecTests.testIdTypes) ... ok
+testMatching (ar682.test.blackbox.specBased.testDocumentsSpec.documentsSpecTests.testMatching) ... ok
+testMissingFields (ar682.test.blackbox.specBased.testDocumentsSpec.documentsSpecTests.testMissingFields) ... ok
+testProofDateBoundaries (ar682.test.blackbox.specBased.testDocumentsSpec.documentsSpecTests.testProofDateBoundaries) ... ok
+testProofTypes (ar682.test.blackbox.specBased.testDocumentsSpec.documentsSpecTests.testProofTypes) ... ok
+testRentalEndBoundary (ar682.test.blackbox.specBased.testDocumentsSpec.documentsSpecTests.testRentalEndBoundary) ... ok
+
+----------------------------------------------------------------------
+Ran 9 tests in 0.004s
+
+OK
+
+Exit code: 0 (PASS)
