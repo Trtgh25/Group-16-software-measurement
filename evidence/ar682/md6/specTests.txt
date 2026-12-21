@@ -1,0 +1,15 @@
+testEveryReasonListed (ar682.test.blackbox.specBased.testSummarySpec.summarySpecTests.testEveryReasonListed) ... ok
+testFullyApproved (ar682.test.blackbox.specBased.testSummarySpec.summarySpecTests.testFullyApproved) ... ok
+testInvalidInputs (ar682.test.blackbox.specBased.testSummarySpec.summarySpecTests.testInvalidInputs) ... ok
+testOneRejected (ar682.test.blackbox.specBased.testSummarySpec.summarySpecTests.testOneRejected) ... ok
+testPending (ar682.test.blackbox.specBased.testSummarySpec.summarySpecTests.testPending) ... ok
+testRejectedBeatsPending (ar682.test.blackbox.specBased.testSummarySpec.summarySpecTests.testRejectedBeatsPending) ... ok
+testRestrictedNormalCar (ar682.test.blackbox.specBased.testSummarySpec.summarySpecTests.testRestrictedNormalCar) ... ok
+testRestrictedSpecialCar (ar682.test.blackbox.specBased.testSummarySpec.summarySpecTests.testRestrictedSpecialCar) ... ok
+
+----------------------------------------------------------------------
+Ran 8 tests in 0.002s
+
+OK
+
+Exit code: 0 (PASS)

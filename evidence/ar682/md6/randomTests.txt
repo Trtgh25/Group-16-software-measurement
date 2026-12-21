@@ -1,0 +1,10 @@
+testRandomBadCategory (ar682.test.blackbox.randomBased.testSummaryRandom.summaryRandomTests.testRandomBadCategory) ... ok
+testRandomCombinations (ar682.test.blackbox.randomBased.testSummaryRandom.summaryRandomTests.testRandomCombinations) ... ok
+testRandomUnknownResults (ar682.test.blackbox.randomBased.testSummaryRandom.summaryRandomTests.testRandomUnknownResults) ... ok
+
+----------------------------------------------------------------------
+Ran 3 tests in 0.005s
+
+OK
+
+Exit code: 0 (PASS)

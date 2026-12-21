@@ -1,0 +1,15 @@
+testP1BadCategory (ar682.test.whitebox.symbolic.testSummarySymbolic.summarySymbolicTests.testP1BadCategory) ... ok
+testP2UnknownResult (ar682.test.whitebox.symbolic.testSummarySymbolic.summarySymbolicTests.testP2UnknownResult) ... ok
+testP3CheckInvalid (ar682.test.whitebox.symbolic.testSummarySymbolic.summarySymbolicTests.testP3CheckInvalid) ... ok
+testP4Rejected (ar682.test.whitebox.symbolic.testSummarySymbolic.summarySymbolicTests.testP4Rejected) ... ok
+testP5Pending (ar682.test.whitebox.symbolic.testSummarySymbolic.summarySymbolicTests.testP5Pending) ... ok
+testP6AllCars (ar682.test.whitebox.symbolic.testSummarySymbolic.summarySymbolicTests.testP6AllCars) ... ok
+testP7RestrictedSpecial (ar682.test.whitebox.symbolic.testSummarySymbolic.summarySymbolicTests.testP7RestrictedSpecial) ... ok
+testP8RestrictedNormal (ar682.test.whitebox.symbolic.testSummarySymbolic.summarySymbolicTests.testP8RestrictedNormal) ... ok
+
+----------------------------------------------------------------------
+Ran 8 tests in 0.002s
+
+OK
+
+Exit code: 0 (PASS)
