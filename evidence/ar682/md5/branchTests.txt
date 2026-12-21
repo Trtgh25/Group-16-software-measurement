@@ -1,0 +1,21 @@
+testAddress (ar682.test.whitebox.branchBased.testDocumentsBranches.documentsBranchTests.testAddress) ... ok
+testApproved (ar682.test.whitebox.branchBased.testDocumentsBranches.documentsBranchTests.testApproved) ... ok
+testBlankText (ar682.test.whitebox.branchBased.testDocumentsBranches.documentsBranchTests.testBlankText) ... ok
+testIdExpired (ar682.test.whitebox.branchBased.testDocumentsBranches.documentsBranchTests.testIdExpired) ... ok
+testIdExpiresDuringRental (ar682.test.whitebox.branchBased.testDocumentsBranches.documentsBranchTests.testIdExpiresDuringRental) ... ok
+testIdName (ar682.test.whitebox.branchBased.testDocumentsBranches.documentsBranchTests.testIdName) ... ok
+testIdType (ar682.test.whitebox.branchBased.testDocumentsBranches.documentsBranchTests.testIdType) ... ok
+testMissing (ar682.test.whitebox.branchBased.testDocumentsBranches.documentsBranchTests.testMissing) ... ok
+testNotDate (ar682.test.whitebox.branchBased.testDocumentsBranches.documentsBranchTests.testNotDate) ... ok
+testProofFuture (ar682.test.whitebox.branchBased.testDocumentsBranches.documentsBranchTests.testProofFuture) ... ok
+testProofName (ar682.test.whitebox.branchBased.testDocumentsBranches.documentsBranchTests.testProofName) ... ok
+testProofOld (ar682.test.whitebox.branchBased.testDocumentsBranches.documentsBranchTests.testProofOld) ... ok
+testProofType (ar682.test.whitebox.branchBased.testDocumentsBranches.documentsBranchTests.testProofType) ... ok
+testRentalEndPast (ar682.test.whitebox.branchBased.testDocumentsBranches.documentsBranchTests.testRentalEndPast) ... ok
+
+----------------------------------------------------------------------
+Ran 14 tests in 0.004s
+
+OK
+
+Exit code: 0 (PASS)
