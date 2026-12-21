@@ -1,0 +1,21 @@
+testBadReadings (kb513.test.blackbox.specBased.testUpdateMileageSpec.updateMileageSpecTests.testBadReadings) ... ok
+testBadVehicle (kb513.test.blackbox.specBased.testUpdateMileageSpec.updateMileageSpecTests.testBadVehicle) ... ok
+testCarFlags (kb513.test.blackbox.specBased.testUpdateMileageSpec.updateMileageSpecTests.testCarFlags) ... ok
+testElectricCarFlags (kb513.test.blackbox.specBased.testUpdateMileageSpec.updateMileageSpecTests.testElectricCarFlags) ... ok
+testElectricVanFlags (kb513.test.blackbox.specBased.testUpdateMileageSpec.updateMileageSpecTests.testElectricVanFlags) ... ok
+testFlagUsesLastService (kb513.test.blackbox.specBased.testUpdateMileageSpec.updateMileageSpecTests.testFlagUsesLastService) ... ok
+testLastServiceAboveCurrent (kb513.test.blackbox.specBased.testUpdateMileageSpec.updateMileageSpecTests.testLastServiceAboveCurrent) ... ok
+testLowerReading (kb513.test.blackbox.specBased.testUpdateMileageSpec.updateMileageSpecTests.testLowerReading) ... ok
+testNormalUpdate (kb513.test.blackbox.specBased.testUpdateMileageSpec.updateMileageSpecTests.testNormalUpdate) ... ok
+testOtherStatuses (kb513.test.blackbox.specBased.testUpdateMileageSpec.updateMileageSpecTests.testOtherStatuses) ... ok
+testRetiredRejected (kb513.test.blackbox.specBased.testUpdateMileageSpec.updateMileageSpecTests.testRetiredRejected) ... ok
+testSuspiciousJump (kb513.test.blackbox.specBased.testUpdateMileageSpec.updateMileageSpecTests.testSuspiciousJump) ... ok
+testVanFlags (kb513.test.blackbox.specBased.testUpdateMileageSpec.updateMileageSpecTests.testVanFlags) ... ok
+testZeroReadings (kb513.test.blackbox.specBased.testUpdateMileageSpec.updateMileageSpecTests.testZeroReadings) ... ok
+
+----------------------------------------------------------------------
+Ran 14 tests in 0.002s
+
+OK
+
+Exit code: 0 (PASS)

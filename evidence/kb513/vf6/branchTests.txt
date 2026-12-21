@@ -1,0 +1,19 @@
+testBadCurrent (kb513.test.whitebox.branchBased.testUpdateMileageBranches.updateMileageBranchTests.testBadCurrent) ... ok
+testBadLast (kb513.test.whitebox.branchBased.testUpdateMileageBranches.updateMileageBranchTests.testBadLast) ... ok
+testBadNew (kb513.test.whitebox.branchBased.testUpdateMileageBranches.updateMileageBranchTests.testBadNew) ... ok
+testBadVehicle (kb513.test.whitebox.branchBased.testUpdateMileageBranches.updateMileageBranchTests.testBadVehicle) ... ok
+testElectric (kb513.test.whitebox.branchBased.testUpdateMileageBranches.updateMileageBranchTests.testElectric) ... ok
+testLastAboveCurrent (kb513.test.whitebox.branchBased.testUpdateMileageBranches.updateMileageBranchTests.testLastAboveCurrent) ... ok
+testLower (kb513.test.whitebox.branchBased.testUpdateMileageBranches.updateMileageBranchTests.testLower) ... ok
+testNoFlag (kb513.test.whitebox.branchBased.testUpdateMileageBranches.updateMileageBranchTests.testNoFlag) ... ok
+testRetired (kb513.test.whitebox.branchBased.testUpdateMileageBranches.updateMileageBranchTests.testRetired) ... ok
+testServiceNeeded (kb513.test.whitebox.branchBased.testUpdateMileageBranches.updateMileageBranchTests.testServiceNeeded) ... ok
+testServiceSoon (kb513.test.whitebox.branchBased.testUpdateMileageBranches.updateMileageBranchTests.testServiceSoon) ... ok
+testSuspicious (kb513.test.whitebox.branchBased.testUpdateMileageBranches.updateMileageBranchTests.testSuspicious) ... ok
+
+----------------------------------------------------------------------
+Ran 12 tests in 0.001s
+
+OK
+
+Exit code: 0 (PASS)

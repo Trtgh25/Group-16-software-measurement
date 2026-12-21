@@ -1,0 +1,18 @@
+testP10ElectricSoon (kb513.test.whitebox.symbolic.testUpdateMileageSymbolic.updateMileageSymbolicTests.testP10ElectricSoon) ... ok
+testP11ElectricNone (kb513.test.whitebox.symbolic.testUpdateMileageSymbolic.updateMileageSymbolicTests.testP11ElectricNone) ... ok
+testP1BadVehicle (kb513.test.whitebox.symbolic.testUpdateMileageSymbolic.updateMileageSymbolicTests.testP1BadVehicle) ... ok
+testP2BadReadings (kb513.test.whitebox.symbolic.testUpdateMileageSymbolic.updateMileageSymbolicTests.testP2BadReadings) ... ok
+testP3LastAboveCurrent (kb513.test.whitebox.symbolic.testUpdateMileageSymbolic.updateMileageSymbolicTests.testP3LastAboveCurrent) ... ok
+testP4Retired (kb513.test.whitebox.symbolic.testUpdateMileageSymbolic.updateMileageSymbolicTests.testP4Retired) ... ok
+testP5Lower (kb513.test.whitebox.symbolic.testUpdateMileageSymbolic.updateMileageSymbolicTests.testP5Lower) ... ok
+testP6NotElectricNeeded (kb513.test.whitebox.symbolic.testUpdateMileageSymbolic.updateMileageSymbolicTests.testP6NotElectricNeeded) ... ok
+testP7NotElectricSoon (kb513.test.whitebox.symbolic.testUpdateMileageSymbolic.updateMileageSymbolicTests.testP7NotElectricSoon) ... ok
+testP8NotElectricNone (kb513.test.whitebox.symbolic.testUpdateMileageSymbolic.updateMileageSymbolicTests.testP8NotElectricNone) ... ok
+testP9ElectricNeeded (kb513.test.whitebox.symbolic.testUpdateMileageSymbolic.updateMileageSymbolicTests.testP9ElectricNeeded) ... ok
+
+----------------------------------------------------------------------
+Ran 11 tests in 0.001s
+
+OK
+
+Exit code: 0 (PASS)
