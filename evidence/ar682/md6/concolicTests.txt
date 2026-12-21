@@ -1,0 +1,15 @@
+testC01Seed (ar682.test.whitebox.concolic.testSummaryConcolic.summaryConcolicTests.testC01Seed) ... ok
+testC02FlipRestricted (ar682.test.whitebox.concolic.testSummaryConcolic.summaryConcolicTests.testC02FlipRestricted) ... ok
+testC03FlipCategory (ar682.test.whitebox.concolic.testSummaryConcolic.summaryConcolicTests.testC03FlipCategory) ... ok
+testC04FlipPending (ar682.test.whitebox.concolic.testSummaryConcolic.summaryConcolicTests.testC04FlipPending) ... ok
+testC05FlipRejected (ar682.test.whitebox.concolic.testSummaryConcolic.summaryConcolicTests.testC05FlipRejected) ... ok
+testC06FlipInvalid (ar682.test.whitebox.concolic.testSummaryConcolic.summaryConcolicTests.testC06FlipInvalid) ... ok
+testC07FlipKnown (ar682.test.whitebox.concolic.testSummaryConcolic.summaryConcolicTests.testC07FlipKnown) ... ok
+testC08FlipCategoryValid (ar682.test.whitebox.concolic.testSummaryConcolic.summaryConcolicTests.testC08FlipCategoryValid) ... ok
+
+----------------------------------------------------------------------
+Ran 8 tests in 0.003s
+
+OK
+
+Exit code: 0 (PASS)
