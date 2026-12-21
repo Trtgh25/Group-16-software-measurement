@@ -1,0 +1,18 @@
+testC01Seed (ar682.test.whitebox.concolic.testPointsConcolic.pointsConcolicTests.testC01Seed) ... ok
+testC02FlipLowPoints (ar682.test.whitebox.concolic.testPointsConcolic.pointsConcolicTests.testC02FlipLowPoints) ... ok
+testC03FlipYoungRule (ar682.test.whitebox.concolic.testPointsConcolic.pointsConcolicTests.testC03FlipYoungRule) ... ok
+testC04FlipNinePoints (ar682.test.whitebox.concolic.testPointsConcolic.pointsConcolicTests.testC04FlipNinePoints) ... ok
+testC05FlipSerious (ar682.test.whitebox.concolic.testPointsConcolic.pointsConcolicTests.testC05FlipSerious) ... ok
+testC06FlipPointsValid (ar682.test.whitebox.concolic.testPointsConcolic.pointsConcolicTests.testC06FlipPointsValid) ... ok
+testC07FlipDvla (ar682.test.whitebox.concolic.testPointsConcolic.pointsConcolicTests.testC07FlipDvla) ... ok
+testC08FlipCodes (ar682.test.whitebox.concolic.testPointsConcolic.pointsConcolicTests.testC08FlipCodes) ... ok
+testC09FlipList (ar682.test.whitebox.concolic.testPointsConcolic.pointsConcolicTests.testC09FlipList) ... ok
+testC10FlipBoolean (ar682.test.whitebox.concolic.testPointsConcolic.pointsConcolicTests.testC10FlipBoolean) ... ok
+testC11FlipAge (ar682.test.whitebox.concolic.testPointsConcolic.pointsConcolicTests.testC11FlipAge) ... ok
+
+----------------------------------------------------------------------
+Ran 11 tests in 0.002s
+
+OK
+
+Exit code: 0 (PASS)
