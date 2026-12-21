@@ -1,0 +1,14 @@
+testRandomBadReadings (kb513.test.blackbox.randomBased.testUpdateMileageRandom.updateMileageRandomTests.testRandomBadReadings) ... ok
+testRandomBadVehicles (kb513.test.blackbox.randomBased.testUpdateMileageRandom.updateMileageRandomTests.testRandomBadVehicles) ... ok
+testRandomGoodUpdates (kb513.test.blackbox.randomBased.testUpdateMileageRandom.updateMileageRandomTests.testRandomGoodUpdates) ... ok
+testRandomLastServiceTooHigh (kb513.test.blackbox.randomBased.testUpdateMileageRandom.updateMileageRandomTests.testRandomLastServiceTooHigh) ... ok
+testRandomLowerReadings (kb513.test.blackbox.randomBased.testUpdateMileageRandom.updateMileageRandomTests.testRandomLowerReadings) ... ok
+testRandomNearServiceLimit (kb513.test.blackbox.randomBased.testUpdateMileageRandom.updateMileageRandomTests.testRandomNearServiceLimit) ... ok
+testRandomRetired (kb513.test.blackbox.randomBased.testUpdateMileageRandom.updateMileageRandomTests.testRandomRetired) ... ok
+
+----------------------------------------------------------------------
+Ran 7 tests in 0.019s
+
+OK
+
+Exit code: 0 (PASS)

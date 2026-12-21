@@ -1,0 +1,19 @@
+testC01Seed (kb513.test.whitebox.concolic.testUpdateMileageConcolic.updateMileageConcolicTests.testC01Seed) ... ok
+testC02FlipServiceSoon (kb513.test.whitebox.concolic.testUpdateMileageConcolic.updateMileageConcolicTests.testC02FlipServiceSoon) ... ok
+testC03FlipServiceNeeded (kb513.test.whitebox.concolic.testUpdateMileageConcolic.updateMileageConcolicTests.testC03FlipServiceNeeded) ... ok
+testC04FlipElectric (kb513.test.whitebox.concolic.testUpdateMileageConcolic.updateMileageConcolicTests.testC04FlipElectric) ... ok
+testC05FlipLower (kb513.test.whitebox.concolic.testUpdateMileageConcolic.updateMileageConcolicTests.testC05FlipLower) ... ok
+testC06FlipRetired (kb513.test.whitebox.concolic.testUpdateMileageConcolic.updateMileageConcolicTests.testC06FlipRetired) ... ok
+testC07FlipLast (kb513.test.whitebox.concolic.testUpdateMileageConcolic.updateMileageConcolicTests.testC07FlipLast) ... ok
+testC08FlipLastType (kb513.test.whitebox.concolic.testUpdateMileageConcolic.updateMileageConcolicTests.testC08FlipLastType) ... ok
+testC09FlipNewNegative (kb513.test.whitebox.concolic.testUpdateMileageConcolic.updateMileageConcolicTests.testC09FlipNewNegative) ... ok
+testC10FlipCurrentType (kb513.test.whitebox.concolic.testUpdateMileageConcolic.updateMileageConcolicTests.testC10FlipCurrentType) ... ok
+testC11FlipVehicle (kb513.test.whitebox.concolic.testUpdateMileageConcolic.updateMileageConcolicTests.testC11FlipVehicle) ... ok
+testC12VanBigJump (kb513.test.whitebox.concolic.testUpdateMileageConcolic.updateMileageConcolicTests.testC12VanBigJump) ... ok
+
+----------------------------------------------------------------------
+Ran 12 tests in 0.001s
+
+OK
+
+Exit code: 0 (PASS)
