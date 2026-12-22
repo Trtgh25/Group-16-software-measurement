@@ -1,0 +1,14 @@
+testRandomInvalidEndTypes (testPricingRandom.pricingRandomTests.testRandomInvalidEndTypes) ... ok
+testRandomInvalidStartTypes (testPricingRandom.pricingRandomTests.testRandomInvalidStartTypes) ... ok
+testRandomMixedTimeZones (testPricingRandom.pricingRandomTests.testRandomMixedTimeZones) ... ok
+testRandomNonPositiveDurations (testPricingRandom.pricingRandomTests.testRandomNonPositiveDurations) ... ok
+testRandomNonTextCategories (testPricingRandom.pricingRandomTests.testRandomNonTextCategories) ... ok
+testRandomShortBookings (testPricingRandom.pricingRandomTests.testRandomShortBookings) ... ok
+testRandomUnknownCategories (testPricingRandom.pricingRandomTests.testRandomUnknownCategories) ... ok
+testRandomValidPrices (testPricingRandom.pricingRandomTests.testRandomValidPrices) ... ok
+testRandomWholeHourBookings (testPricingRandom.pricingRandomTests.testRandomWholeHourBookings) ... ok
+
+----------------------------------------------------------------------
+Ran 9 tests in 0.046s
+
+OK

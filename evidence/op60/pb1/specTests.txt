@@ -1,0 +1,16 @@
+testCategoryNormalisation (testPricing.pricingSpecTests.testCategoryNormalisation) ... ok
+testChargeBreakdown (testPricing.pricingSpecTests.testChargeBreakdown) ... ok
+testDailyCaps (testPricing.pricingSpecTests.testDailyCaps) ... ok
+testEndMustFollowStartTime (testPricing.pricingSpecTests.testEndMustFollowStartTime) ... ok
+testHourlyRounding (testPricing.pricingSpecTests.testHourlyRounding) ... ok
+testInvalidCategories (testPricing.pricingSpecTests.testInvalidCategories) ... ok
+testInvalidEndTimes (testPricing.pricingSpecTests.testInvalidEndTimes) ... ok
+testInvalidStartTimes (testPricing.pricingSpecTests.testInvalidStartTimes) ... ok
+testMinimumDuration (testPricing.pricingSpecTests.testMinimumDuration) ... ok
+testMixedTimeZones (testPricing.pricingSpecTests.testMixedTimeZones) ... ok
+testVehicleRates (testPricing.pricingSpecTests.testVehicleRates) ... ok
+
+----------------------------------------------------------------------
+Ran 11 tests in 0.009s
+
+OK
