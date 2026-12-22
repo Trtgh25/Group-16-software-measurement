@@ -134,7 +134,89 @@ class BookingManager:
 
     # BK4
     def view_booking_history(self, member_id, filters=None):
-        pass
+
+        # Check member ID
+        if not member_id:
+            return "Member ID is required"
+
+        if not isinstance(member_id, str) or member_id not in self.members:
+            return "Member not found"
+
+        if filters is None:
+            filters = {}
+
+        # Check selected filters
+        allowed = {"start_date", "end_date", "status", "vehicle_id"}
+
+        if not isinstance(filters, dict) or filters.keys() - allowed:
+            return "Invalid filters"
+
+        # Validate date format
+        for key in ("start_date", "end_date"):
+            if key in filters:
+                value = filters[key]
+
+                try:
+                    date = datetime.strptime(value, "%Y-%m-%d")
+                except (TypeError, ValueError):
+                    return "Invalid date format"
+
+                if date.date().isoformat() != value:
+                    return "Invalid date format"
+
+        start = filters.get("start_date")
+        end = filters.get("end_date")
+
+        if start and end and start > end:
+            return "Invalid date range"
+
+        # Validate booking status
+        status = filters.get("status")
+
+        if "status" in filters and status not in (
+                "confirmed",
+                "cancelled",
+                "completed"
+        ):
+            return "Invalid booking status"
+
+        # Validate vehicle ID
+        vehicle = filters.get("vehicle_id")
+
+        if "vehicle_id" in filters:
+            if not isinstance(vehicle, str) or vehicle not in self.vehicles:
+                return "Invalid vehicle ID"
+
+        history = []
+
+        # Find bookings belonging to the member
+        for booking in self.bookings.values():
+
+            if booking["member_id"] != member_id:
+                continue
+
+            booking_date = booking["start_time"][:10]
+
+            # Apply selected filters
+            if start and booking_date < start:
+                continue
+
+            if end and booking_date > end:
+                continue
+
+            if status and booking["status"] != status:
+                continue
+
+            if vehicle and booking["vehicle_id"] != vehicle:
+                continue
+
+            history.append(booking.copy())
+
+        if not history:
+            return "No bookings found"
+
+        # Display bookings in chronological order
+        return sorted(history, key=lambda booking: booking["start_time"])
 
     # BK5
     def modify_booking(self, booking_id, member_id, new_details):
