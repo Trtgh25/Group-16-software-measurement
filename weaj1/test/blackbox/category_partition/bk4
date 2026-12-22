@@ -1,0 +1,23 @@
+Member:
+  Valid.
+  Missing.[error]
+  Unknown.[error]
+Date range:
+  No date filter.
+  Valid date range.
+  Reversed date range.[error]
+  Malformed date.[error]
+Booking status:
+  No status filter.
+  Confirmed.
+  Cancelled.
+  Completed.
+  Invalid status.[error]
+Vehicle:
+  No vehicle filter.
+  Valid vehicle.
+  Unknown vehicle.[error]
+Filter selection:
+  Valid filters.
+  Unsupported filter.[error]
+  Invalid filter type.[error]
