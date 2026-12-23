@@ -314,3 +314,72 @@ def calcCancelFee(timeCharge, startTime, cancelTime, noShow=False):
         "feePct": feePct,
         "feeAmt": feeAmt
     }
+def calcLateFee(carCategory, dueTime, returnTime):
+    tariffs = {
+        "economy": 600,
+        "standard": 900,
+        "premium": 1500
+    }
+
+    graceMins = 15
+
+    if not isinstance(carCategory, str):
+        raise ValueError("Vehicle category must be text.")
+
+    carCategory = carCategory.strip().lower()
+
+    if carCategory not in tariffs:
+        raise ValueError("Unknown vehicle category.")
+
+    if not isinstance(dueTime, datetime):
+        raise ValueError("Due time must be a datetime.")
+
+    if not isinstance(returnTime, datetime):
+        raise ValueError("Return time must be a datetime.")
+
+    try:
+        late = returnTime - dueTime
+
+        if dueTime.utcoffset() is not None:
+            late = (
+                returnTime.astimezone(timezone.utc)
+                - dueTime.astimezone(timezone.utc)
+            )
+    except TypeError:
+        raise ValueError(
+            "Due and return times must use compatible time zones."
+        ) from None
+
+    if late < timedelta(0):
+        late = timedelta(0)
+
+    chargeableTime = late - timedelta(minutes=graceMins)
+
+    if chargeableTime <= timedelta(0):
+        chargedHrs = 0
+    else:
+        chargedHrs, remainder = divmod(
+            chargeableTime, timedelta(hours=1)
+        )
+
+        if remainder:
+            chargedHrs += 1
+
+    hourlyPence = tariffs[carCategory]
+
+    hourlyRate = (Decimal(hourlyPence) / Decimal("100")).quantize(
+        Decimal("0.01")
+    )
+
+    feeAmt = (Decimal(chargedHrs * hourlyPence) / Decimal("100")).quantize(
+        Decimal("0.01")
+    )
+
+    return {
+        "carCategory": carCategory,
+        "lateMins": late / timedelta(minutes=1),
+        "graceMins": graceMins,
+        "chargedHrs": chargedHrs,
+        "hourlyRate": hourlyRate,
+        "feeAmt": feeAmt
+    }

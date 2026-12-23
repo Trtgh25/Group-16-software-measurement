@@ -1,4 +1,4 @@
-This analysis was taken from This analysis was derived manually from calcMembershipDiscount.
+This analysis was taken manually from calcMembershipDiscount.
 L: membership level.
 
 T: original time charge.
