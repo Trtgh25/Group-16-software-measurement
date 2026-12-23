@@ -1,5 +1,7 @@
 from datetime import date, datetime, timedelta, timezone
 from decimal import Decimal, ROUND_HALF_UP
+from pathlib import Path
+from uuid import uuid4
 
 
 def calcTimeCharge(carCategory, startTime, endTime):
@@ -382,4 +384,183 @@ def calcLateFee(carCategory, dueTime, returnTime):
         "chargedHrs": chargedHrs,
         "hourlyRate": hourlyRate,
         "feeAmt": feeAmt
+    }
+def createInvoice(bookingId, memberId, carCategory, startTime, endTime,
+                  bookingDate, membershipLevel="basic", promoCode=None,
+                  bookingStatus="completed", startMileage=None,
+                  endMileage=None, returnTime=None, cancelTime=None,
+                  invoiceDir="invoices"):
+    if not isinstance(bookingId, str) or not bookingId.strip():
+        raise ValueError("Booking ID must be non-empty text.")
+
+    bookingId = bookingId.strip()
+
+    if "\n" in bookingId or "\r" in bookingId:
+        raise ValueError("Booking ID must be on one line.")
+
+    if not isinstance(memberId, str) or not memberId.strip():
+        raise ValueError("Member ID must be non-empty text.")
+
+    memberId = memberId.strip()
+
+    if "\n" in memberId or "\r" in memberId:
+        raise ValueError("Member ID must be on one line.")
+
+    if not isinstance(bookingStatus, str):
+        raise ValueError("Booking status must be text.")
+
+    bookingStatus = bookingStatus.strip().lower()
+
+    if bookingStatus not in ("completed", "cancelled", "noshow"):
+        raise ValueError("Unknown booking status.")
+
+    if not isinstance(bookingDate, date) or isinstance(bookingDate, datetime):
+        raise ValueError("Booking date must be a date without a time.")
+
+    if not isinstance(invoiceDir, (str, Path)):
+        raise ValueError("Invoice directory must be text or a Path.")
+
+    if isinstance(invoiceDir, str) and not invoiceDir.strip():
+        raise ValueError("Invoice directory cannot be blank.")
+
+    timeResult = calcTimeCharge(carCategory, startTime, endTime)
+    membershipResult = calcMembershipDiscount(
+        membershipLevel, timeResult["timeCharge"]
+    )
+
+    membershipDiscount = membershipResult["discountAmt"]
+    promoDiscount = Decimal("0.00")
+    promoName = "Not used"
+    finalTimeCharge = membershipResult["finalTimeCharge"]
+
+    if promoCode is not None:
+        promoResult = calcPromoDiscount(
+            promoCode, finalTimeCharge, bookingDate
+        )
+        promoCode = promoResult["promoCode"]
+        promoName = promoCode
+        promoDiscount = promoResult["discountAmt"]
+        finalTimeCharge = promoResult["finalTimeCharge"]
+
+    billedTimeCharge = Decimal("0.00")
+    mileageCharge = Decimal("0.00")
+    lateFee = Decimal("0.00")
+    cancelFee = Decimal("0.00")
+
+    if bookingStatus == "completed":
+        if cancelTime is not None:
+            raise ValueError("Completed bookings cannot have a cancellation time.")
+
+        mileageResult = calcMileageCharge(
+            timeResult["carCategory"], startMileage, endMileage
+        )
+        lateResult = calcLateFee(
+            timeResult["carCategory"], endTime, returnTime
+        )
+
+        actualDuration = returnTime - startTime
+
+        if startTime.utcoffset() is not None:
+            actualDuration = (
+                returnTime.astimezone(timezone.utc)
+                - startTime.astimezone(timezone.utc)
+            )
+
+        if actualDuration < timedelta(0):
+            raise ValueError("Return time cannot be before booking start.")
+
+        billedTimeCharge = finalTimeCharge
+        mileageCharge = mileageResult["mileageCharge"]
+        lateFee = lateResult["feeAmt"]
+        eventTime = returnTime
+    else:
+        if returnTime is not None:
+            raise ValueError(
+                "Cancelled and no-show bookings cannot have a return time."
+            )
+
+        cancelResult = calcCancelFee(
+            finalTimeCharge, startTime, cancelTime,
+            noShow=bookingStatus == "noshow"
+        )
+        cancelFee = cancelResult["feeAmt"]
+        eventTime = cancelTime
+
+    total = billedTimeCharge + mileageCharge + lateFee + cancelFee
+    total = total.quantize(Decimal("0.01"))
+
+    invoiceId = "INV-" + uuid4().hex.upper()
+    issuedDate = date.today().isoformat()
+
+    statusNames = {
+        "completed": "Completed",
+        "cancelled": "Cancelled",
+        "noshow": "No-show"
+    }
+
+    eventNames = {
+        "completed": "Return time",
+        "cancelled": "Cancellation time",
+        "noshow": "No-show recorded"
+    }
+
+    invoiceText = "\n".join([
+        "CAR SHARING INVOICE",
+        f"Invoice ID: {invoiceId}",
+        f"Booking ID: {bookingId}",
+        f"Member ID: {memberId}",
+        f"Issue date: {issuedDate}",
+        f"Status: {statusNames[bookingStatus]}",
+        f"Vehicle category: {timeResult['carCategory']}",
+        f"Membership: {membershipResult['membershipLevel']}",
+        f"Promo code: {promoName}",
+        f"Booking date: {bookingDate.isoformat()}",
+        f"Booked start: {startTime.isoformat()}",
+        f"Booked end: {endTime.isoformat()}",
+        f"{eventNames[bookingStatus]}: {eventTime.isoformat()}",
+        "",
+        "BOOKING PRICE CALCULATION",
+        f"Original time charge: GBP {timeResult['timeCharge']:.2f}",
+        f"Membership discount: -GBP {membershipDiscount:.2f}",
+        f"Promo discount: -GBP {promoDiscount:.2f}",
+        f"Discounted time charge: GBP {finalTimeCharge:.2f}",
+        "",
+        "INVOICE CHARGES",
+        f"Billed time charge: GBP {billedTimeCharge:.2f}",
+        f"Mileage charge: GBP {mileageCharge:.2f}",
+        f"Late-return fee: GBP {lateFee:.2f}",
+        f"Cancellation/no-show fee: GBP {cancelFee:.2f}",
+        "",
+        f"Total due: GBP {total:.2f}",
+        ""
+    ])
+
+    invoiceDir = Path(invoiceDir).resolve()
+    invoiceDir.mkdir(parents=True, exist_ok=True)
+    invoicePath = invoiceDir / (invoiceId + ".txt")
+
+    with invoicePath.open("x", encoding="utf-8") as invoiceFile:
+        invoiceFile.write(invoiceText)
+
+    return {
+        "invoiceId": invoiceId,
+        "bookingId": bookingId,
+        "memberId": memberId,
+        "issuedDate": issuedDate,
+        "bookingStatus": bookingStatus,
+        "carCategory": timeResult["carCategory"],
+        "membershipLevel": membershipResult["membershipLevel"],
+        "promoCode": promoCode,
+        "currency": "GBP",
+        "originalTimeCharge": timeResult["timeCharge"],
+        "membershipDiscount": membershipDiscount,
+        "promoDiscount": promoDiscount,
+        "finalTimeCharge": finalTimeCharge,
+        "billedTimeCharge": billedTimeCharge,
+        "mileageCharge": mileageCharge,
+        "lateFee": lateFee,
+        "cancelFee": cancelFee,
+        "total": total,
+        "invoiceText": invoiceText,
+        "invoicePath": str(invoicePath)
     }
