@@ -13,8 +13,9 @@ class BookingManager:
         }
 
         self.vehicles = {
-            "V001": {"available": True},
-            "V002": {"available": False}
+            "V001": {"available": True, "category": "economy"},
+            "V002": {"available": False, "category": "standard"},
+            "V003": {"available": True, "category": "premium"}
         }
 
     # BK1
@@ -113,10 +114,17 @@ class BookingManager:
         return True, "Valid booking period"
 
     # BK3
-    def check_booking_clash(self, vehicle_id, start_time, end_time):
+    def check_booking_clash(
+        self, vehicle_id, start_time, end_time,
+        *, exclude_booking_id=None
+    ):
 
         # Check existing bookings
-        for booking in self.bookings.values():
+        for booking_id, booking in self.bookings.items():
+
+            # Ignore the booking being modified
+            if booking_id == exclude_booking_id:
+                continue
 
             # Ignore bookings for other vehicles
             if booking["vehicle_id"] != vehicle_id:
@@ -220,7 +228,84 @@ class BookingManager:
 
     # BK5
     def modify_booking(self, booking_id, member_id, new_details):
-        pass
+
+        # Check booking ID
+        if not isinstance(booking_id, str) or booking_id not in self.bookings:
+            return "Booking not found"
+
+        booking = self.bookings[booking_id]
+
+        # Check booking ownership
+        if booking["member_id"] != member_id:
+            return "You cannot modify this booking"
+
+        fmt = "%Y-%m-%d %H:%M"
+        now = datetime.now()
+
+        # Only allow upcoming confirmed bookings
+        if booking["status"] != "confirmed" or datetime.strptime(
+                booking["start_time"], fmt
+        ) <= now:
+            return "Only upcoming confirmed bookings can be modified"
+
+        # Check which details are being changed
+        allowed = {"vehicle_id", "start_time", "end_time"}
+
+        if not isinstance(
+                new_details,
+                dict
+        ) or not new_details or new_details.keys() - allowed:
+            return "Invalid booking changes"
+
+        # Create a copy containing the proposed changes
+        updated = {**booking, **new_details}
+
+        vehicle_id = updated["vehicle_id"]
+        start = updated["start_time"]
+        end = updated["end_time"]
+
+        # Validate booking times using BK2
+        valid, message = self.validate_booking_window(start, end, now=now)
+
+        if not valid:
+            return message
+
+        # Check vehicle availability
+        if not isinstance(vehicle_id, str) or vehicle_id not in self.vehicles:
+            return "Vehicle not found"
+
+        vehicle = self.vehicles[vehicle_id]
+
+        if not vehicle["available"]:
+            return "Vehicle is unavailable"
+
+        # Check for clashes using BK3
+        if self.check_booking_clash(
+                vehicle_id, start, end, exclude_booking_id=booking_id
+        ):
+            return "Vehicle is already booked for this period"
+
+        # Recalculate the booking price
+        try:
+            from pricing import calcTimeCharge
+        except ImportError:
+            return "Pricing is unavailable"
+
+        try:
+            quote = calcTimeCharge(
+                vehicle.get("category"),
+                datetime.strptime(start, fmt),
+                datetime.strptime(end, fmt)
+            )
+        except ValueError as error:
+            return str(error)
+
+        updated["price"] = quote["timeCharge"]
+
+        # Save changes using the original booking ID
+        self.bookings[booking_id] = updated
+
+        return booking_id
 
     # BK6
     def cancel_booking(self, booking_id, member_id):
