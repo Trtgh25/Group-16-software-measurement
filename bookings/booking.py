@@ -309,7 +309,69 @@ class BookingManager:
 
     # BK6
     def cancel_booking(self, booking_id, member_id):
-        pass
+        """Cancel an upcoming booking and calculate cancellation fees."""
+
+        # Check booking ID
+        if not isinstance(booking_id, str) or booking_id not in self.bookings:
+            return "Booking not found"
+
+        booking = self.bookings[booking_id]
+
+        # Check booking ownership
+        if booking["member_id"] != member_id:
+            return "You cannot cancel this booking"
+
+        # Check booking status
+        if booking["status"] != "confirmed":
+            return "Only confirmed bookings can be cancelled"
+
+        fmt = "%Y-%m-%d %H:%M"
+        now = datetime.now()
+        start = datetime.strptime(booking["start_time"], fmt)
+        end = datetime.strptime(booking["end_time"], fmt)
+
+        # Check cancellation period
+        if start <= now:
+            return "Booking has already started"
+
+        # Load pricing functions
+        try:
+            from pricing import calcTimeCharge, calcCancelFee
+        except ImportError:
+            return "Pricing is unavailable"
+
+        try:
+            # Calculate original charge if not already stored
+            price = booking.get("price")
+
+            if price is None:
+                vehicle = self.vehicles.get(booking["vehicle_id"])
+
+                if vehicle is None:
+                    return "Vehicle not found"
+
+                quote = calcTimeCharge(
+                    vehicle.get("category"), start, end
+                )
+                price = quote["timeCharge"]
+
+            # Calculate cancellation charges using PB5
+            charges = calcCancelFee(price, start, now)
+
+        except ValueError as error:
+            return str(error)
+
+        # Update booking after successful validation
+        self.bookings[booking_id] = {
+            **booking,
+            "status": "cancelled",
+            "cancelled_at": now.strftime(fmt),
+            "price": price,
+            "cancellation_fee": charges["feeAmt"],
+            "cancellation_percentage": charges["feePct"]
+        }
+
+        return booking_id
 
     # BK7
     def manage_waiting_list(self, member_id, vehicle_id, start_time, end_time):

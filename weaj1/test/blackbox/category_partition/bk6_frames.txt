@@ -1,0 +1,94 @@
+
+Test Case 1  		<error>
+   Booking ID :  Missing
+
+
+Test Case 2  		<error>
+   Booking ID :  Unknown
+
+
+Test Case 3  		<error>
+   Ownership :  Incorrect member
+
+
+Test Case 4  		<error>
+   Booking status :  Cancelled
+
+
+Test Case 5  		<error>
+   Booking status :  Completed
+
+
+Test Case 6  		<error>
+   Booking status :  Active
+
+
+Test Case 7  		<error>
+   Cancellation period :  Exactly at start
+
+
+Test Case 8  		<error>
+   Cancellation period :  Already started
+
+
+Test Case 9  		<error>
+   Pricing :  Pricing unavailable
+
+
+Test Case 10 		<error>
+   Pricing :  Failed calculation
+
+
+Test Case 11 		(Key = 1.1.1.1.1.1.)
+   Booking ID          :  Valid
+   Ownership           :  Correct member
+   Booking status      :  Confirmed
+   Cancellation period :  At least 24 hours before start
+   Booking price       :  Existing price
+   Pricing             :  Successful calculation
+
+
+Test Case 12 		(Key = 1.1.1.1.2.1.)
+   Booking ID          :  Valid
+   Ownership           :  Correct member
+   Booking status      :  Confirmed
+   Cancellation period :  At least 24 hours before start
+   Booking price       :  Price requires calculation
+   Pricing             :  Successful calculation
+
+
+Test Case 13 		(Key = 1.1.1.2.1.1.)
+   Booking ID          :  Valid
+   Ownership           :  Correct member
+   Booking status      :  Confirmed
+   Cancellation period :  Between 2 and 24 hours before start excluding 24 hours
+   Booking price       :  Existing price
+   Pricing             :  Successful calculation
+
+
+Test Case 14 		(Key = 1.1.1.2.2.1.)
+   Booking ID          :  Valid
+   Ownership           :  Correct member
+   Booking status      :  Confirmed
+   Cancellation period :  Between 2 and 24 hours before start excluding 24 hours
+   Booking price       :  Price requires calculation
+   Pricing             :  Successful calculation
+
+
+Test Case 15 		(Key = 1.1.1.3.1.1.)
+   Booking ID          :  Valid
+   Ownership           :  Correct member
+   Booking status      :  Confirmed
+   Cancellation period :  Less than 2 hours before start
+   Booking price       :  Existing price
+   Pricing             :  Successful calculation
+
+
+Test Case 16 		(Key = 1.1.1.3.2.1.)
+   Booking ID          :  Valid
+   Ownership           :  Correct member
+   Booking status      :  Confirmed
+   Cancellation period :  Less than 2 hours before start
+   Booking price       :  Price requires calculation
+   Pricing             :  Successful calculation
+
