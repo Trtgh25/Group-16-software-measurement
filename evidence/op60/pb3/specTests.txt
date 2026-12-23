@@ -1,0 +1,40 @@
+testChargeBreakdown (testMembershipSpec.membershipSpecTests.testChargeBreakdown) ... ok
+testDiscountRounding (testMembershipSpec.membershipSpecTests.testDiscountRounding) ... ok
+testInvalidChargeTypes (testMembershipSpec.membershipSpecTests.testInvalidChargeTypes) ... ok
+testInvalidMembershipLevels (testMembershipSpec.membershipSpecTests.testInvalidMembershipLevels) ... ok
+testMembershipNormalisation (testMembershipSpec.membershipSpecTests.testMembershipNormalisation) ... ok
+testMembershipRates (testMembershipSpec.membershipSpecTests.testMembershipRates) ... ok
+testNegativeCharges (testMembershipSpec.membershipSpecTests.testNegativeCharges) ... ok
+testNonFiniteCharges (testMembershipSpec.membershipSpecTests.testNonFiniteCharges) ... ok
+testNumericChargeTypes (testMembershipSpec.membershipSpecTests.testNumericChargeTypes) ... ok
+testTimeChargeRounding (testMembershipSpec.membershipSpecTests.testTimeChargeRounding) ... ok
+testZeroCharge (testMembershipSpec.membershipSpecTests.testZeroCharge) ... ok
+testCategoryNormalisation (testMileageSpec.mileageSpecTests.testCategoryNormalisation) ... ok
+testChargeBreakdown (testMileageSpec.mileageSpecTests.testChargeBreakdown) ... ok
+testEndCannotBeBelowStart (testMileageSpec.mileageSpecTests.testEndCannotBeBelowStart) ... ok
+testIncludedMileage (testMileageSpec.mileageSpecTests.testIncludedMileage) ... ok
+testInvalidCategories (testMileageSpec.mileageSpecTests.testInvalidCategories) ... ok
+testInvalidEndReadings (testMileageSpec.mileageSpecTests.testInvalidEndReadings) ... ok
+testInvalidStartReadings (testMileageSpec.mileageSpecTests.testInvalidStartReadings) ... ok
+testMileageReadings (testMileageSpec.mileageSpecTests.testMileageReadings) ... ok
+testNegativeReadings (testMileageSpec.mileageSpecTests.testNegativeReadings) ... ok
+testNonFiniteReadings (testMileageSpec.mileageSpecTests.testNonFiniteReadings) ... ok
+testNumericReadingTypes (testMileageSpec.mileageSpecTests.testNumericReadingTypes) ... ok
+testPennyRounding (testMileageSpec.mileageSpecTests.testPennyRounding) ... ok
+testVehicleRates (testMileageSpec.mileageSpecTests.testVehicleRates) ... ok
+testCategoryNormalisation (testPricing.pricingSpecTests.testCategoryNormalisation) ... ok
+testChargeBreakdown (testPricing.pricingSpecTests.testChargeBreakdown) ... ok
+testDailyCaps (testPricing.pricingSpecTests.testDailyCaps) ... ok
+testEndMustFollowStartTime (testPricing.pricingSpecTests.testEndMustFollowStartTime) ... ok
+testHourlyRounding (testPricing.pricingSpecTests.testHourlyRounding) ... ok
+testInvalidCategories (testPricing.pricingSpecTests.testInvalidCategories) ... ok
+testInvalidEndTimes (testPricing.pricingSpecTests.testInvalidEndTimes) ... ok
+testInvalidStartTimes (testPricing.pricingSpecTests.testInvalidStartTimes) ... ok
+testMinimumDuration (testPricing.pricingSpecTests.testMinimumDuration) ... ok
+testMixedTimeZones (testPricing.pricingSpecTests.testMixedTimeZones) ... ok
+testVehicleRates (testPricing.pricingSpecTests.testVehicleRates) ... ok
+
+----------------------------------------------------------------------
+Ran 35 tests in 0.006s
+
+OK
