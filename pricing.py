@@ -1,5 +1,6 @@
+import json
 from datetime import date, datetime, timedelta, timezone
-from decimal import Decimal, ROUND_HALF_UP
+from decimal import Decimal, InvalidOperation, ROUND_HALF_UP
 from pathlib import Path
 from uuid import uuid4
 
@@ -564,3 +565,118 @@ def createInvoice(bookingId, memberId, carCategory, startTime, endTime,
         "invoiceText": invoiceText,
         "invoicePath": str(invoicePath)
     }
+
+def recordPayment(invoiceId, amount, paymentMethod="card", success=True,
+                  invoiceDir="invoices", paymentDir="payments"):
+    if not isinstance(invoiceId, str) or not invoiceId.strip():
+        raise ValueError("Invoice ID must be non-empty text.")
+
+    invoiceId = invoiceId.strip().upper()
+
+    if not invoiceId.startswith("INV-") or not invoiceId[4:].isalnum():
+        raise ValueError("Invalid invoice ID.")
+
+    if isinstance(amount, bool) or not isinstance(amount, (int, float, Decimal)):
+        raise ValueError("Payment amount must be a number.")
+
+    amount = Decimal(str(amount))
+
+    if not amount.is_finite() or amount < 0:
+        raise ValueError("Payment amount must be finite and non-negative.")
+
+    if not isinstance(paymentMethod, str):
+        raise ValueError("Payment method must be text.")
+
+    methods = {
+        "card": "card",
+        "bank transfer": "bankTransfer",
+        "banktransfer": "bankTransfer"
+    }
+    paymentMethod = paymentMethod.strip().lower()
+
+    if paymentMethod not in methods:
+        raise ValueError("Payment method must be card or bank transfer.")
+
+    paymentMethod = methods[paymentMethod]
+
+    if not isinstance(success, bool):
+        raise ValueError("Success flag must be a boolean.")
+
+    invoicePath = Path(invoiceDir) / (invoiceId + ".txt")
+    paymentDir = Path(paymentDir).resolve()
+
+    if not invoicePath.is_file():
+        raise ValueError("Invoice does not exist.")
+
+    fields = {}
+
+    for line in invoicePath.read_text(encoding="utf-8").splitlines():
+        if ": " in line:
+            label, value = line.split(": ", 1)
+            fields[label] = value.strip()
+
+    try:
+        totalText = fields["Total due"]
+        invoiceTotal = Decimal(totalText[4:])
+        bookingId = fields["Booking ID"]
+        memberId = fields["Member ID"]
+
+        if fields["Invoice ID"] != invoiceId or not totalText.startswith("GBP "):
+            raise ValueError("Invalid invoice file.")
+
+        if amount != invoiceTotal:
+            raise ValueError("Payment amount must match the invoice total.")
+    except (KeyError, InvalidOperation):
+        raise ValueError("Invalid invoice file.") from None
+
+    amount = invoiceTotal
+    settledPath = paymentDir / ("SETTLED-" + invoiceId + ".txt")
+
+    if settledPath.exists():
+        raise ValueError("Invoice has already been settled.")
+
+    paidAmount = Decimal("0.00")
+
+    if amount == 0:
+        status = "settled"
+        paymentMethod = "notRequired"
+    elif success:
+        status = "paid"
+        paidAmount = amount
+    else:
+        status = "declined"
+
+    paymentId = "PAY-" + uuid4().hex.upper()
+    payment = {
+        "paymentId": paymentId,
+        "invoiceId": invoiceId,
+        "bookingId": bookingId,
+        "memberId": memberId,
+        "paymentDate": datetime.now(timezone.utc).isoformat(),
+        "paymentMethod": paymentMethod,
+        "currency": "GBP",
+        "invoiceTotal": amount,
+        "amount": amount,
+        "paidAmount": paidAmount,
+        "status": status
+    }
+
+    saved = payment.copy()
+
+    for field in ("invoiceTotal", "amount", "paidAmount"):
+        saved[field] = format(payment[field], ".2f")
+
+    paymentText = json.dumps(saved, indent=4) + "\n"
+    paymentDir.mkdir(parents=True, exist_ok=True)
+
+    if status == "declined":
+        paymentPath = paymentDir / (paymentId + ".txt")
+    else:
+        paymentPath = settledPath
+
+    with paymentPath.open("x", encoding="utf-8") as paymentFile:
+        paymentFile.write(paymentText)
+
+    payment["paymentPath"] = str(paymentPath)
+    payment["paymentText"] = paymentText
+    return payment
