@@ -680,3 +680,101 @@ def recordPayment(invoiceId, amount, paymentMethod="card", success=True,
     payment["paymentPath"] = str(paymentPath)
     payment["paymentText"] = paymentText
     return payment
+
+def recordRefund(invoiceId, amount, reason, paymentDir="payments",
+                 refundDir="refunds"):
+    if not isinstance(invoiceId, str) or not invoiceId.strip():
+        raise ValueError("Invoice ID must be non-empty text.")
+
+    invoiceId = invoiceId.strip().upper()
+
+    if not invoiceId.startswith("INV-") or not invoiceId[4:].isalnum():
+        raise ValueError("Invalid invoice ID.")
+
+    if isinstance(amount, bool) or not isinstance(amount, (int, float, Decimal)):
+        raise ValueError("Refund amount must be a number.")
+
+    amount = Decimal(str(amount))
+
+    if not amount.is_finite() or amount <= 0:
+        raise ValueError("Refund amount must be finite and greater than zero.")
+
+    if not isinstance(reason, str) or not reason.strip():
+        raise ValueError("Refund reason must be non-empty text.")
+
+    reason = reason.strip()
+    paymentPath = Path(paymentDir) / ("SETTLED-" + invoiceId + ".txt")
+
+    if not paymentPath.is_file():
+        raise ValueError("No successful payment exists for this invoice.")
+
+    try:
+        payment = json.loads(paymentPath.read_text(encoding="utf-8"))
+        paidAmount = Decimal(payment["paidAmount"])
+        paymentId = payment["paymentId"]
+        paymentMethod = payment["paymentMethod"]
+        paymentStatus = payment["status"]
+        paymentInvoiceId = payment["invoiceId"]
+    except (KeyError, InvalidOperation, json.JSONDecodeError):
+        raise ValueError("Invalid payment record.") from None
+
+    if (
+        paymentInvoiceId != invoiceId
+        or paymentStatus != "paid"
+        or not paidAmount.is_finite()
+        or paidAmount <= 0
+    ):
+        raise ValueError("Only a matching successful payment can be refunded.")
+
+    invoiceRefundDir = Path(refundDir).resolve() / invoiceId
+    totalRefunded = Decimal("0.00")
+
+    for refundFile in invoiceRefundDir.glob("REF-*.txt"):
+        savedRefund = json.loads(refundFile.read_text(encoding="utf-8"))
+        totalRefunded += Decimal(savedRefund["amount"])
+
+    remainingAmount = paidAmount - totalRefunded
+
+    if amount > remainingAmount:
+        raise ValueError("Refund amount exceeds the remaining paid balance.")
+
+    roundedAmount = amount.quantize(Decimal("0.01"), rounding=ROUND_HALF_UP)
+
+    if amount != roundedAmount:
+        raise ValueError("Refund amount must use whole pence.")
+
+    amount = roundedAmount
+    totalRefunded += amount
+    remainingAmount -= amount
+
+    refundId = "REF-" + uuid4().hex.upper()
+    refund = {
+        "refundId": refundId,
+        "invoiceId": invoiceId,
+        "paymentId": paymentId,
+        "paymentMethod": paymentMethod,
+        "refundDate": datetime.now(timezone.utc).isoformat(),
+        "reason": reason,
+        "currency": "GBP",
+        "paidAmount": paidAmount,
+        "amount": amount,
+        "totalRefunded": totalRefunded,
+        "remainingAmount": remainingAmount,
+        "status": "refunded"
+    }
+
+    saved = refund.copy()
+
+    for field in ("paidAmount", "amount", "totalRefunded", "remainingAmount"):
+        saved[field] = format(refund[field], ".2f")
+
+    refundText = json.dumps(saved, indent=4) + "\n"
+    invoiceRefundDir.mkdir(parents=True, exist_ok=True)
+    refundPath = invoiceRefundDir / (refundId + ".txt")
+
+    with refundPath.open("x", encoding="utf-8") as refundFile:
+        refundFile.write(refundText)
+
+    refund["refundPath"] = str(refundPath)
+    refund["refundText"] = refundText
+    return refund
