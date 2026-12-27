@@ -1,0 +1,16 @@
+testActive (ar682.test.whitebox.branchBased.testAccountStatusBranches.accountStatusBranchTests.testActive) ... ok
+testAnswerNotBoolean (ar682.test.whitebox.branchBased.testAccountStatusBranches.accountStatusBranchTests.testAnswerNotBoolean) ... ok
+testBanned (ar682.test.whitebox.branchBased.testAccountStatusBranches.accountStatusBranchTests.testBanned) ... ok
+testCountNotWhole (ar682.test.whitebox.branchBased.testAccountStatusBranches.accountStatusBranchTests.testCountNotWhole) ... ok
+testNegative (ar682.test.whitebox.branchBased.testAccountStatusBranches.accountStatusBranchTests.testNegative) ... ok
+testOwes (ar682.test.whitebox.branchBased.testAccountStatusBranches.accountStatusBranchTests.testOwes) ... ok
+testThreeOrMore (ar682.test.whitebox.branchBased.testAccountStatusBranches.accountStatusBranchTests.testThreeOrMore) ... ok
+testTwoAndTwo (ar682.test.whitebox.branchBased.testAccountStatusBranches.accountStatusBranchTests.testTwoAndTwo) ... ok
+testWarning (ar682.test.whitebox.branchBased.testAccountStatusBranches.accountStatusBranchTests.testWarning) ... ok
+
+----------------------------------------------------------------------
+Ran 9 tests in 0.002s
+
+OK
+
+Exit code: 0 (PASS)

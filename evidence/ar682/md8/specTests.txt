@@ -1,0 +1,12 @@
+testCountCombinations (ar682.test.blackbox.specBased.testAccountStatusSpec.accountStatusSpecTests.testCountCombinations) ... ok
+testDamageBoundaries (ar682.test.blackbox.specBased.testAccountStatusSpec.accountStatusSpecTests.testDamageBoundaries) ... ok
+testInvalidInputs (ar682.test.blackbox.specBased.testAccountStatusSpec.accountStatusSpecTests.testInvalidInputs) ... ok
+testLateReturnBoundaries (ar682.test.blackbox.specBased.testAccountStatusSpec.accountStatusSpecTests.testLateReturnBoundaries) ... ok
+testPriority (ar682.test.blackbox.specBased.testAccountStatusSpec.accountStatusSpecTests.testPriority) ... ok
+
+----------------------------------------------------------------------
+Ran 5 tests in 0.003s
+
+OK
+
+Exit code: 0 (PASS)
