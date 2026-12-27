@@ -1,0 +1,21 @@
+testApproved (ar682.test.whitebox.branchBased.testAdditionalDriverBranches.additionalDriverBranchTests.testApproved) ... ok
+testBadCategory (ar682.test.whitebox.branchBased.testAdditionalDriverBranches.additionalDriverBranchTests.testBadCategory) ... ok
+testBadChecks (ar682.test.whitebox.branchBased.testAdditionalDriverBranches.additionalDriverBranchTests.testBadChecks) ... ok
+testBadCount (ar682.test.whitebox.branchBased.testAdditionalDriverBranches.additionalDriverBranchTests.testBadCount) ... ok
+testBadLicenceList (ar682.test.whitebox.branchBased.testAdditionalDriverBranches.additionalDriverBranchTests.testBadLicenceList) ... ok
+testCheckFailed (ar682.test.whitebox.branchBased.testAdditionalDriverBranches.additionalDriverBranchTests.testCheckFailed) ... ok
+testDuplicate (ar682.test.whitebox.branchBased.testAdditionalDriverBranches.additionalDriverBranchTests.testDuplicate) ... ok
+testFull (ar682.test.whitebox.branchBased.testAdditionalDriverBranches.additionalDriverBranchTests.testFull) ... ok
+testMainRenterNotApproved (ar682.test.whitebox.branchBased.testAdditionalDriverBranches.additionalDriverBranchTests.testMainRenterNotApproved) ... ok
+testMissingDetails (ar682.test.whitebox.branchBased.testAdditionalDriverBranches.additionalDriverBranchTests.testMissingDetails) ... ok
+testNotBoolean (ar682.test.whitebox.branchBased.testAdditionalDriverBranches.additionalDriverBranchTests.testNotBoolean) ... ok
+testNotMainRenter (ar682.test.whitebox.branchBased.testAdditionalDriverBranches.additionalDriverBranchTests.testNotMainRenter) ... ok
+testRestrictedSpecial (ar682.test.whitebox.branchBased.testAdditionalDriverBranches.additionalDriverBranchTests.testRestrictedSpecial) ... ok
+testStarted (ar682.test.whitebox.branchBased.testAdditionalDriverBranches.additionalDriverBranchTests.testStarted) ... ok
+
+----------------------------------------------------------------------
+Ran 14 tests in 0.003s
+
+OK
+
+Exit code: 0 (PASS)

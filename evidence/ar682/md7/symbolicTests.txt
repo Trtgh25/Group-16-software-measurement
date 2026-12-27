@@ -1,0 +1,21 @@
+testP10Duplicate (ar682.test.whitebox.symbolic.testAdditionalDriverSymbolic.additionalDriverSymbolicTests.testP10Duplicate) ... ok
+testP11Started (ar682.test.whitebox.symbolic.testAdditionalDriverSymbolic.additionalDriverSymbolicTests.testP11Started) ... ok
+testP12CheckFailed (ar682.test.whitebox.symbolic.testAdditionalDriverSymbolic.additionalDriverSymbolicTests.testP12CheckFailed) ... ok
+testP13RestrictedSpecial (ar682.test.whitebox.symbolic.testAdditionalDriverSymbolic.additionalDriverSymbolicTests.testP13RestrictedSpecial) ... ok
+testP14Approved (ar682.test.whitebox.symbolic.testAdditionalDriverSymbolic.additionalDriverSymbolicTests.testP14Approved) ... ok
+testP1NotBoolean (ar682.test.whitebox.symbolic.testAdditionalDriverSymbolic.additionalDriverSymbolicTests.testP1NotBoolean) ... ok
+testP2BadCount (ar682.test.whitebox.symbolic.testAdditionalDriverSymbolic.additionalDriverSymbolicTests.testP2BadCount) ... ok
+testP3BadLicences (ar682.test.whitebox.symbolic.testAdditionalDriverSymbolic.additionalDriverSymbolicTests.testP3BadLicences) ... ok
+testP4BadCategory (ar682.test.whitebox.symbolic.testAdditionalDriverSymbolic.additionalDriverSymbolicTests.testP4BadCategory) ... ok
+testP5BadChecks (ar682.test.whitebox.symbolic.testAdditionalDriverSymbolic.additionalDriverSymbolicTests.testP5BadChecks) ... ok
+testP6NotMainRenter (ar682.test.whitebox.symbolic.testAdditionalDriverSymbolic.additionalDriverSymbolicTests.testP6NotMainRenter) ... ok
+testP7MainRenterNotApproved (ar682.test.whitebox.symbolic.testAdditionalDriverSymbolic.additionalDriverSymbolicTests.testP7MainRenterNotApproved) ... ok
+testP8Full (ar682.test.whitebox.symbolic.testAdditionalDriverSymbolic.additionalDriverSymbolicTests.testP8Full) ... ok
+testP9MissingDetails (ar682.test.whitebox.symbolic.testAdditionalDriverSymbolic.additionalDriverSymbolicTests.testP9MissingDetails) ... ok
+
+----------------------------------------------------------------------
+Ran 14 tests in 0.003s
+
+OK
+
+Exit code: 0 (PASS)
