@@ -1,0 +1,20 @@
+testBadSort (kb513.test.whitebox.branchBased.testSearchFleetBranches.searchFleetBranchTests.testBadSort) ... ok
+testEmptyFleet (kb513.test.whitebox.branchBased.testSearchFleetBranches.searchFleetBranchTests.testEmptyFleet) ... ok
+testFleetNotList (kb513.test.whitebox.branchBased.testSearchFleetBranches.searchFleetBranchTests.testFleetNotList) ... ok
+testFuelFilter (kb513.test.whitebox.branchBased.testSearchFleetBranches.searchFleetBranchTests.testFuelFilter) ... ok
+testMatches (kb513.test.whitebox.branchBased.testSearchFleetBranches.searchFleetBranchTests.testMatches) ... ok
+testNoMatches (kb513.test.whitebox.branchBased.testSearchFleetBranches.searchFleetBranchTests.testNoMatches) ... ok
+testOnlyAvailable (kb513.test.whitebox.branchBased.testSearchFleetBranches.searchFleetBranchTests.testOnlyAvailable) ... ok
+testSeatsBelowOne (kb513.test.whitebox.branchBased.testSearchFleetBranches.searchFleetBranchTests.testSeatsBelowOne) ... ok
+testSeatsFilter (kb513.test.whitebox.branchBased.testSearchFleetBranches.searchFleetBranchTests.testSeatsFilter) ... ok
+testSeatsNotGiven (kb513.test.whitebox.branchBased.testSearchFleetBranches.searchFleetBranchTests.testSeatsNotGiven) ... ok
+testSeatsNotInt (kb513.test.whitebox.branchBased.testSearchFleetBranches.searchFleetBranchTests.testSeatsNotInt) ... ok
+testSortBranch (kb513.test.whitebox.branchBased.testSearchFleetBranches.searchFleetBranchTests.testSortBranch) ... ok
+testTypeFilter (kb513.test.whitebox.branchBased.testSearchFleetBranches.searchFleetBranchTests.testTypeFilter) ... ok
+
+----------------------------------------------------------------------
+Ran 13 tests in 0.001s
+
+OK
+
+Exit code: 0 (PASS)
