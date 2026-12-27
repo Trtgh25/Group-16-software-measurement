@@ -3,13 +3,13 @@
 Function: `update_mileage(vehicle_type, fuel, status, current_reading, new_reading, miles_at_last_service)` in `fleet/update_mileage.py`
 
 Symbols: V = vehicle type, F = fuel, S = status, C = current reading, N = new reading,
-L = reading at last service. I = service interval (10000 car, 7500 van, times 1.5 if F is electric).
+L = reading at last service. I = service interval (10000 car, 7500 van or minibus, times 1.5 if F is electric).
 R = I - (N - L) = miles left before the limit.
 
 ## Tree
 
 ```
-V not car/van?                                   -> P1 invalid
+V not car/van/minibus?                                   -> P1 invalid
 C, N or L not a number, or negative?             -> P2 invalid
 L > C?                                           -> P3 invalid
 S = retired?                                     -> P4 rejected
@@ -26,7 +26,7 @@ The "suspicious" flag (N - C > 1000) is calculated as a value and does not add a
 
 | Path | Path condition | Result |
 |------|----------------|--------|
-| P1 | V not in (car, van) | invalid |
+| P1 | V not in (car, van, minibus) | invalid |
 | P2 | V valid and (C, N or L is not a number, or is negative) | invalid |
 | P3 | readings ok and L > C | invalid |
 | P4 | L <= C and S = retired | rejected |

@@ -52,6 +52,15 @@ class updateMileageSpecTests(unittest.TestCase):
             with self.subTest(reading=reading):
                 self.assertEqual(update(reading, vehicle="van")["service_flag"], expected)
 
+    # Minibus: limit 7,500 like a van (11,250 if electric)
+    def testMinibusFlags(self):
+        cases = [(6999, "none"), (7000, "service soon"), (7500, "service soon"), (7501, "service needed")]
+        for reading, expected in cases:
+            with self.subTest(reading=reading):
+                self.assertEqual(update(reading, vehicle="minibus")["service_flag"], expected)
+        self.assertEqual(update(11251, vehicle=" Minibus ", fuel="electric")["service_flag"], "service needed")
+        self.assertEqual(update(10749, vehicle="minibus", fuel="electric")["service_flag"], "none")
+
     # Electric car: limit 15,000
     def testElectricCarFlags(self):
         cases = [(14499, "none"), (14500, "service soon"), (15000, "service soon"), (15001, "service needed")]

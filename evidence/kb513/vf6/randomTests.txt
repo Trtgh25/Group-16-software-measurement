@@ -7,7 +7,7 @@ testRandomNearServiceLimit (kb513.test.blackbox.randomBased.testUpdateMileageRan
 testRandomRetired (kb513.test.blackbox.randomBased.testUpdateMileageRandom.updateMileageRandomTests.testRandomRetired) ... ok
 
 ----------------------------------------------------------------------
-Ran 7 tests in 0.019s
+Ran 7 tests in 0.018s
 
 OK
 

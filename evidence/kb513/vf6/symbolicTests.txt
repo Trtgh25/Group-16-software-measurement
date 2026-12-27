@@ -1,3 +1,4 @@
+testMinibusLimit (kb513.test.whitebox.symbolic.testUpdateMileageSymbolic.updateMileageSymbolicTests.testMinibusLimit) ... ok
 testP10ElectricSoon (kb513.test.whitebox.symbolic.testUpdateMileageSymbolic.updateMileageSymbolicTests.testP10ElectricSoon) ... ok
 testP11ElectricNone (kb513.test.whitebox.symbolic.testUpdateMileageSymbolic.updateMileageSymbolicTests.testP11ElectricNone) ... ok
 testP1BadVehicle (kb513.test.whitebox.symbolic.testUpdateMileageSymbolic.updateMileageSymbolicTests.testP1BadVehicle) ... ok
@@ -11,7 +12,7 @@ testP8NotElectricNone (kb513.test.whitebox.symbolic.testUpdateMileageSymbolic.up
 testP9ElectricNeeded (kb513.test.whitebox.symbolic.testUpdateMileageSymbolic.updateMileageSymbolicTests.testP9ElectricNeeded) ... ok
 
 ----------------------------------------------------------------------
-Ran 11 tests in 0.001s
+Ran 12 tests in 0.001s
 
 OK
 

@@ -6,6 +6,7 @@ testElectricVanFlags (kb513.test.blackbox.specBased.testUpdateMileageSpec.update
 testFlagUsesLastService (kb513.test.blackbox.specBased.testUpdateMileageSpec.updateMileageSpecTests.testFlagUsesLastService) ... ok
 testLastServiceAboveCurrent (kb513.test.blackbox.specBased.testUpdateMileageSpec.updateMileageSpecTests.testLastServiceAboveCurrent) ... ok
 testLowerReading (kb513.test.blackbox.specBased.testUpdateMileageSpec.updateMileageSpecTests.testLowerReading) ... ok
+testMinibusFlags (kb513.test.blackbox.specBased.testUpdateMileageSpec.updateMileageSpecTests.testMinibusFlags) ... ok
 testNormalUpdate (kb513.test.blackbox.specBased.testUpdateMileageSpec.updateMileageSpecTests.testNormalUpdate) ... ok
 testOtherStatuses (kb513.test.blackbox.specBased.testUpdateMileageSpec.updateMileageSpecTests.testOtherStatuses) ... ok
 testRetiredRejected (kb513.test.blackbox.specBased.testUpdateMileageSpec.updateMileageSpecTests.testRetiredRejected) ... ok
@@ -14,7 +15,7 @@ testVanFlags (kb513.test.blackbox.specBased.testUpdateMileageSpec.updateMileageS
 testZeroReadings (kb513.test.blackbox.specBased.testUpdateMileageSpec.updateMileageSpecTests.testZeroReadings) ... ok
 
 ----------------------------------------------------------------------
-Ran 14 tests in 0.002s
+Ran 15 tests in 0.003s
 
 OK
 

@@ -8,7 +8,7 @@ from fleet.update_mileage import update_mileage
 
 
 def expectedFlag(vehicle, fuel, since):
-    limit = {"car": 10000, "van": 7500}[vehicle]
+    limit = {"car": 10000, "van": 7500, "minibus": 7500}[vehicle]
     if fuel == "electric":
         limit = limit * 3 / 2
     left = limit - since
@@ -26,7 +26,7 @@ class updateMileageRandomTests(unittest.TestCase):
 
     def testRandomGoodUpdates(self):
         for sample in range(300):
-            vehicle = self.rng.choice(["car", "van"])
+            vehicle = self.rng.choice(["car", "van", "minibus"])
             fuel = self.rng.choice(["petrol", "diesel", "electric", "hybrid"])
             current = self.rng.randint(0, 40000)
             last = self.rng.randint(0, current)
@@ -40,9 +40,9 @@ class updateMileageRandomTests(unittest.TestCase):
 
     def testRandomNearServiceLimit(self):
         for sample in range(200):
-            vehicle = self.rng.choice(["car", "van"])
+            vehicle = self.rng.choice(["car", "van", "minibus"])
             fuel = self.rng.choice(["petrol", "electric"])
-            base = {"car": 10000, "van": 7500}[vehicle]
+            base = {"car": 10000, "van": 7500, "minibus": 7500}[vehicle]
             limit = base * 3 / 2 if fuel == "electric" else base
             new = int(limit) + self.rng.randint(-800, 800)
             with self.subTest(sample=sample):

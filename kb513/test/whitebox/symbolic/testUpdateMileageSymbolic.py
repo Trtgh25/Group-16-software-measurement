@@ -11,7 +11,7 @@ from fleet.update_mileage import update_mileage
 
 class updateMileageSymbolicTests(unittest.TestCase):
 
-    # P1: V not in (car, van)
+    # P1: V not in (car, van, minibus)
     def testP1BadVehicle(self):
         self.assertEqual(update_mileage("bike", "petrol", "available", 10, 20, 0)["result"], "invalid")
 
@@ -32,6 +32,10 @@ class updateMileageSymbolicTests(unittest.TestCase):
     # P5: S != retired AND N < C
     def testP5Lower(self):
         self.assertEqual(update_mileage("car", "petrol", "available", 50, 20, 0)["result"], "rejected")
+
+    # V = minibus uses I = 7500, the same as a van
+    def testMinibusLimit(self):
+        self.assertEqual(update_mileage("minibus", "petrol", "available", 7600, 7700, 0)["service_flag"], "service needed")
 
     # P6: N >= C AND F != electric AND R < 0
     def testP6NotElectricNeeded(self):

@@ -1,4 +1,4 @@
-INTERVALS = {"car": 10000, "van": 7500}
+INTERVALS = {"car": 10000, "van": 7500, "minibus": 7500}
 ELECTRIC_BOOST = 1.5
 JUMP_LIMIT = 1000
 SOON_MILES = 500
@@ -14,7 +14,7 @@ def update_mileage(vehicle_type, fuel, status, current_reading, new_reading,
     vehicleType = str(vehicle_type).strip().lower()
 
     if vehicleType not in INTERVALS:
-        return {"result": "invalid", "reason": "Vehicle type must be car or van."}
+        return {"result": "invalid", "reason": "Vehicle type must be car, van or minibus."}
 
     if (not _is_good_number(current_reading) or not _is_good_number(new_reading)
             or not _is_good_number(miles_at_last_service)):

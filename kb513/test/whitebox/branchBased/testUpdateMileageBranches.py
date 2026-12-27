@@ -12,9 +12,9 @@ def update(current=1000, new=1100, last=0, vehicle="car", fuel="petrol", status=
 
 class updateMileageBranchTests(unittest.TestCase):
 
-    # Branch 1 true: vehicle type is not car or van
+    # Branch 1 true: vehicle type is not car, van or minibus
     def testBadVehicle(self):
-        self.assertEqual(update(vehicle="bike")["reason"], "Vehicle type must be car or van.")
+        self.assertEqual(update(vehicle="bike")["reason"], "Vehicle type must be car, van or minibus.")
 
     # Branch 2 true via the first operand: current reading is bad
     def testBadCurrent(self):
@@ -40,6 +40,10 @@ class updateMileageBranchTests(unittest.TestCase):
     # Branch 5 true: new reading lower than current
     def testLower(self):
         self.assertEqual(update(new=900)["reason"], "New reading cannot be lower than the current one.")
+
+    # A minibus is accepted and uses the van limit
+    def testMinibus(self):
+        self.assertEqual(update(current=7600, new=7700, vehicle="minibus")["service_flag"], "service needed")
 
     # Branch 6 true and false: electric or not
     def testElectric(self):

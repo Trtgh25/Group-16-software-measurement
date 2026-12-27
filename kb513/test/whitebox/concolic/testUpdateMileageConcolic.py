@@ -56,9 +56,13 @@ class updateMileageConcolicTests(unittest.TestCase):
     def testC10FlipCurrentType(self):
         self.assertEqual(update(current="5000")["result"], "invalid")
 
-    # C11 flip "V is car or van" -> V = bike
+    # C11 flip "V is car, van or minibus" -> V = bike
     def testC11FlipVehicle(self):
         self.assertEqual(update(vehicle="bike")["result"], "invalid")
+
+    # C13 the seed with the third vehicle value (minibus)
+    def testC13Minibus(self):
+        self.assertEqual(update(vehicle="minibus", current=7600, new=7700)["service_flag"], "service needed")
 
     # C12 the seed with the other vehicle value (van) and a big jump
     def testC12VanBigJump(self):
