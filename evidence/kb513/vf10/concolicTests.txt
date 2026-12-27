@@ -1,0 +1,17 @@
+testC01Seed (kb513.test.whitebox.concolic.testCalculateUsageConcolic.calculateUsageConcolicTests.testC01Seed) ... ok
+testC02FlipUnderused (kb513.test.whitebox.concolic.testCalculateUsageConcolic.calculateUsageConcolicTests.testC02FlipUnderused) ... ok
+testC03FlipOverused (kb513.test.whitebox.concolic.testCalculateUsageConcolic.calculateUsageConcolicTests.testC03FlipOverused) ... ok
+testC04FlipMaintenanceTooMany (kb513.test.whitebox.concolic.testCalculateUsageConcolic.calculateUsageConcolicTests.testC04FlipMaintenanceTooMany) ... ok
+testC05FlipMaintenanceNumber (kb513.test.whitebox.concolic.testCalculateUsageConcolic.calculateUsageConcolicTests.testC05FlipMaintenanceNumber) ... ok
+testC06FlipBookedTooMany (kb513.test.whitebox.concolic.testCalculateUsageConcolic.calculateUsageConcolicTests.testC06FlipBookedTooMany) ... ok
+testC07FlipBookedNumber (kb513.test.whitebox.concolic.testCalculateUsageConcolic.calculateUsageConcolicTests.testC07FlipBookedNumber) ... ok
+testC08FlipPeriodZero (kb513.test.whitebox.concolic.testCalculateUsageConcolic.calculateUsageConcolicTests.testC08FlipPeriodZero) ... ok
+testC09FlipPeriodNumber (kb513.test.whitebox.concolic.testCalculateUsageConcolic.calculateUsageConcolicTests.testC09FlipPeriodNumber) ... ok
+testC10FlipRetired (kb513.test.whitebox.concolic.testCalculateUsageConcolic.calculateUsageConcolicTests.testC10FlipRetired) ... ok
+
+----------------------------------------------------------------------
+Ran 10 tests in 0.001s
+
+OK
+
+Exit code: 0 (PASS)

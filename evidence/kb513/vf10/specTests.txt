@@ -1,0 +1,18 @@
+testBookedHours (kb513.test.blackbox.specBased.testCalculateUsageSpec.calculateUsageSpecTests.testBookedHours) ... ok
+testDaysInServiceIgnored (kb513.test.blackbox.specBased.testCalculateUsageSpec.calculateUsageSpecTests.testDaysInServiceIgnored) ... ok
+testLevelBoundaries (kb513.test.blackbox.specBased.testCalculateUsageSpec.calculateUsageSpecTests.testLevelBoundaries) ... ok
+testMaintenanceBoundary (kb513.test.blackbox.specBased.testCalculateUsageSpec.calculateUsageSpecTests.testMaintenanceBoundary) ... ok
+testMaintenanceHours (kb513.test.blackbox.specBased.testCalculateUsageSpec.calculateUsageSpecTests.testMaintenanceHours) ... ok
+testNormal (kb513.test.blackbox.specBased.testCalculateUsageSpec.calculateUsageSpecTests.testNormal) ... ok
+testOtherPeriod (kb513.test.blackbox.specBased.testCalculateUsageSpec.calculateUsageSpecTests.testOtherPeriod) ... ok
+testOtherStatuses (kb513.test.blackbox.specBased.testCalculateUsageSpec.calculateUsageSpecTests.testOtherStatuses) ... ok
+testPeriod (kb513.test.blackbox.specBased.testCalculateUsageSpec.calculateUsageSpecTests.testPeriod) ... ok
+testRetiredSkipped (kb513.test.blackbox.specBased.testCalculateUsageSpec.calculateUsageSpecTests.testRetiredSkipped) ... ok
+testRetiredWithBadNumbers (kb513.test.blackbox.specBased.testCalculateUsageSpec.calculateUsageSpecTests.testRetiredWithBadNumbers) ... ok
+
+----------------------------------------------------------------------
+Ran 11 tests in 0.002s
+
+OK
+
+Exit code: 0 (PASS)

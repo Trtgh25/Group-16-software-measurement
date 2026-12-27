@@ -1,0 +1,15 @@
+testFlagOnEachLevel (kb513.test.whitebox.symbolic.testCalculateUsageSymbolic.calculateUsageSymbolicTests.testFlagOnEachLevel) ... ok
+testP1Retired (kb513.test.whitebox.symbolic.testCalculateUsageSymbolic.calculateUsageSymbolicTests.testP1Retired) ... ok
+testP2BadPeriod (kb513.test.whitebox.symbolic.testCalculateUsageSymbolic.calculateUsageSymbolicTests.testP2BadPeriod) ... ok
+testP3BadBooked (kb513.test.whitebox.symbolic.testCalculateUsageSymbolic.calculateUsageSymbolicTests.testP3BadBooked) ... ok
+testP4BadMaintenance (kb513.test.whitebox.symbolic.testCalculateUsageSymbolic.calculateUsageSymbolicTests.testP4BadMaintenance) ... ok
+testP5Underused (kb513.test.whitebox.symbolic.testCalculateUsageSymbolic.calculateUsageSymbolicTests.testP5Underused) ... ok
+testP6Overused (kb513.test.whitebox.symbolic.testCalculateUsageSymbolic.calculateUsageSymbolicTests.testP6Overused) ... ok
+testP7Normal (kb513.test.whitebox.symbolic.testCalculateUsageSymbolic.calculateUsageSymbolicTests.testP7Normal) ... ok
+
+----------------------------------------------------------------------
+Ran 8 tests in 0.001s
+
+OK
+
+Exit code: 0 (PASS)
