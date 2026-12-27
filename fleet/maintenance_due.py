@@ -1,7 +1,7 @@
 from datetime import date, timedelta
 
 LEVELS = ["OK", "due soon", "overdue", "critical"]
-INTERVALS = {"car": 10000, "van": 7500}
+INTERVALS = {"car": 10000, "van": 7500, "minibus": 7500}
 ELECTRIC_BOOST = 1.5
 
 
@@ -10,7 +10,7 @@ def maintenance_due(vehicle_type, fuel, miles_since_service, last_service_date, 
     vehicleType = str(vehicle_type).strip().lower()
 
     if vehicleType not in INTERVALS:
-        return {"result": "invalid", "reason": "Vehicle type must be car or van."}
+        return {"result": "invalid", "reason": "Vehicle type must be car, van or minibus."}
 
     if type(miles_since_service) not in (int, float) or not miles_since_service >= 0:
         return {"result": "invalid", "reason": "Miles since service must be 0 or more."}

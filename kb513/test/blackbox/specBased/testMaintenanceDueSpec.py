@@ -35,6 +35,16 @@ class maintenanceDueSpecTests(unittest.TestCase):
             with self.subTest(miles=miles):
                 self.assertEqual(due("van", miles=miles), expected)
 
+    # Minibuses are serviced like vans: every 7,500 miles (11,250 if electric)
+    def testMinibusMileage(self):
+        cases = [(6999, "OK"), (7000, "due soon"), (7500, "due soon"), (7501, "overdue"),
+                 (9500, "overdue"), (9501, "critical")]
+        for miles, expected in cases:
+            with self.subTest(miles=miles):
+                self.assertEqual(due("minibus", miles=miles), expected)
+        self.assertEqual(due(" Minibus ", "electric", miles=11251), "overdue")
+        self.assertEqual(due("minibus", "electric", miles=10749), "OK")
+
     # Electric cars get a longer interval (15,000 miles)
     def testElectricCarMileage(self):
         cases = [(10001, "OK"), (14499, "OK"), (14500, "due soon"), (15000, "due soon"),

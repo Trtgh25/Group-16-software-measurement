@@ -71,9 +71,13 @@ class maintenanceDueConcolicTests(unittest.TestCase):
     def testC12FlipMilesType(self):
         self.assertEqual(check(miles="5000"), "invalid")
 
-    # C13 flip "V is car or van" -> V = bike
+    # C13 flip "V is car, van or minibus" -> V = bike
     def testC13FlipVehicle(self):
         self.assertEqual(check(vehicle="bike"), "invalid")
+
+    # C15 from the seed use a minibus (the third value of V)
+    def testC15Minibus(self):
+        self.assertEqual(check(vehicle="minibus", miles=7700), "overdue")
 
     # C14 from the seed use a van (the other value of V)
     def testC14Van(self):

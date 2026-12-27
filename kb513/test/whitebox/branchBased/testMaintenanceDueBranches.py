@@ -21,9 +21,9 @@ def check(vehicle="car", fuel="petrol", miles=1000, last=None, today=TODAY):
 
 class maintenanceDueBranchTests(unittest.TestCase):
 
-    # Branch 1 true: vehicle type is not car or van
+    # Branch 1 true: vehicle type is not car, van or minibus
     def testBadVehicle(self):
-        self.assertEqual(check(vehicle="bike")["reason"], "Vehicle type must be car or van.")
+        self.assertEqual(check(vehicle="bike")["reason"], "Vehicle type must be car, van or minibus.")
 
     # Branch 2 true via the first operand: miles is not a number
     def testMilesNotNumber(self):
@@ -44,6 +44,10 @@ class maintenanceDueBranchTests(unittest.TestCase):
     # Branch 3 true via the third operand: last service is in the future
     def testLastInFuture(self):
         self.assertEqual(check(last=ago(-3))["result"], "invalid")
+
+    # A minibus is accepted and uses the van interval
+    def testMinibus(self):
+        self.assertEqual(check(vehicle="minibus", miles=7501)["result"], "overdue")
 
     # Electric branch true and false
     def testElectricLongerInterval(self):

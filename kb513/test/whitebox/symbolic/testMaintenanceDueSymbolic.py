@@ -31,7 +31,7 @@ DAYS = {"x": 30,        # Q < -14        -> OK
 
 class maintenanceDueSymbolicTests(unittest.TestCase):
 
-    # P1: V not in (car, van)
+    # P1: V not in (car, van, minibus)
     def testP1BadVehicle(self):
         self.assertEqual(maintenance_due("bike", "petrol", 100, ago(5), TODAY)["result"], "invalid")
 
@@ -59,6 +59,12 @@ class maintenanceDueSymbolicTests(unittest.TestCase):
                     result = maintenance_due("car", "petrol", MILES[m], ago(DAYS[d]), TODAY)
                     self.assertEqual(result["result"], want)
                 number += 1
+
+    # V = minibus uses the same interval as a van (I = 7500)
+    def testMinibusInterval(self):
+        for miles, want in [(1000, "OK"), (7200, "due soon"), (8000, "overdue"), (10000, "critical")]:
+            with self.subTest(miles=miles):
+                self.assertEqual(maintenance_due("minibus", "petrol", miles, ago(30), TODAY)["result"], want)
 
     # Same four mileage outcomes when I is bigger (F is electric van, I = 11250)
     def testElectricVanInterval(self):

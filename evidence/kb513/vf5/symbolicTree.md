@@ -3,13 +3,13 @@
 Function: `maintenance_due(vehicle_type, fuel, miles_since_service, last_service_date, today)` in `fleet/maintenance_due.py`
 
 Symbols: V = vehicle type, F = fuel, M = miles since service, L = last service date, T = today.
-I = service interval (10000 car, 7500 van, times 1.5 if F is electric).
+I = service interval (10000 car, 7500 van or minibus, times 1.5 if F is electric).
 O = M - I (miles over the limit). Q = days past the due date, where due date = L + 365 days.
 
 ## Tree
 
 ```
-V not car/van?                        -> P1 invalid
+V not car/van/minibus?                        -> P1 invalid
 M not a number or M < 0?              -> P2 invalid
 L or T not a date, or L > T?          -> P3 invalid
 otherwise
@@ -29,7 +29,7 @@ otherwise
 
 | Path | Mileage part | Time part | Result |
 |------|--------------|-----------|--------|
-| P1 | V not car/van | - | invalid |
+| P1 | V not car/van/minibus | - | invalid |
 | P2 | V valid, M not a number or M < 0 | - | invalid |
 | P3 | M ok, dates bad or L > T | - | invalid |
 | P4 | A: O < -500 | x: Q < -14 | OK |

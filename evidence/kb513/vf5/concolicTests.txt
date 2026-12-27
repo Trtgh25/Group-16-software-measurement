@@ -12,9 +12,10 @@ testC11FlipNegativeMiles (kb513.test.whitebox.concolic.testMaintenanceDueConcoli
 testC12FlipMilesType (kb513.test.whitebox.concolic.testMaintenanceDueConcolic.maintenanceDueConcolicTests.testC12FlipMilesType) ... ok
 testC13FlipVehicle (kb513.test.whitebox.concolic.testMaintenanceDueConcolic.maintenanceDueConcolicTests.testC13FlipVehicle) ... ok
 testC14Van (kb513.test.whitebox.concolic.testMaintenanceDueConcolic.maintenanceDueConcolicTests.testC14Van) ... ok
+testC15Minibus (kb513.test.whitebox.concolic.testMaintenanceDueConcolic.maintenanceDueConcolicTests.testC15Minibus) ... ok
 
 ----------------------------------------------------------------------
-Ran 14 tests in 0.001s
+Ran 15 tests in 0.002s
 
 OK
 

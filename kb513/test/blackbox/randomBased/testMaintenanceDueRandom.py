@@ -13,7 +13,7 @@ RANK = ["OK", "due soon", "overdue", "critical"]
 
 def expected(vehicle, fuel, miles, daysSince):
     """Oracle, written a different way from the real code."""
-    limit = {"car": 10000, "van": 7500}[vehicle]
+    limit = {"car": 10000, "van": 7500, "minibus": 7500}[vehicle]
     if fuel == "electric":
         limit = limit * 3 / 2
     left = limit - miles
@@ -42,9 +42,9 @@ class maintenanceDueRandomTests(unittest.TestCase):
 
     def testRandomNearTheLimits(self):
         for sample in range(300):
-            vehicle = self.rng.choice(["car", "van"])
+            vehicle = self.rng.choice(["car", "van", "minibus"])
             fuel = self.rng.choice(["petrol", "diesel", "electric", "hybrid"])
-            base = {"car": 10000, "van": 7500}[vehicle]
+            base = {"car": 10000, "van": 7500, "minibus": 7500}[vehicle]
             limit = base * 3 / 2 if fuel == "electric" else base
             miles = max(0, int(limit) + self.rng.randint(-3000, 3000))
             daysSince = self.rng.randint(0, 420)
@@ -54,7 +54,7 @@ class maintenanceDueRandomTests(unittest.TestCase):
 
     def testRandomAnywhere(self):
         for sample in range(100):
-            vehicle = self.rng.choice(["car", "van"])
+            vehicle = self.rng.choice(["car", "van", "minibus"])
             fuel = self.rng.choice(["petrol", "electric"])
             miles = self.rng.randint(0, 40000)
             daysSince = self.rng.randint(0, 900)

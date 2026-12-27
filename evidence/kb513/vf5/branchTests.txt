@@ -8,13 +8,14 @@ testMileageOk (kb513.test.whitebox.branchBased.testMaintenanceDueBranches.mainte
 testMileageOverdue (kb513.test.whitebox.branchBased.testMaintenanceDueBranches.maintenanceDueBranchTests.testMileageOverdue) ... ok
 testMilesNegative (kb513.test.whitebox.branchBased.testMaintenanceDueBranches.maintenanceDueBranchTests.testMilesNegative) ... ok
 testMilesNotNumber (kb513.test.whitebox.branchBased.testMaintenanceDueBranches.maintenanceDueBranchTests.testMilesNotNumber) ... ok
+testMinibus (kb513.test.whitebox.branchBased.testMaintenanceDueBranches.maintenanceDueBranchTests.testMinibus) ... ok
 testTimeDueSoon (kb513.test.whitebox.branchBased.testMaintenanceDueBranches.maintenanceDueBranchTests.testTimeDueSoon) ... ok
 testTimeOk (kb513.test.whitebox.branchBased.testMaintenanceDueBranches.maintenanceDueBranchTests.testTimeOk) ... ok
 testTimeOverdue (kb513.test.whitebox.branchBased.testMaintenanceDueBranches.maintenanceDueBranchTests.testTimeOverdue) ... ok
 testTodayNotDate (kb513.test.whitebox.branchBased.testMaintenanceDueBranches.maintenanceDueBranchTests.testTodayNotDate) ... ok
 
 ----------------------------------------------------------------------
-Ran 14 tests in 0.001s
+Ran 15 tests in 0.001s
 
 OK
 
