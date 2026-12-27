@@ -1,0 +1,14 @@
+testElectricLimit (kb513.test.whitebox.symbolic.testCanRetireSymbolic.canRetireSymbolicTests.testElectricLimit) ... ok
+testP1BadNumbers (kb513.test.whitebox.symbolic.testCanRetireSymbolic.canRetireSymbolicTests.testP1BadNumbers) ... ok
+testP2BadValue (kb513.test.whitebox.symbolic.testCanRetireSymbolic.canRetireSymbolicTests.testP2BadValue) ... ok
+testP3BadFlag (kb513.test.whitebox.symbolic.testCanRetireSymbolic.canRetireSymbolicTests.testP3BadFlag) ... ok
+testP4Retired (kb513.test.whitebox.symbolic.testCanRetireSymbolic.canRetireSymbolicTests.testP4Retired) ... ok
+testP5Bookings (kb513.test.whitebox.symbolic.testCanRetireSymbolic.canRetireSymbolicTests.testP5Bookings) ... ok
+testP6toP13 (kb513.test.whitebox.symbolic.testCanRetireSymbolic.canRetireSymbolicTests.testP6toP13) ... ok
+
+----------------------------------------------------------------------
+Ran 7 tests in 0.001s
+
+OK
+
+Exit code: 0 (PASS)

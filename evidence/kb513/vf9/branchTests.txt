@@ -1,0 +1,20 @@
+testAgeRule (kb513.test.whitebox.branchBased.testCanRetireBranches.canRetireBranchTests.testAgeRule) ... ok
+testBadAge (kb513.test.whitebox.branchBased.testCanRetireBranches.canRetireBranchTests.testBadAge) ... ok
+testBadFlag (kb513.test.whitebox.branchBased.testCanRetireBranches.canRetireBranchTests.testBadFlag) ... ok
+testBadMileage (kb513.test.whitebox.branchBased.testCanRetireBranches.canRetireBranchTests.testBadMileage) ... ok
+testBadRepair (kb513.test.whitebox.branchBased.testCanRetireBranches.canRetireBranchTests.testBadRepair) ... ok
+testBookings (kb513.test.whitebox.branchBased.testCanRetireBranches.canRetireBranchTests.testBookings) ... ok
+testElectric (kb513.test.whitebox.branchBased.testCanRetireBranches.canRetireBranchTests.testElectric) ... ok
+testMileageRule (kb513.test.whitebox.branchBased.testCanRetireBranches.canRetireBranchTests.testMileageRule) ... ok
+testRepairRule (kb513.test.whitebox.branchBased.testCanRetireBranches.canRetireBranchTests.testRepairRule) ... ok
+testRetired (kb513.test.whitebox.branchBased.testCanRetireBranches.canRetireBranchTests.testRetired) ... ok
+testRulesOrNone (kb513.test.whitebox.branchBased.testCanRetireBranches.canRetireBranchTests.testRulesOrNone) ... ok
+testValueNotNumber (kb513.test.whitebox.branchBased.testCanRetireBranches.canRetireBranchTests.testValueNotNumber) ... ok
+testValueZero (kb513.test.whitebox.branchBased.testCanRetireBranches.canRetireBranchTests.testValueZero) ... ok
+
+----------------------------------------------------------------------
+Ran 13 tests in 0.001s
+
+OK
+
+Exit code: 0 (PASS)

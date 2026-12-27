@@ -1,0 +1,20 @@
+testC01Seed (kb513.test.whitebox.concolic.testCanRetireConcolic.canRetireConcolicTests.testC01Seed) ... ok
+testC02FlipRepair (kb513.test.whitebox.concolic.testCanRetireConcolic.canRetireConcolicTests.testC02FlipRepair) ... ok
+testC03FlipMileage (kb513.test.whitebox.concolic.testCanRetireConcolic.canRetireConcolicTests.testC03FlipMileage) ... ok
+testC04FlipElectric (kb513.test.whitebox.concolic.testCanRetireConcolic.canRetireConcolicTests.testC04FlipElectric) ... ok
+testC05FlipAge (kb513.test.whitebox.concolic.testCanRetireConcolic.canRetireConcolicTests.testC05FlipAge) ... ok
+testC06FlipBookings (kb513.test.whitebox.concolic.testCanRetireConcolic.canRetireConcolicTests.testC06FlipBookings) ... ok
+testC07FlipRetired (kb513.test.whitebox.concolic.testCanRetireConcolic.canRetireConcolicTests.testC07FlipRetired) ... ok
+testC08FlipFlagType (kb513.test.whitebox.concolic.testCanRetireConcolic.canRetireConcolicTests.testC08FlipFlagType) ... ok
+testC09FlipValue (kb513.test.whitebox.concolic.testCanRetireConcolic.canRetireConcolicTests.testC09FlipValue) ... ok
+testC10FlipValueType (kb513.test.whitebox.concolic.testCanRetireConcolic.canRetireConcolicTests.testC10FlipValueType) ... ok
+testC11FlipRepairNumber (kb513.test.whitebox.concolic.testCanRetireConcolic.canRetireConcolicTests.testC11FlipRepairNumber) ... ok
+testC12FlipMileageNumber (kb513.test.whitebox.concolic.testCanRetireConcolic.canRetireConcolicTests.testC12FlipMileageNumber) ... ok
+testC13FlipAgeNumber (kb513.test.whitebox.concolic.testCanRetireConcolic.canRetireConcolicTests.testC13FlipAgeNumber) ... ok
+
+----------------------------------------------------------------------
+Ran 13 tests in 0.001s
+
+OK
+
+Exit code: 0 (PASS)
