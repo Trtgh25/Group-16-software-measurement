@@ -1,0 +1,12 @@
+testAllRefusals (ar682.test.whitebox.branchBased.testCollectionBranches.collectionBranchTests.testAllRefusals) ... ok
+testBadStatus (ar682.test.whitebox.branchBased.testCollectionBranches.collectionBranchTests.testBadStatus) ... ok
+testCleared (ar682.test.whitebox.branchBased.testCollectionBranches.collectionBranchTests.testCleared) ... ok
+testNotBoolean (ar682.test.whitebox.branchBased.testCollectionBranches.collectionBranchTests.testNotBoolean) ... ok
+testRestrictedProfession (ar682.test.whitebox.branchBased.testCollectionBranches.collectionBranchTests.testRestrictedProfession) ... ok
+
+----------------------------------------------------------------------
+Ran 5 tests in 0.002s
+
+OK
+
+Exit code: 0 (PASS)
