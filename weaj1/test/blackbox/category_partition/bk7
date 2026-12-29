@@ -1,0 +1,33 @@
+Member:
+    Eligible.
+    Missing. [error]
+    Unknown. [error]
+    Ineligible. [error]
+
+Vehicle:
+    Unavailable vehicle.
+    Vehicle with booking clash.
+    Missing. [error]
+    Unknown. [error]
+    Available vehicle. [error]
+
+Booking period:
+    Valid period.
+    Missing dates. [error]
+    Invalid format. [error]
+    Past booking. [error]
+    End before start. [error]
+    Below minimum duration. [error]
+    Above maximum duration. [error]
+
+Waiting request:
+    New request.
+    Duplicate request. [error]
+
+Waiting list action:
+    Remain on waiting list.
+    Leave waiting list.
+    Receive availability notification.
+    Request expires.
+    Incorrect member removal. [error]
+    Unknown request removal. [error]
