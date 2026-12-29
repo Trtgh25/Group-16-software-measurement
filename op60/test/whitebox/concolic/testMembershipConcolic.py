@@ -49,3 +49,23 @@ class membershipConcolicTests(unittest.TestCase):
             ValueError, "Membership level must be text."
         ):
             calcMembershipDiscount(123, 100)
+
+    def testC08FlipStatusType(self):
+        with self.assertRaisesRegex(
+            ValueError, "Membership status must be text."
+        ):
+            calcMembershipDiscount("silver", 100, None)
+
+    def testC09FlipKnownStatus(self):
+        with self.assertRaisesRegex(
+            ValueError, "Unknown membership status."
+        ):
+            calcMembershipDiscount("silver", 100, "expired")
+
+    def testC10FlipSuspendedStatus(self):
+        result = calcMembershipDiscount("silver", 100, "suspended")
+
+        self.assertEqual(result["timeCharge"], Decimal("100.00"))
+        self.assertEqual(result["discountPct"], 0)
+        self.assertEqual(result["discountAmt"], Decimal("0.00"))
+        self.assertEqual(result["finalTimeCharge"], Decimal("100.00"))
