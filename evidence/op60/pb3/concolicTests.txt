@@ -5,6 +5,9 @@ testC04FlipChargeType (testMembershipConcolic.membershipConcolicTests.testC04Fli
 testC05FlipChargeBool (testMembershipConcolic.membershipConcolicTests.testC05FlipChargeBool) ... ok
 testC06FlipKnownMembership (testMembershipConcolic.membershipConcolicTests.testC06FlipKnownMembership) ... ok
 testC07FlipMembershipType (testMembershipConcolic.membershipConcolicTests.testC07FlipMembershipType) ... ok
+testC08FlipStatusType (testMembershipConcolic.membershipConcolicTests.testC08FlipStatusType) ... ok
+testC09FlipKnownStatus (testMembershipConcolic.membershipConcolicTests.testC09FlipKnownStatus) ... ok
+testC10FlipSuspendedStatus (testMembershipConcolic.membershipConcolicTests.testC10FlipSuspendedStatus) ... ok
 testC01Seed (testMileageConcolic.mileageConcolicTests.testC01Seed) ... ok
 testC02FlipAllowance (testMileageConcolic.mileageConcolicTests.testC02FlipAllowance) ... ok
 testC03FlipReadingOrder (testMileageConcolic.mileageConcolicTests.testC03FlipReadingOrder) ... ok
@@ -29,6 +32,6 @@ testC10FlipEndTypeCondition (testPricingConcolic.pricingConcolicTests.testC10Fli
 testC11FlipTimeZoneCompatibility (testPricingConcolic.pricingConcolicTests.testC11FlipTimeZoneCompatibility) ... ok
 
 ----------------------------------------------------------------------
-Ran 29 tests in 0.005s
+Ran 32 tests in 0.015s
 
 OK

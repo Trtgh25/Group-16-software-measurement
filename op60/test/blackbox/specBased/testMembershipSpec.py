@@ -126,3 +126,74 @@ class membershipSpecTests(unittest.TestCase):
             with self.subTest(timeCharge=timeCharge):
                 with self.assertRaises(ValueError):
                     calcMembershipDiscount("silver", timeCharge)
+
+    def testActiveMembershipStatus(self):
+        for membershipLevel in ["basic", "silver", "gold"]:
+            for membershipStatus in ["active", " ACTIVE "]:
+                with self.subTest(
+                    membershipLevel=membershipLevel,
+                    membershipStatus=membershipStatus
+                ):
+                    result = calcMembershipDiscount(
+                        membershipLevel, self.timeCharge, membershipStatus
+                    )
+                    expected = calcMembershipDiscount(
+                        membershipLevel, self.timeCharge
+                    )
+                    self.assertEqual(result, expected)
+
+    def testSuspendedMembershipStatus(self):
+        for membershipLevel in ["basic", "silver", "gold"]:
+            for membershipStatus in ["suspended", " SUSPENDED "]:
+                with self.subTest(
+                    membershipLevel=membershipLevel,
+                    membershipStatus=membershipStatus
+                ):
+                    result = calcMembershipDiscount(
+                        membershipLevel, self.timeCharge, membershipStatus
+                    )
+                    self.assertEqual(result["discountPct"], 0)
+                    self.assertEqual(result["discountAmt"], Decimal("0.00"))
+                    self.assertEqual(
+                        result["finalTimeCharge"], self.timeCharge
+                    )
+
+    def testSuspendedChargeRounding(self):
+        cases = [
+            ("0.00", "0.00"),
+            ("10.095", "10.10")
+        ]
+
+        for timeCharge, expectedPrice in cases:
+            with self.subTest(timeCharge=timeCharge):
+                result = calcMembershipDiscount(
+                    "gold", Decimal(timeCharge), "suspended"
+                )
+                self.assertEqual(
+                    result["timeCharge"], Decimal(expectedPrice)
+                )
+                self.assertEqual(result["discountPct"], 0)
+                self.assertEqual(result["discountAmt"], Decimal("0.00"))
+                self.assertEqual(
+                    result["finalTimeCharge"], Decimal(expectedPrice)
+                )
+
+    def testInvalidMembershipStatusTypes(self):
+        for membershipStatus in [None, 42, True, [], {}]:
+            with self.subTest(membershipStatus=membershipStatus):
+                with self.assertRaisesRegex(
+                    ValueError, "Membership status must be text."
+                ):
+                    calcMembershipDiscount(
+                        "silver", self.timeCharge, membershipStatus
+                    )
+
+    def testUnknownMembershipStatuses(self):
+        for membershipStatus in ["", " ", "expired", "cancelled"]:
+            with self.subTest(membershipStatus=membershipStatus):
+                with self.assertRaisesRegex(
+                    ValueError, "Unknown membership status."
+                ):
+                    calcMembershipDiscount(
+                        "silver", self.timeCharge, membershipStatus
+                    )
