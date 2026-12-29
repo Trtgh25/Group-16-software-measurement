@@ -15,9 +15,21 @@ class BookingManager:
         }
 
         self.vehicles = {
-            "V001": {"available": True, "category": "economy"},
-            "V002": {"available": False, "category": "standard"},
-            "V003": {"available": True, "category": "premium"}
+            "V001": {
+                "available": True,
+                "category": "economy",
+                "mileage": 15000
+            },
+            "V002": {
+                "available": False,
+                "category": "standard",
+                "mileage": 25000
+            },
+            "V003": {
+                "available": True,
+                "category": "premium",
+                "mileage": 10000
+            }
         }
 
     # BK1
@@ -132,8 +144,8 @@ class BookingManager:
             if booking["vehicle_id"] != vehicle_id:
                 continue
 
-            # Ignore cancelled and completed bookings
-            if booking["status"] in ("cancelled", "completed"):
+            # Ignore bookings that no longer reserve the vehicle
+            if booking["status"] in ("cancelled", "completed", "no_show"):
                 continue
 
             # Check for overlapping booking times
@@ -186,7 +198,9 @@ class BookingManager:
         if "status" in filters and status not in (
                 "confirmed",
                 "cancelled",
-                "completed"
+                "completed",
+                "active",
+                "no_show"
         ):
             return "Invalid booking status"
 
@@ -483,7 +497,96 @@ class BookingManager:
 
     # BK8
     def process_collection(self, booking_id, member_id):
-        pass
+
+        # Check booking ID
+        if not isinstance(booking_id, str) or booking_id not in self.bookings:
+            return "Booking not found"
+
+        # Check member ID
+        if not isinstance(member_id, str) or member_id not in self.members:
+            return "Member not found"
+
+        booking = self.bookings[booking_id]
+
+        # Check booking ownership
+        if booking["member_id"] != member_id:
+            return "Member does not match booking"
+
+        # Check booking status
+        if booking["status"] != "confirmed":
+            return "Only confirmed bookings can be collected"
+
+        fmt = "%Y-%m-%d %H:%M"
+        start = datetime.strptime(booking["start_time"], fmt)
+        end = datetime.strptime(booking["end_time"], fmt)
+        now = datetime.now()
+
+        # Reject early collection
+        if now < start:
+            return "Too early to collect vehicle"
+
+        vehicle = self.vehicles.get(booking["vehicle_id"])
+
+        # Record missed collection
+        if now > start + timedelta(minutes=30) or now >= end:
+            booking.update(
+                status="no_show",
+                no_show_at=now.strftime(fmt)
+            )
+
+            self.notify_waiting_members()
+
+            self._price_no_show(booking, start, end, now, vehicle)
+
+            return "No show recorded"
+
+        # Check vehicle availability
+        if not vehicle or not vehicle["available"]:
+            return "Vehicle is unavailable"
+
+        # Check starting mileage
+        mileage = vehicle.get("mileage")
+
+        if type(mileage) is not int or mileage < 0:
+            return "Invalid starting mileage"
+
+        # Record successful collection
+        booking.update(
+            status="active",
+            collected_at=now.strftime(fmt),
+            start_mileage=mileage
+        )
+
+        return booking_id
+
+    # Calculate no show charges using PB5
+    def _price_no_show(self, booking, start, end, now, vehicle):
+        try:
+            from pricing import calcTimeCharge, calcCancelFee
+
+            price = booking.get("price")
+
+            if price is None:
+                category = vehicle.get("category") if vehicle else None
+
+                price = calcTimeCharge(
+                    category, start, end
+                )["timeCharge"]
+
+            charge = calcCancelFee(
+                price, start, now, noShow=True
+            )
+
+        except (ImportError, ValueError) as error:
+            booking["billing_status"] = "pending"
+            booking["billing_error"] = str(error)
+            return
+
+        booking.update(
+            price=price,
+            no_show_fee=charge["feeAmt"],
+            billing_status="calculated"
+        )
 
     # BK9
     def process_return(self, booking_id, vehicle_id, return_mileage):
