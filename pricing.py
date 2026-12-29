@@ -119,7 +119,7 @@ def calcMileageCharge(carCategory, startMileage, endMileage):
         "mileageCharge": mileageCharge
     }
 
-def calcMembershipDiscount(membershipLevel, timeCharge):
+def calcMembershipDiscount(membershipLevel, timeCharge, membershipStatus="active"):
     discounts = {
         "basic": 0,
         "silver": 5,
@@ -149,7 +149,19 @@ def calcMembershipDiscount(membershipLevel, timeCharge):
         Decimal("0.01"), rounding=ROUND_HALF_UP
     )
 
+    if not isinstance(membershipStatus, str):
+        raise ValueError("Membership status must be text.")
+
+    membershipStatus = membershipStatus.strip().lower()
+
+    if membershipStatus not in ("active", "suspended"):
+        raise ValueError("Unknown membership status.")
+
     discountPct = discounts[membershipLevel]
+
+    if membershipStatus == "suspended":
+        discountPct = 0
+
     discountAmt = timeCharge * discountPct / Decimal("100")
     discountAmt = discountAmt.quantize(
         Decimal("0.01"), rounding=ROUND_HALF_UP

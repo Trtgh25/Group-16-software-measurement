@@ -2,8 +2,11 @@ testChargeBool (testMembershipBranches.membershipBranchTests.testChargeBool) ...
 testChargeNegative (testMembershipBranches.membershipBranchTests.testChargeNegative) ... ok
 testChargeNonFinite (testMembershipBranches.membershipBranchTests.testChargeNonFinite) ... ok
 testChargeType (testMembershipBranches.membershipBranchTests.testChargeType) ... ok
+testMembershipStatusType (testMembershipBranches.membershipBranchTests.testMembershipStatusType) ... ok
 testMembershipType (testMembershipBranches.membershipBranchTests.testMembershipType) ... ok
+testSuspendedMembership (testMembershipBranches.membershipBranchTests.testSuspendedMembership) ... ok
 testUnknownMembership (testMembershipBranches.membershipBranchTests.testUnknownMembership) ... ok
+testUnknownMembershipStatus (testMembershipBranches.membershipBranchTests.testUnknownMembershipStatus) ... ok
 testValidDiscount (testMembershipBranches.membershipBranchTests.testValidDiscount) ... ok
 testAboveAllowance (testMileageBranches.mileageBranchTests.testAboveAllowance) ... ok
 testBelowAllowance (testMileageBranches.mileageBranchTests.testBelowAllowance) ... ok
@@ -30,6 +33,6 @@ testValidPartialHourBooking (testPricingBranches.pricingBranchTests.testValidPar
 testValidWholeHourBooking (testPricingBranches.pricingBranchTests.testValidWholeHourBooking) ... ok
 
 ----------------------------------------------------------------------
-Ran 30 tests in 0.005s
+Ran 33 tests in 0.010s
 
 OK
