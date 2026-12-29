@@ -18,6 +18,9 @@ testS03ChargeType (testMembershipSymbolic.membershipSymbolicTests.testS03ChargeT
 testS04ChargeNonFinite (testMembershipSymbolic.membershipSymbolicTests.testS04ChargeNonFinite) ... ok
 testS05ChargeNegative (testMembershipSymbolic.membershipSymbolicTests.testS05ChargeNegative) ... ok
 testS06ValidDiscount (testMembershipSymbolic.membershipSymbolicTests.testS06ValidDiscount) ... ok
+testS07StatusType (testMembershipSymbolic.membershipSymbolicTests.testS07StatusType) ... ok
+testS08UnknownStatus (testMembershipSymbolic.membershipSymbolicTests.testS08UnknownStatus) ... ok
+testS09SuspendedMembership (testMembershipSymbolic.membershipSymbolicTests.testS09SuspendedMembership) ... ok
 testS01CategoryType (testMileageSymbolic.mileageSymbolicTests.testS01CategoryType) ... ok
 testS02UnknownCategory (testMileageSymbolic.mileageSymbolicTests.testS02UnknownCategory) ... ok
 testS03StartType (testMileageSymbolic.mileageSymbolicTests.testS03StartType) ... ok
@@ -55,6 +58,6 @@ testS12PercentDiscount (testPromoSymbolic.promoSymbolicTests.testS12PercentDisco
 testS13FixedDiscount (testPromoSymbolic.promoSymbolicTests.testS13FixedDiscount) ... ok
 
 ----------------------------------------------------------------------
-Ran 55 tests in 0.021s
+Ran 58 tests in 0.027s
 
 OK
