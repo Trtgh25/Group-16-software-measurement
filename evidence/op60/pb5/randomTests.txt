@@ -12,7 +12,10 @@ testRandomWrongChargeTypes (testCancellationRandom.cancellationRandomTests.testR
 testRandomNegativeCharges (testMembershipRandom.membershipRandomTests.testRandomNegativeCharges) ... ok
 testRandomNonFiniteCharges (testMembershipRandom.membershipRandomTests.testRandomNonFiniteCharges) ... ok
 testRandomNonTextMemberships (testMembershipRandom.membershipRandomTests.testRandomNonTextMemberships) ... ok
+testRandomNonTextStatuses (testMembershipRandom.membershipRandomTests.testRandomNonTextStatuses) ... ok
+testRandomSuspendedMemberships (testMembershipRandom.membershipRandomTests.testRandomSuspendedMemberships) ... ok
 testRandomUnknownMemberships (testMembershipRandom.membershipRandomTests.testRandomUnknownMemberships) ... ok
+testRandomUnknownStatuses (testMembershipRandom.membershipRandomTests.testRandomUnknownStatuses) ... ok
 testRandomValidCharges (testMembershipRandom.membershipRandomTests.testRandomValidCharges) ... ok
 testRandomWrongTypes (testMembershipRandom.membershipRandomTests.testRandomWrongTypes) ... ok
 testRandomChargedMileage (testMileageRandom.mileageRandomTests.testRandomChargedMileage) ... ok
@@ -48,6 +51,6 @@ testRandomWrongChargeTypes (testPromoRandom.promoRandomTests.testRandomWrongChar
 testRandomWrongDateTypes (testPromoRandom.promoRandomTests.testRandomWrongDateTypes) ... ok
 
 ----------------------------------------------------------------------
-Ran 48 tests in 0.100s
+Ran 51 tests in 0.129s
 
 OK

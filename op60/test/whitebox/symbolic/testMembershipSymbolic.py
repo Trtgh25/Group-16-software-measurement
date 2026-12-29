@@ -43,3 +43,23 @@ class membershipSymbolicTests(unittest.TestCase):
         self.assertEqual(result["discountPct"], 5)
         self.assertEqual(result["discountAmt"], Decimal("5.00"))
         self.assertEqual(result["finalTimeCharge"], Decimal("95.00"))
+
+    def testS07StatusType(self):
+        with self.assertRaisesRegex(
+            ValueError, "Membership status must be text."
+        ):
+            calcMembershipDiscount("silver", 100, None)
+
+    def testS08UnknownStatus(self):
+        with self.assertRaisesRegex(
+            ValueError, "Unknown membership status."
+        ):
+            calcMembershipDiscount("silver", 100, "expired")
+
+    def testS09SuspendedMembership(self):
+        result = calcMembershipDiscount("silver", 100, "suspended")
+
+        self.assertEqual(result["timeCharge"], Decimal("100.00"))
+        self.assertEqual(result["discountPct"], 0)
+        self.assertEqual(result["discountAmt"], Decimal("0.00"))
+        self.assertEqual(result["finalTimeCharge"], Decimal("100.00"))

@@ -93,3 +93,53 @@ class membershipRandomTests(unittest.TestCase):
                     ValueError, "Time charge must be finite."
                 ):
                     calcMembershipDiscount("silver", timeCharge)
+
+    def testRandomSuspendedMemberships(self):
+        for membershipLevel in ["basic", "silver", "gold"]:
+            for sample in range(20):
+                timeCharge = Decimal(self.rng.randint(0, 100000)) / 100
+
+                with self.subTest(
+                    membershipLevel=membershipLevel,
+                    sample=sample,
+                    timeCharge=timeCharge
+                ):
+                    result = calcMembershipDiscount(
+                        membershipLevel, timeCharge, "suspended"
+                    )
+                    self.assertEqual(result["timeCharge"], timeCharge)
+                    self.assertEqual(result["discountPct"], 0)
+                    self.assertEqual(result["discountAmt"], Decimal("0.00"))
+                    self.assertEqual(result["finalTimeCharge"], timeCharge)
+
+    def testRandomNonTextStatuses(self):
+        invalidStatuses = [None, True, False, 42, 3.5, [], {}]
+
+        for sample in range(20):
+            membershipStatus = self.rng.choice(invalidStatuses)
+            timeCharge = Decimal(self.rng.randint(0, 100000)) / 100
+
+            with self.subTest(
+                membershipStatus=membershipStatus, sample=sample
+            ):
+                with self.assertRaisesRegex(
+                    ValueError, "Membership status must be text."
+                ):
+                    calcMembershipDiscount(
+                        "silver", timeCharge, membershipStatus
+                    )
+
+    def testRandomUnknownStatuses(self):
+        for sample in range(20):
+            membershipStatus = "unknown" + str(self.rng.randint(1000, 9999))
+            timeCharge = Decimal(self.rng.randint(0, 100000)) / 100
+
+            with self.subTest(
+                membershipStatus=membershipStatus, sample=sample
+            ):
+                with self.assertRaisesRegex(
+                    ValueError, "Unknown membership status."
+                ):
+                    calcMembershipDiscount(
+                        "silver", timeCharge, membershipStatus
+                    )
