@@ -30,16 +30,21 @@ testMixedTimeZones (testLateFeeSpec.lateFeeSpecTests.testMixedTimeZones) ... ok
 testResultBreakdown (testLateFeeSpec.lateFeeSpecTests.testResultBreakdown) ... ok
 testUnknownCategories (testLateFeeSpec.lateFeeSpecTests.testUnknownCategories) ... ok
 testVehicleRates (testLateFeeSpec.lateFeeSpecTests.testVehicleRates) ... ok
+testActiveMembershipStatus (testMembershipSpec.membershipSpecTests.testActiveMembershipStatus) ... ok
 testChargeBreakdown (testMembershipSpec.membershipSpecTests.testChargeBreakdown) ... ok
 testDiscountRounding (testMembershipSpec.membershipSpecTests.testDiscountRounding) ... ok
 testInvalidChargeTypes (testMembershipSpec.membershipSpecTests.testInvalidChargeTypes) ... ok
 testInvalidMembershipLevels (testMembershipSpec.membershipSpecTests.testInvalidMembershipLevels) ... ok
+testInvalidMembershipStatusTypes (testMembershipSpec.membershipSpecTests.testInvalidMembershipStatusTypes) ... ok
 testMembershipNormalisation (testMembershipSpec.membershipSpecTests.testMembershipNormalisation) ... ok
 testMembershipRates (testMembershipSpec.membershipSpecTests.testMembershipRates) ... ok
 testNegativeCharges (testMembershipSpec.membershipSpecTests.testNegativeCharges) ... ok
 testNonFiniteCharges (testMembershipSpec.membershipSpecTests.testNonFiniteCharges) ... ok
 testNumericChargeTypes (testMembershipSpec.membershipSpecTests.testNumericChargeTypes) ... ok
+testSuspendedChargeRounding (testMembershipSpec.membershipSpecTests.testSuspendedChargeRounding) ... ok
+testSuspendedMembershipStatus (testMembershipSpec.membershipSpecTests.testSuspendedMembershipStatus) ... ok
 testTimeChargeRounding (testMembershipSpec.membershipSpecTests.testTimeChargeRounding) ... ok
+testUnknownMembershipStatuses (testMembershipSpec.membershipSpecTests.testUnknownMembershipStatuses) ... ok
 testZeroCharge (testMembershipSpec.membershipSpecTests.testZeroCharge) ... ok
 testCategoryNormalisation (testMileageSpec.mileageSpecTests.testCategoryNormalisation) ... ok
 testChargeBreakdown (testMileageSpec.mileageSpecTests.testChargeBreakdown) ... ok
@@ -86,6 +91,6 @@ testUnknownCodes (testPromoSpec.promoSpecTests.testUnknownCodes) ... ok
 testValidDateBoundaries (testPromoSpec.promoSpecTests.testValidDateBoundaries) ... ok
 
 ----------------------------------------------------------------------
-Ran 86 tests in 0.033s
+Ran 91 tests in 0.041s
 
 OK
