@@ -48,3 +48,22 @@ class membershipBranchTests(unittest.TestCase):
             ValueError, "Time charge cannot be negative."
         ):
             calcMembershipDiscount("silver", -1)
+
+    def testMembershipStatusType(self):
+        with self.assertRaisesRegex(
+            ValueError, "Membership status must be text."
+        ):
+            calcMembershipDiscount("silver", 100, None)
+
+    def testUnknownMembershipStatus(self):
+        with self.assertRaisesRegex(
+            ValueError, "Unknown membership status."
+        ):
+            calcMembershipDiscount("silver", 100, "expired")
+
+    def testSuspendedMembership(self):
+        result = calcMembershipDiscount("silver", 100, "suspended")
+
+        self.assertEqual(result["discountPct"], 0)
+        self.assertEqual(result["discountAmt"], Decimal("0.00"))
+        self.assertEqual(result["finalTimeCharge"], Decimal("100.00"))
