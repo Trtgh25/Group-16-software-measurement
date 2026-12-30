@@ -590,4 +590,81 @@ class BookingManager:
 
     # BK9
     def process_return(self, booking_id, vehicle_id, return_mileage):
-        pass
+
+        # Check booking ID
+        if not isinstance(booking_id, str) or booking_id not in self.bookings:
+            return "Booking not found"
+
+        # Check vehicle ID
+        if not isinstance(vehicle_id, str) or vehicle_id not in self.vehicles:
+            return "Vehicle not found"
+
+        booking = self.bookings[booking_id]
+        vehicle = self.vehicles[vehicle_id]
+
+        # Check vehicle matches booking
+        if booking["vehicle_id"] != vehicle_id:
+            return "Vehicle does not match booking"
+
+        # Only active bookings can be returned
+        if booking["status"] != "active":
+            return "Only active bookings can be returned"
+
+        # Validate return mileage
+        if type(return_mileage) is not int or return_mileage < 0:
+            return "Invalid return mileage"
+
+        start = booking["start_mileage"]
+
+        if return_mileage < start or return_mileage < vehicle["mileage"]:
+            return "Mileage cannot decrease"
+
+        # Validate return time
+        fmt = "%Y-%m-%d %H:%M"
+
+        collected = datetime.strptime(booking["collected_at"], fmt)
+        due = datetime.strptime(booking["end_time"], fmt)
+        now = datetime.now()
+
+        if now < collected:
+            return "Return cannot be before collection"
+
+        # Complete booking
+        booking.update(
+            status="completed",
+            returned_at=now.isoformat(sep=" "),
+            return_mileage=return_mileage,
+            miles_driven=return_mileage - start,
+            late_return=now > due
+        )
+
+        # Update mileage and check waiting list
+        vehicle["mileage"] = return_mileage
+        self.notify_waiting_members()
+
+        # Calculate mileage and late return charges
+        try:
+            from pricing import calcMileageCharge, calcLateFee
+
+            category = vehicle.get("category")
+
+            mileage = calcMileageCharge(
+                category, start, return_mileage
+            )
+
+            late = calcLateFee(category, due, now)
+
+        except (ImportError, ValueError) as error:
+            booking.update(
+                billing_status="pending",
+                billing_error=str(error)
+            )
+
+        else:
+            booking.update(
+                mileage_charge=mileage["mileageCharge"],
+                late_fee=late["feeAmt"],
+                billing_status="calculated"
+            )
+
+        return booking_id
