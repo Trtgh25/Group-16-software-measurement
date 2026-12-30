@@ -1,14 +1,29 @@
+def _compact(plate):
+    """Plate with no spaces and in capitals, so 'ab12 cde' and 'AB12CDE' match."""
+    return plate.replace(" ", "").upper()
+
+
 def register_vehicle(plate, vin, year, seats, vehicle_type, fuel, existing_plates, current_year):
     """VF1: Can this new vehicle be added to the fleet?"""
     if not isinstance(plate, str) or not plate.strip():
-        return {"result": "rejected", "reason": "Plate number is required."}
+        return {"result": "invalid", "reason": "Plate number is required."}
+
+    if not isinstance(vin, str) or not vin.strip():
+        return {"result": "invalid", "reason": "VIN is required."}
+
+    if (not isinstance(existing_plates, (list, tuple, set))
+            or any(not isinstance(old, str) for old in existing_plates)):
+        return {"result": "invalid", "reason": "Existing plates must be a list of text."}
+
+    if isinstance(current_year, bool) or not isinstance(current_year, int):
+        return {"result": "invalid", "reason": "Current year must be a whole number."}
 
     plate = plate.strip().upper()
 
-    if plate in existing_plates:
+    if _compact(plate) in [_compact(old) for old in existing_plates]:
         return {"result": "rejected", "reason": "Plate number already exists."}
 
-    if not isinstance(vin, str) or len(vin.strip()) != 17:
+    if len(vin.strip()) != 17:
         return {"result": "rejected", "reason": "VIN must be exactly 17 characters."}
 
     if isinstance(year, bool) or not isinstance(year, int):

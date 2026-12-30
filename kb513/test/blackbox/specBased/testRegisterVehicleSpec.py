@@ -40,7 +40,7 @@ class registerVehicleSpecTests(unittest.TestCase):
     def testMissingPlate(self):
         for plate in ["", "   ", None, 1234]:
             with self.subTest(plate=plate):
-                self.assertEqual(register(plate=plate)["result"], "rejected")
+                self.assertEqual(register(plate=plate)["result"], "invalid")
 
     # Duplicate plate, including different case and extra spaces
     def testDuplicatePlate(self):
@@ -49,6 +49,39 @@ class registerVehicleSpecTests(unittest.TestCase):
                 result = register(plate=plate, existing=["AB12 CDE"])
                 self.assertEqual(result["result"], "rejected")
                 self.assertIn("already exists", result["reason"])
+
+    # Duplicate plate with different spacing, in either direction
+    def testDuplicatePlateSpacing(self):
+        cases = [("AB12CDE", ["AB12 CDE"]), ("AB12 CDE", ["AB12CDE"]),
+                 ("ab12cde", ["AB12 CDE"]), ("AB12 CDE", ["ab12 cde"]),
+                 ("AB12 CDE", ["xx11 aaa", " ab12  cde "])]
+        for plate, existing in cases:
+            with self.subTest(plate=plate, existing=existing):
+                result = register(plate=plate, existing=existing)
+                self.assertEqual(result["result"], "rejected")
+                self.assertIn("already exists", result["reason"])
+
+    # The existing plates can be a list, a tuple or a set, and can be empty
+    def testExistingPlatesKinds(self):
+        for existing in [[], (), set(), ("ZZ99 ZZZ",), {"ZZ99 ZZZ"}]:
+            with self.subTest(existing=existing):
+                result = register_vehicle("AB12 CDE", VIN, 2020, 5, "car", "petrol",
+                                          existing, CURRENT_YEAR)
+                self.assertEqual(result["result"], "registered")
+
+    # Invalid partitions for the existing plates: not a collection, or not all text
+    def testBadExistingPlates(self):
+        for existing in [None, "AB12 CDE", 5, [1234], ["AB12 CDE", None], {"a": "b"}]:
+            with self.subTest(existing=existing):
+                result = register_vehicle("AB12 CDE", VIN, 2020, 5, "car", "petrol",
+                                          existing, CURRENT_YEAR)
+                self.assertEqual(result["result"], "invalid")
+
+    # Invalid partitions for the current year
+    def testBadCurrentYear(self):
+        for currentYear in [None, "2026", 2026.0, True]:
+            with self.subTest(currentYear=currentYear):
+                self.assertEqual(register(currentYear=currentYear)["result"], "invalid")
 
     # A plate that is not in the existing list is fine
     def testNewPlateIsAccepted(self):
@@ -61,11 +94,15 @@ class registerVehicleSpecTests(unittest.TestCase):
             with self.subTest(length=len(vin)):
                 self.assertEqual(register(vin=vin)["result"], expected)
 
-    # VIN that is not text
+    # VIN that is missing, blank or not text
     def testVinNotText(self):
-        for vin in [None, 12345678901234567]:
+        for vin in [None, 12345678901234567, "", "   "]:
             with self.subTest(vin=vin):
-                self.assertEqual(register(vin=vin)["result"], "rejected")
+                self.assertEqual(register(vin=vin)["result"], "invalid")
+
+    # Spaces around a 17 character VIN do not count
+    def testVinWithSpaces(self):
+        self.assertEqual(register(vin=" " + VIN + " ")["result"], "registered")
 
     # Boundary: year 1989, 1990, this year and next year
     def testYearBoundary(self):

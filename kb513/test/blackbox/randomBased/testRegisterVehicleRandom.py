@@ -41,7 +41,7 @@ class registerVehicleRandomTests(unittest.TestCase):
             plate = self.rng.choice([None, "", " " * self.rng.randint(1, 5),
                                      self.rng.randint(0, 99999)])
             with self.subTest(plate=plate):
-                self.assertEqual(self.valid(plate=plate)["result"], "rejected")
+                self.assertEqual(self.valid(plate=plate)["result"], "invalid")
 
     def testRandomDuplicatePlates(self):
         for sample in range(30):
@@ -51,8 +51,42 @@ class registerVehicleRandomTests(unittest.TestCase):
                 self.assertEqual(self.valid(plate=plate, existing_plates=existing)["result"],
                                  "rejected")
 
+    def testRandomDuplicatePlatesWithSpaces(self):
+        for sample in range(40):
+            existing = [self.randomText(7) for _ in range(5)]
+            chosen = self.rng.choice(existing)
+            spot = self.rng.randint(1, 6)
+            spaced = chosen[:spot] + " " + chosen[spot:]
+            if self.rng.random() < 0.5:
+                existing = [spaced.lower()] + [old for old in existing if old != chosen]
+                plate = chosen
+            else:
+                plate = spaced.lower()
+            with self.subTest(plate=plate):
+                self.assertEqual(self.valid(plate=plate, existing_plates=existing)["result"],
+                                 "rejected")
+
+    def testRandomBadVins(self):
+        for sample in range(30):
+            vin = self.rng.choice([None, "", " " * self.rng.randint(1, 5),
+                                   self.rng.randint(0, 99999)])
+            with self.subTest(vin=vin):
+                self.assertEqual(self.valid(vin=vin)["result"], "invalid")
+
+    def testRandomBadExistingPlates(self):
+        for sample in range(30):
+            existing = self.rng.choice([None, "AB12 CDE", 7, [1, 2], ["AB12 CDE", None], {"a": 1}])
+            with self.subTest(existing=existing):
+                self.assertEqual(self.valid(existing_plates=existing)["result"], "invalid")
+
+    def testRandomBadCurrentYears(self):
+        for sample in range(30):
+            currentYear = self.rng.choice([None, "2026", 2026.5, True, [2026]])
+            with self.subTest(currentYear=currentYear):
+                self.assertEqual(self.valid(current_year=currentYear)["result"], "invalid")
+
     def testRandomBadVinLengths(self):
-        lengths = [n for n in range(0, 41) if n != 17]
+        lengths = [n for n in range(1, 41) if n != 17]
         for sample in range(30):
             vin = self.randomText(self.rng.choice(lengths))
             with self.subTest(vin=vin):

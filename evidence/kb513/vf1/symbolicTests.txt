@@ -1,16 +1,19 @@
-testP10Registered (kb513.test.whitebox.symbolic.testRegisterVehicleSymbolic.registerVehicleSymbolicTests.testP10Registered) ... ok
+testP10SeatsOutOfRange (kb513.test.whitebox.symbolic.testRegisterVehicleSymbolic.registerVehicleSymbolicTests.testP10SeatsOutOfRange) ... ok
+testP11BadType (kb513.test.whitebox.symbolic.testRegisterVehicleSymbolic.registerVehicleSymbolicTests.testP11BadType) ... ok
+testP12BadFuel (kb513.test.whitebox.symbolic.testRegisterVehicleSymbolic.registerVehicleSymbolicTests.testP12BadFuel) ... ok
+testP13Registered (kb513.test.whitebox.symbolic.testRegisterVehicleSymbolic.registerVehicleSymbolicTests.testP13Registered) ... ok
 testP1BadPlate (kb513.test.whitebox.symbolic.testRegisterVehicleSymbolic.registerVehicleSymbolicTests.testP1BadPlate) ... ok
-testP2DuplicatePlate (kb513.test.whitebox.symbolic.testRegisterVehicleSymbolic.registerVehicleSymbolicTests.testP2DuplicatePlate) ... ok
-testP3BadVin (kb513.test.whitebox.symbolic.testRegisterVehicleSymbolic.registerVehicleSymbolicTests.testP3BadVin) ... ok
-testP4YearWrongType (kb513.test.whitebox.symbolic.testRegisterVehicleSymbolic.registerVehicleSymbolicTests.testP4YearWrongType) ... ok
-testP5YearOutOfRange (kb513.test.whitebox.symbolic.testRegisterVehicleSymbolic.registerVehicleSymbolicTests.testP5YearOutOfRange) ... ok
-testP6SeatsWrongType (kb513.test.whitebox.symbolic.testRegisterVehicleSymbolic.registerVehicleSymbolicTests.testP6SeatsWrongType) ... ok
-testP7SeatsOutOfRange (kb513.test.whitebox.symbolic.testRegisterVehicleSymbolic.registerVehicleSymbolicTests.testP7SeatsOutOfRange) ... ok
-testP8BadType (kb513.test.whitebox.symbolic.testRegisterVehicleSymbolic.registerVehicleSymbolicTests.testP8BadType) ... ok
-testP9BadFuel (kb513.test.whitebox.symbolic.testRegisterVehicleSymbolic.registerVehicleSymbolicTests.testP9BadFuel) ... ok
+testP2BadVin (kb513.test.whitebox.symbolic.testRegisterVehicleSymbolic.registerVehicleSymbolicTests.testP2BadVin) ... ok
+testP3BadExistingPlates (kb513.test.whitebox.symbolic.testRegisterVehicleSymbolic.registerVehicleSymbolicTests.testP3BadExistingPlates) ... ok
+testP4BadCurrentYear (kb513.test.whitebox.symbolic.testRegisterVehicleSymbolic.registerVehicleSymbolicTests.testP4BadCurrentYear) ... ok
+testP5DuplicatePlate (kb513.test.whitebox.symbolic.testRegisterVehicleSymbolic.registerVehicleSymbolicTests.testP5DuplicatePlate) ... ok
+testP6VinWrongLength (kb513.test.whitebox.symbolic.testRegisterVehicleSymbolic.registerVehicleSymbolicTests.testP6VinWrongLength) ... ok
+testP7YearWrongType (kb513.test.whitebox.symbolic.testRegisterVehicleSymbolic.registerVehicleSymbolicTests.testP7YearWrongType) ... ok
+testP8YearOutOfRange (kb513.test.whitebox.symbolic.testRegisterVehicleSymbolic.registerVehicleSymbolicTests.testP8YearOutOfRange) ... ok
+testP9SeatsWrongType (kb513.test.whitebox.symbolic.testRegisterVehicleSymbolic.registerVehicleSymbolicTests.testP9SeatsWrongType) ... ok
 
 ----------------------------------------------------------------------
-Ran 10 tests in 0.001s
+Ran 13 tests in 0.002s
 
 OK
 

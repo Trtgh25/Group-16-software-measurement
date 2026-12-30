@@ -12,9 +12,14 @@ testC11FlipVinType (kb513.test.whitebox.concolic.testRegisterVehicleConcolic.reg
 testC12FlipDuplicate (kb513.test.whitebox.concolic.testRegisterVehicleConcolic.registerVehicleConcolicTests.testC12FlipDuplicate) ... ok
 testC13FlipBlankPlate (kb513.test.whitebox.concolic.testRegisterVehicleConcolic.registerVehicleConcolicTests.testC13FlipBlankPlate) ... ok
 testC14FlipPlateType (kb513.test.whitebox.concolic.testRegisterVehicleConcolic.registerVehicleConcolicTests.testC14FlipPlateType) ... ok
+testC15FlipDuplicateSpacing (kb513.test.whitebox.concolic.testRegisterVehicleConcolic.registerVehicleConcolicTests.testC15FlipDuplicateSpacing) ... ok
+testC16FlipBlankVin (kb513.test.whitebox.concolic.testRegisterVehicleConcolic.registerVehicleConcolicTests.testC16FlipBlankVin) ... ok
+testC17FlipExistingType (kb513.test.whitebox.concolic.testRegisterVehicleConcolic.registerVehicleConcolicTests.testC17FlipExistingType) ... ok
+testC18FlipExistingItems (kb513.test.whitebox.concolic.testRegisterVehicleConcolic.registerVehicleConcolicTests.testC18FlipExistingItems) ... ok
+testC19FlipCurrentYear (kb513.test.whitebox.concolic.testRegisterVehicleConcolic.registerVehicleConcolicTests.testC19FlipCurrentYear) ... ok
 
 ----------------------------------------------------------------------
-Ran 14 tests in 0.001s
+Ran 19 tests in 0.002s
 
 OK
 
