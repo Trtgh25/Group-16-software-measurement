@@ -1,0 +1,36 @@
+Booking ID:
+    Valid.
+    Missing. [error]
+    Unknown. [error]
+
+Member:
+    Correct member.
+    Missing. [error]
+    Unknown. [error]
+    Incorrect member. [error]
+
+Booking status:
+    Confirmed.
+    Cancelled. [error]
+    Completed. [error]
+    Active. [error]
+    No show. [error]
+
+Collection time:
+    Within collection period.
+    After collection deadline.
+    Before booking start. [error]
+
+Vehicle:
+    Available.
+    Unavailable. [error]
+
+Starting mileage:
+    Valid mileage.
+    Missing. [error]
+    Negative. [error]
+    Invalid format. [error]
+
+Pricing:
+    Available.
+    Unavailable.
