@@ -1,0 +1,38 @@
+Parameters:
+
+    Booking ID:
+        Valid.
+        Missing. [error]
+        Unknown. [error]
+
+    Vehicle:
+        Correct vehicle.
+        Missing. [error]
+        Unknown. [error]
+        Incorrect vehicle. [error]
+
+    Booking status:
+        Active.
+        Confirmed. [error]
+        Cancelled. [error]
+        Completed. [error]
+        No show. [error]
+
+    Return mileage:
+        Valid mileage.
+        Missing. [error]
+        Negative. [error]
+        Invalid format. [error]
+        Below starting mileage. [error]
+
+    Return time:
+        Early return.
+        On time.
+        Within late grace period.
+        Beyond late grace period.
+        Before collection. [error]
+
+    Pricing:
+        Available.
+        Unavailable.
+        Failed calculation. [error]
