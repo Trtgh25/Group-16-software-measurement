@@ -1,0 +1,124 @@
+
+Test Case 1  		<error>
+   Member :  Missing
+
+
+Test Case 2  		<error>
+   Member :  Unknown
+
+
+Test Case 3  		<error>
+   Member :  Ineligible
+
+
+Test Case 4  		<error>
+   Vehicle :  Missing
+
+
+Test Case 5  		<error>
+   Vehicle :  Unknown
+
+
+Test Case 6  		<error>
+   Vehicle :  Available vehicle
+
+
+Test Case 7  		<error>
+   Booking period :  Missing dates
+
+
+Test Case 8  		<error>
+   Booking period :  Invalid format
+
+
+Test Case 9  		<error>
+   Booking period :  Past booking
+
+
+Test Case 10 		<error>
+   Booking period :  End before start
+
+
+Test Case 11 		<error>
+   Booking period :  Below minimum duration
+
+
+Test Case 12 		<error>
+   Booking period :  Above maximum duration
+
+
+Test Case 13 		<error>
+   Waiting request :  Duplicate request
+
+
+Test Case 14 		<error>
+   Waiting list action :  Incorrect member removal
+
+
+Test Case 15 		<error>
+   Waiting list action :  Unknown request removal
+
+
+Test Case 16 		(Key = 1.1.1.1.1.)
+   Member              :  Eligible
+   Vehicle             :  Unavailable vehicle
+   Booking period      :  Valid period
+   Waiting request     :  New request
+   Waiting list action :  Remain on waiting list
+
+
+Test Case 17 		(Key = 1.1.1.1.2.)
+   Member              :  Eligible
+   Vehicle             :  Unavailable vehicle
+   Booking period      :  Valid period
+   Waiting request     :  New request
+   Waiting list action :  Leave waiting list
+
+
+Test Case 18 		(Key = 1.1.1.1.3.)
+   Member              :  Eligible
+   Vehicle             :  Unavailable vehicle
+   Booking period      :  Valid period
+   Waiting request     :  New request
+   Waiting list action :  Receive availability notification
+
+
+Test Case 19 		(Key = 1.1.1.1.4.)
+   Member              :  Eligible
+   Vehicle             :  Unavailable vehicle
+   Booking period      :  Valid period
+   Waiting request     :  New request
+   Waiting list action :  Request expires
+
+
+Test Case 20 		(Key = 1.2.1.1.1.)
+   Member              :  Eligible
+   Vehicle             :  Vehicle with booking clash
+   Booking period      :  Valid period
+   Waiting request     :  New request
+   Waiting list action :  Remain on waiting list
+
+
+Test Case 21 		(Key = 1.2.1.1.2.)
+   Member              :  Eligible
+   Vehicle             :  Vehicle with booking clash
+   Booking period      :  Valid period
+   Waiting request     :  New request
+   Waiting list action :  Leave waiting list
+
+
+Test Case 22 		(Key = 1.2.1.1.3.)
+   Member              :  Eligible
+   Vehicle             :  Vehicle with booking clash
+   Booking period      :  Valid period
+   Waiting request     :  New request
+   Waiting list action :  Receive availability notification
+
+
+Test Case 23 		(Key = 1.2.1.1.4.)
+   Member              :  Eligible
+   Vehicle             :  Vehicle with booking clash
+   Booking period      :  Valid period
+   Waiting request     :  New request
+   Waiting list action :  Request expires
+

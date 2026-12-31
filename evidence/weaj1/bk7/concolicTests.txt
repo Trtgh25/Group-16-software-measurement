@@ -1,0 +1,9 @@
+test_exact_expiry (weaj1.test.whitebox.concolic.test_bk7.TestBK7Concolic.test_exact_expiry) ... ok
+test_overlap_boundary (weaj1.test.whitebox.concolic.test_bk7.TestBK7Concolic.test_overlap_boundary) ... ok
+test_seed (weaj1.test.whitebox.concolic.test_bk7.TestBK7Concolic.test_seed) ... ok
+test_still_unavailable (weaj1.test.whitebox.concolic.test_bk7.TestBK7Concolic.test_still_unavailable) ... ok
+
+----------------------------------------------------------------------
+Ran 4 tests in 0.014s
+
+OK

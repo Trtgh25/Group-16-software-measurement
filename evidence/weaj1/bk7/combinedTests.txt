@@ -1,0 +1,56 @@
+test_advance_limit (weaj1.test.blackbox.boundary_value.test_bk7.TestBK7Boundary.test_advance_limit) ... ok
+test_booking_overlap (weaj1.test.blackbox.boundary_value.test_bk7.TestBK7Boundary.test_booking_overlap) ... ok
+test_expiry (weaj1.test.blackbox.boundary_value.test_bk7.TestBK7Boundary.test_expiry) ... ok
+test_maximum_duration (weaj1.test.blackbox.boundary_value.test_bk7.TestBK7Boundary.test_maximum_duration) ... ok
+test_minimum_duration (weaj1.test.blackbox.boundary_value.test_bk7.TestBK7Boundary.test_minimum_duration) ... ok
+test_01_missing_member (weaj1.test.blackbox.category_partition.test_bk7.TestBK7Category.test_01_missing_member) ... ok
+test_02_unknown_member (weaj1.test.blackbox.category_partition.test_bk7.TestBK7Category.test_02_unknown_member) ... ok
+test_03_ineligible (weaj1.test.blackbox.category_partition.test_bk7.TestBK7Category.test_03_ineligible) ... ok
+test_04_missing_vehicle (weaj1.test.blackbox.category_partition.test_bk7.TestBK7Category.test_04_missing_vehicle) ... ok
+test_05_unknown_vehicle (weaj1.test.blackbox.category_partition.test_bk7.TestBK7Category.test_05_unknown_vehicle) ... ok
+test_06_available_vehicle (weaj1.test.blackbox.category_partition.test_bk7.TestBK7Category.test_06_available_vehicle) ... ok
+test_07_missing_dates (weaj1.test.blackbox.category_partition.test_bk7.TestBK7Category.test_07_missing_dates) ... ok
+test_08_invalid_format (weaj1.test.blackbox.category_partition.test_bk7.TestBK7Category.test_08_invalid_format) ... ok
+test_09_past (weaj1.test.blackbox.category_partition.test_bk7.TestBK7Category.test_09_past) ... ok
+test_10_reversed (weaj1.test.blackbox.category_partition.test_bk7.TestBK7Category.test_10_reversed) ... ok
+test_11_too_short (weaj1.test.blackbox.category_partition.test_bk7.TestBK7Category.test_11_too_short) ... ok
+test_12_too_long (weaj1.test.blackbox.category_partition.test_bk7.TestBK7Category.test_12_too_long) ... ok
+test_13_duplicate (weaj1.test.blackbox.category_partition.test_bk7.TestBK7Category.test_13_duplicate) ... ok
+test_14_wrong_owner (weaj1.test.blackbox.category_partition.test_bk7.TestBK7Category.test_14_wrong_owner) ... ok
+test_15_unknown_request (weaj1.test.blackbox.category_partition.test_bk7.TestBK7Category.test_15_unknown_request) ... ok
+test_16_unavailable_pending (weaj1.test.blackbox.category_partition.test_bk7.TestBK7Category.test_16_unavailable_pending) ... ok
+test_17_unavailable_leave (weaj1.test.blackbox.category_partition.test_bk7.TestBK7Category.test_17_unavailable_leave) ... ok
+test_18_unavailable_notify (weaj1.test.blackbox.category_partition.test_bk7.TestBK7Category.test_18_unavailable_notify) ... ok
+test_19_unavailable_expiry (weaj1.test.blackbox.category_partition.test_bk7.TestBK7Category.test_19_unavailable_expiry) ... ok
+test_20_clash_pending (weaj1.test.blackbox.category_partition.test_bk7.TestBK7Category.test_20_clash_pending) ... ok
+test_21_clash_leave (weaj1.test.blackbox.category_partition.test_bk7.TestBK7Category.test_21_clash_leave) ... ok
+test_22_clash_notify (weaj1.test.blackbox.category_partition.test_bk7.TestBK7Category.test_22_clash_notify) ... ok
+test_23_clash_expiry (weaj1.test.blackbox.category_partition.test_bk7.TestBK7Category.test_23_clash_expiry) ... ok
+test_available_vehicle (weaj1.test.blackbox.equivalence_partitioning.test_bk7.TestBK7Equivalence.test_available_vehicle) ... ok
+test_booked_vehicle (weaj1.test.blackbox.equivalence_partitioning.test_bk7.TestBK7Equivalence.test_booked_vehicle) ... ok
+test_different_period (weaj1.test.blackbox.equivalence_partitioning.test_bk7.TestBK7Equivalence.test_different_period) ... ok
+test_duplicate (weaj1.test.blackbox.equivalence_partitioning.test_bk7.TestBK7Equivalence.test_duplicate) ... ok
+test_invalid_ids (weaj1.test.blackbox.equivalence_partitioning.test_bk7.TestBK7Equivalence.test_invalid_ids) ... ok
+test_invalid_periods (weaj1.test.blackbox.equivalence_partitioning.test_bk7.TestBK7Equivalence.test_invalid_periods) ... ok
+test_leave (weaj1.test.blackbox.equivalence_partitioning.test_bk7.TestBK7Equivalence.test_leave) ... ok
+test_notification_order (weaj1.test.blackbox.equivalence_partitioning.test_bk7.TestBK7Equivalence.test_notification_order) ... ok
+test_unknown_request (weaj1.test.blackbox.equivalence_partitioning.test_bk7.TestBK7Equivalence.test_unknown_request) ... ok
+test_wrong_owner (weaj1.test.blackbox.equivalence_partitioning.test_bk7.TestBK7Equivalence.test_wrong_owner) ... ok
+test_random_waiting_lists (weaj1.test.blackbox.random_testing.test_bk7.TestBK7Random.test_random_waiting_lists) ... ok
+test_duplicate_conditions (weaj1.test.whitebox.condition_testing.test_bk7.TestBK7Condition.test_duplicate_conditions) ... ok
+test_notification_conditions (weaj1.test.whitebox.condition_testing.test_bk7.TestBK7Condition.test_notification_conditions) ... ok
+test_clash (weaj1.test.whitebox.symbolic.test_bk7.TestBK7Symbolic.test_clash) ... ok
+test_expiry (weaj1.test.whitebox.symbolic.test_bk7.TestBK7Symbolic.test_expiry) ... ok
+test_join_and_duplicate (weaj1.test.whitebox.symbolic.test_bk7.TestBK7Symbolic.test_join_and_duplicate) ... ok
+test_leave (weaj1.test.whitebox.symbolic.test_bk7.TestBK7Symbolic.test_leave) ... ok
+test_notifications (weaj1.test.whitebox.symbolic.test_bk7.TestBK7Symbolic.test_notifications) ... ok
+test_validation (weaj1.test.whitebox.symbolic.test_bk7.TestBK7Symbolic.test_validation) ... ok
+test_exact_expiry (weaj1.test.whitebox.concolic.test_bk7.TestBK7Concolic.test_exact_expiry) ... ok
+test_overlap_boundary (weaj1.test.whitebox.concolic.test_bk7.TestBK7Concolic.test_overlap_boundary) ... ok
+test_seed (weaj1.test.whitebox.concolic.test_bk7.TestBK7Concolic.test_seed) ... ok
+test_still_unavailable (weaj1.test.whitebox.concolic.test_bk7.TestBK7Concolic.test_still_unavailable) ... ok
+
+----------------------------------------------------------------------
+Ran 51 tests in 0.049s
+
+OK

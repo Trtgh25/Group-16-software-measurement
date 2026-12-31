@@ -6,6 +6,8 @@ class BookingManager:
 
     def __init__(self):
         self.bookings = {}
+        self.waiting_list = []
+        self.notifications = []
 
         self.members = {
             "M001": {"eligible": True},
@@ -307,6 +309,9 @@ class BookingManager:
         # Save changes using the original booking ID
         self.bookings[booking_id] = updated
 
+        # Check waiting list after modification
+        self.notify_waiting_members()
+
         return booking_id
 
     # BK6
@@ -370,14 +375,113 @@ class BookingManager:
             "cancelled_at": now.isoformat(sep=" "),
             "price": price,
             "cancellation_fee": charges["feeAmt"],
-            "cancellation_percentage": charges["feePct"]
+                        "cancellation_percentage": charges["feePct"]
         }
+
+        # Check waiting list after cancellation
+        self.notify_waiting_members()
 
         return booking_id
 
     # BK7
     def manage_waiting_list(self, member_id, vehicle_id, start_time, end_time):
-        pass
+
+        # Check member ID and eligibility
+        if not isinstance(member_id, str) or member_id not in self.members:
+            return "Member not found"
+
+        if not self.members[member_id]["eligible"]:
+            return "Member is not eligible to book"
+
+        # Check vehicle ID
+        if not isinstance(vehicle_id, str) or vehicle_id not in self.vehicles:
+            return "Vehicle not found"
+
+        # Validate requested booking period
+        valid, message = self.validate_booking_window(start_time, end_time)
+
+        if not valid:
+            return message
+
+        self.remove_expired_requests()
+
+        # Check whether the vehicle is already available
+        if self.vehicles[vehicle_id]["available"] and not self.check_booking_clash(
+                vehicle_id, start_time, end_time
+        ):
+            return "Vehicle is available for this period"
+
+        # Reject duplicate requests
+        for request in self.waiting_list:
+            if (request["member_id"] == member_id
+                    and request["vehicle_id"] == vehicle_id
+                    and request["start_time"] == start_time
+                    and request["end_time"] == end_time):
+                return "Already on the waiting list"
+
+        # Create waiting list request
+        request_id = str(uuid4())
+
+        self.waiting_list.append({
+            "request_id": request_id,
+            "member_id": member_id,
+            "vehicle_id": vehicle_id,
+            "start_time": start_time,
+            "end_time": end_time,
+            "requested_at": datetime.now()
+        })
+
+        return request_id
+
+    # Remove requests whose booking period has started
+    def remove_expired_requests(self):
+        now = datetime.now()
+
+        self.waiting_list = [
+            request for request in self.waiting_list
+            if datetime.strptime(
+                request["start_time"], "%Y-%m-%d %H:%M"
+            ) > now
+        ]
+
+    # Allow members to leave the waiting list
+    def leave_waiting_list(self, member_id, request_id):
+        self.remove_expired_requests()
+
+        for request in self.waiting_list:
+            if request["request_id"] == request_id:
+
+                if request["member_id"] != member_id:
+                    return "You cannot remove this request"
+
+                self.waiting_list.remove(request)
+                return request_id
+
+        return "Waiting request not found"
+
+    # Notify waiting members in joining order
+    def notify_waiting_members(self):
+        self.remove_expired_requests()
+
+        pending = []
+
+        for request in self.waiting_list:
+            vehicle_id = request["vehicle_id"]
+            vehicle = self.vehicles.get(vehicle_id)
+
+            if not vehicle or not vehicle["available"] or self.check_booking_clash(
+                    vehicle_id, request["start_time"], request["end_time"]
+            ):
+                pending.append(request)
+
+            else:
+                self.notifications.append({
+                    **request,
+                    "notified_at": datetime.now(),
+                    "message": "Vehicle is available for your requested period"
+                })
+
+        self.waiting_list = pending
 
     # BK8
     def process_collection(self, booking_id, member_id):
