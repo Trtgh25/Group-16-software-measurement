@@ -1,0 +1,41 @@
+test_collection_time (weaj1.test.blackbox.boundary_value.test_bk9.TestBK9Boundary.test_collection_time) ... ok
+test_due_time (weaj1.test.blackbox.boundary_value.test_bk9.TestBK9Boundary.test_due_time) ... ok
+test_grace_period (weaj1.test.blackbox.boundary_value.test_bk9.TestBK9Boundary.test_grace_period) ... ok
+test_mileage_allowance (weaj1.test.blackbox.boundary_value.test_bk9.TestBK9Boundary.test_mileage_allowance) ... ok
+test_starting_mileage (weaj1.test.blackbox.boundary_value.test_bk9.TestBK9Boundary.test_starting_mileage) ... ok
+test_frame_15_failed_calculation (weaj1.test.blackbox.category_partition.test_bk9.TestBK9Category.test_frame_15_failed_calculation) ... ok
+test_frames_16_to_23 (weaj1.test.blackbox.category_partition.test_bk9.TestBK9Category.test_frames_16_to_23) ... ok
+test_rejected_returns (weaj1.test.blackbox.category_partition.test_bk9.TestBK9Category.test_rejected_returns) ... ok
+test_inactive_booking (weaj1.test.blackbox.equivalence_partitioning.test_bk9.TestBK9Equivalence.test_inactive_booking) ... ok
+test_invalid_booking (weaj1.test.blackbox.equivalence_partitioning.test_bk9.TestBK9Equivalence.test_invalid_booking) ... ok
+test_invalid_mileage (weaj1.test.blackbox.equivalence_partitioning.test_bk9.TestBK9Equivalence.test_invalid_mileage) ... ok
+test_invalid_vehicle (weaj1.test.blackbox.equivalence_partitioning.test_bk9.TestBK9Equivalence.test_invalid_vehicle) ... ok
+test_valid_return (weaj1.test.blackbox.equivalence_partitioning.test_bk9.TestBK9Equivalence.test_valid_return) ... ok
+test_wrong_vehicle (weaj1.test.blackbox.equivalence_partitioning.test_bk9.TestBK9Equivalence.test_wrong_vehicle) ... ok
+test_random_returns (weaj1.test.blackbox.random_testing.test_bk9.TestBK9Random.test_random_returns) ... ok
+test_before_collection (weaj1.test.whitebox.condition_testing.test_bk9.TestBK9Conditions.test_before_collection) ... ok
+test_id_conditions (weaj1.test.whitebox.condition_testing.test_bk9.TestBK9Conditions.test_id_conditions) ... ok
+test_late_fee_failure (weaj1.test.whitebox.condition_testing.test_bk9.TestBK9Conditions.test_late_fee_failure) ... ok
+test_mileage_decrease (weaj1.test.whitebox.condition_testing.test_bk9.TestBK9Conditions.test_mileage_decrease) ... ok
+test_mileage_type_and_sign (weaj1.test.whitebox.condition_testing.test_bk9.TestBK9Conditions.test_mileage_type_and_sign) ... ok
+test_missing_pricing (weaj1.test.whitebox.condition_testing.test_bk9.TestBK9Conditions.test_missing_pricing) ... ok
+test_on_time (weaj1.test.whitebox.condition_testing.test_bk9.TestBK9Conditions.test_on_time) ... ok
+test_vehicle_and_status (weaj1.test.whitebox.condition_testing.test_bk9.TestBK9Conditions.test_vehicle_and_status) ... ok
+test_before_collection (weaj1.test.whitebox.symbolic.test_bk9.TestBK9Symbolic.test_before_collection) ... ok
+test_booking_and_vehicle (weaj1.test.whitebox.symbolic.test_bk9.TestBK9Symbolic.test_booking_and_vehicle) ... ok
+test_late (weaj1.test.whitebox.symbolic.test_bk9.TestBK9Symbolic.test_late) ... ok
+test_late_fee_error (weaj1.test.whitebox.symbolic.test_bk9.TestBK9Symbolic.test_late_fee_error) ... ok
+test_mileage (weaj1.test.whitebox.symbolic.test_bk9.TestBK9Symbolic.test_mileage) ... ok
+test_mileage_error (weaj1.test.whitebox.symbolic.test_bk9.TestBK9Symbolic.test_mileage_error) ... ok
+test_missing_pricing (weaj1.test.whitebox.symbolic.test_bk9.TestBK9Symbolic.test_missing_pricing) ... ok
+test_on_time (weaj1.test.whitebox.symbolic.test_bk9.TestBK9Symbolic.test_on_time) ... ok
+test_decreasing_mileage (weaj1.test.whitebox.concolic.test_bk9.TestBK9Concolic.test_decreasing_mileage) ... ok
+test_fee_failure (weaj1.test.whitebox.concolic.test_bk9.TestBK9Concolic.test_fee_failure) ... ok
+test_mileage_limits (weaj1.test.whitebox.concolic.test_bk9.TestBK9Concolic.test_mileage_limits) ... ok
+test_one_second_late (weaj1.test.whitebox.concolic.test_bk9.TestBK9Concolic.test_one_second_late) ... ok
+test_seed (weaj1.test.whitebox.concolic.test_bk9.TestBK9Concolic.test_seed) ... ok
+
+----------------------------------------------------------------------
+Ran 36 tests in 0.101s
+
+OK

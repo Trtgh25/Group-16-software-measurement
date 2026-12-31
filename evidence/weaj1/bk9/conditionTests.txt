@@ -1,0 +1,13 @@
+test_before_collection (weaj1.test.whitebox.condition_testing.test_bk9.TestBK9Conditions.test_before_collection) ... ok
+test_id_conditions (weaj1.test.whitebox.condition_testing.test_bk9.TestBK9Conditions.test_id_conditions) ... ok
+test_late_fee_failure (weaj1.test.whitebox.condition_testing.test_bk9.TestBK9Conditions.test_late_fee_failure) ... ok
+test_mileage_decrease (weaj1.test.whitebox.condition_testing.test_bk9.TestBK9Conditions.test_mileage_decrease) ... ok
+test_mileage_type_and_sign (weaj1.test.whitebox.condition_testing.test_bk9.TestBK9Conditions.test_mileage_type_and_sign) ... ok
+test_missing_pricing (weaj1.test.whitebox.condition_testing.test_bk9.TestBK9Conditions.test_missing_pricing) ... ok
+test_on_time (weaj1.test.whitebox.condition_testing.test_bk9.TestBK9Conditions.test_on_time) ... ok
+test_vehicle_and_status (weaj1.test.whitebox.condition_testing.test_bk9.TestBK9Conditions.test_vehicle_and_status) ... ok
+
+----------------------------------------------------------------------
+Ran 8 tests in 0.022s
+
+OK

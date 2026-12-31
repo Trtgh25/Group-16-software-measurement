@@ -1,0 +1,10 @@
+test_collection_time (weaj1.test.blackbox.boundary_value.test_bk9.TestBK9Boundary.test_collection_time) ... ok
+test_due_time (weaj1.test.blackbox.boundary_value.test_bk9.TestBK9Boundary.test_due_time) ... ok
+test_grace_period (weaj1.test.blackbox.boundary_value.test_bk9.TestBK9Boundary.test_grace_period) ... ok
+test_mileage_allowance (weaj1.test.blackbox.boundary_value.test_bk9.TestBK9Boundary.test_mileage_allowance) ... ok
+test_starting_mileage (weaj1.test.blackbox.boundary_value.test_bk9.TestBK9Boundary.test_starting_mileage) ... ok
+
+----------------------------------------------------------------------
+Ran 5 tests in 0.045s
+
+OK

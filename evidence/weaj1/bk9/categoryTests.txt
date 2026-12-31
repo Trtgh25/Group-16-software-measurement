@@ -1,0 +1,8 @@
+test_frame_15_failed_calculation (weaj1.test.blackbox.category_partition.test_bk9.TestBK9Category.test_frame_15_failed_calculation) ... ok
+test_frames_16_to_23 (weaj1.test.blackbox.category_partition.test_bk9.TestBK9Category.test_frames_16_to_23) ... ok
+test_rejected_returns (weaj1.test.blackbox.category_partition.test_bk9.TestBK9Category.test_rejected_returns) ... ok
+
+----------------------------------------------------------------------
+Ran 3 tests in 0.032s
+
+OK
