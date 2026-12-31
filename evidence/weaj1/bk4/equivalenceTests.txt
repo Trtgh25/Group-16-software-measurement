@@ -1,0 +1,18 @@
+test_booking_ownership (weaj1.test.blackbox.equivalence_partitioning.test_bk4.TestBK4Equivalence.test_booking_ownership) ... ok
+test_chronological_order (weaj1.test.blackbox.equivalence_partitioning.test_bk4.TestBK4Equivalence.test_chronological_order) ... ok
+test_invalid_date_format (weaj1.test.blackbox.equivalence_partitioning.test_bk4.TestBK4Equivalence.test_invalid_date_format) ... ok
+test_invalid_date_range (weaj1.test.blackbox.equivalence_partitioning.test_bk4.TestBK4Equivalence.test_invalid_date_range) ... ok
+test_invalid_status (weaj1.test.blackbox.equivalence_partitioning.test_bk4.TestBK4Equivalence.test_invalid_status) ... ok
+test_invalid_vehicle (weaj1.test.blackbox.equivalence_partitioning.test_bk4.TestBK4Equivalence.test_invalid_vehicle) ... ok
+test_missing_member (weaj1.test.blackbox.equivalence_partitioning.test_bk4.TestBK4Equivalence.test_missing_member) ... ok
+test_multiple_filters (weaj1.test.blackbox.equivalence_partitioning.test_bk4.TestBK4Equivalence.test_multiple_filters) ... ok
+test_no_results (weaj1.test.blackbox.equivalence_partitioning.test_bk4.TestBK4Equivalence.test_no_results) ... ok
+test_status_filter (weaj1.test.blackbox.equivalence_partitioning.test_bk4.TestBK4Equivalence.test_status_filter) ... ok
+test_unknown_member (weaj1.test.blackbox.equivalence_partitioning.test_bk4.TestBK4Equivalence.test_unknown_member) ... ok
+test_valid_member (weaj1.test.blackbox.equivalence_partitioning.test_bk4.TestBK4Equivalence.test_valid_member) ... ok
+test_vehicle_filter (weaj1.test.blackbox.equivalence_partitioning.test_bk4.TestBK4Equivalence.test_vehicle_filter) ... ok
+
+----------------------------------------------------------------------
+Ran 13 tests in 0.008s
+
+OK

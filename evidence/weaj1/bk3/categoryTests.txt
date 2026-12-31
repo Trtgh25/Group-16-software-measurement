@@ -1,0 +1,6 @@
+test_booking_combinations (weaj1.test.blackbox.category_partition.test_bk3.TestBK3Category.test_booking_combinations) ... ok
+
+----------------------------------------------------------------------
+Ran 1 test in 0.012s
+
+OK

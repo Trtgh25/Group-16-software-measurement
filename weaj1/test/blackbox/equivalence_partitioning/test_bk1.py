@@ -26,3 +26,6 @@ class TestEquivalence(BookingChecks):
 
     def test_valid_booking(self):
         self.confirm()
+
+    def test_non_string_start(self):
+        self.reject("Invalid date or time format", start_time=123)

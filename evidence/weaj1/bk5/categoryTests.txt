@@ -1,0 +1,26 @@
+test_above_maximum (weaj1.test.blackbox.category_partition.test_bk5.TestBK5Category.test_above_maximum) ... ok
+test_already_started (weaj1.test.blackbox.category_partition.test_bk5.TestBK5Category.test_already_started) ... ok
+test_below_minimum (weaj1.test.blackbox.category_partition.test_bk5.TestBK5Category.test_below_minimum) ... ok
+test_cancelled_booking (weaj1.test.blackbox.category_partition.test_bk5.TestBK5Category.test_cancelled_booking) ... ok
+test_completed_booking (weaj1.test.blackbox.category_partition.test_bk5.TestBK5Category.test_completed_booking) ... ok
+test_different_vehicle_extended (weaj1.test.blackbox.category_partition.test_bk5.TestBK5Category.test_different_vehicle_extended) ... ok
+test_different_vehicle_new_date (weaj1.test.blackbox.category_partition.test_bk5.TestBK5Category.test_different_vehicle_new_date) ... ok
+test_different_vehicle_reduced (weaj1.test.blackbox.category_partition.test_bk5.TestBK5Category.test_different_vehicle_reduced) ... ok
+test_empty_changes (weaj1.test.blackbox.category_partition.test_bk5.TestBK5Category.test_empty_changes) ... ok
+test_failed_pricing (weaj1.test.blackbox.category_partition.test_bk5.TestBK5Category.test_failed_pricing) ... ok
+test_incorrect_member (weaj1.test.blackbox.category_partition.test_bk5.TestBK5Category.test_incorrect_member) ... ok
+test_invalid_date_format (weaj1.test.blackbox.category_partition.test_bk5.TestBK5Category.test_invalid_date_format) ... ok
+test_missing_booking_id (weaj1.test.blackbox.category_partition.test_bk5.TestBK5Category.test_missing_booking_id) ... ok
+test_original_vehicle_extended (weaj1.test.blackbox.category_partition.test_bk5.TestBK5Category.test_original_vehicle_extended) ... ok
+test_original_vehicle_new_date (weaj1.test.blackbox.category_partition.test_bk5.TestBK5Category.test_original_vehicle_new_date) ... ok
+test_original_vehicle_reduced (weaj1.test.blackbox.category_partition.test_bk5.TestBK5Category.test_original_vehicle_reduced) ... ok
+test_overlapping_booking (weaj1.test.blackbox.category_partition.test_bk5.TestBK5Category.test_overlapping_booking) ... ok
+test_unavailable_vehicle (weaj1.test.blackbox.category_partition.test_bk5.TestBK5Category.test_unavailable_vehicle) ... ok
+test_unknown_booking_id (weaj1.test.blackbox.category_partition.test_bk5.TestBK5Category.test_unknown_booking_id) ... ok
+test_unknown_vehicle (weaj1.test.blackbox.category_partition.test_bk5.TestBK5Category.test_unknown_vehicle) ... ok
+test_unsupported_changes (weaj1.test.blackbox.category_partition.test_bk5.TestBK5Category.test_unsupported_changes) ... ok
+
+----------------------------------------------------------------------
+Ran 21 tests in 0.017s
+
+OK

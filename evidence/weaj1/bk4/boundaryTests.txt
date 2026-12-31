@@ -1,0 +1,11 @@
+test_after_end_date (weaj1.test.blackbox.boundary_value.test_bk4.TestBK4Boundary.test_after_end_date) ... ok
+test_after_start_date (weaj1.test.blackbox.boundary_value.test_bk4.TestBK4Boundary.test_after_start_date) ... ok
+test_before_end_date (weaj1.test.blackbox.boundary_value.test_bk4.TestBK4Boundary.test_before_end_date) ... ok
+test_before_start_date (weaj1.test.blackbox.boundary_value.test_bk4.TestBK4Boundary.test_before_start_date) ... ok
+test_on_end_date (weaj1.test.blackbox.boundary_value.test_bk4.TestBK4Boundary.test_on_end_date) ... ok
+test_on_start_date (weaj1.test.blackbox.boundary_value.test_bk4.TestBK4Boundary.test_on_start_date) ... ok
+
+----------------------------------------------------------------------
+Ran 6 tests in 0.010s
+
+OK

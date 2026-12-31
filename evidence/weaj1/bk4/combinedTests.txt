@@ -1,0 +1,52 @@
+test_after_end_date (weaj1.test.blackbox.boundary_value.test_bk4.TestBK4Boundary.test_after_end_date) ... ok
+test_after_start_date (weaj1.test.blackbox.boundary_value.test_bk4.TestBK4Boundary.test_after_start_date) ... ok
+test_before_end_date (weaj1.test.blackbox.boundary_value.test_bk4.TestBK4Boundary.test_before_end_date) ... ok
+test_before_start_date (weaj1.test.blackbox.boundary_value.test_bk4.TestBK4Boundary.test_before_start_date) ... ok
+test_on_end_date (weaj1.test.blackbox.boundary_value.test_bk4.TestBK4Boundary.test_on_end_date) ... ok
+test_on_start_date (weaj1.test.blackbox.boundary_value.test_bk4.TestBK4Boundary.test_on_start_date) ... ok
+test_filter_combinations (weaj1.test.blackbox.category_partition.test_bk4.TestBK4Category.test_filter_combinations) ... ok
+test_invalid_filter_type (weaj1.test.blackbox.category_partition.test_bk4.TestBK4Category.test_invalid_filter_type) ... ok
+test_invalid_status (weaj1.test.blackbox.category_partition.test_bk4.TestBK4Category.test_invalid_status) ... ok
+test_malformed_date (weaj1.test.blackbox.category_partition.test_bk4.TestBK4Category.test_malformed_date) ... ok
+test_missing_member (weaj1.test.blackbox.category_partition.test_bk4.TestBK4Category.test_missing_member) ... ok
+test_reversed_dates (weaj1.test.blackbox.category_partition.test_bk4.TestBK4Category.test_reversed_dates) ... ok
+test_unknown_member (weaj1.test.blackbox.category_partition.test_bk4.TestBK4Category.test_unknown_member) ... ok
+test_unknown_vehicle (weaj1.test.blackbox.category_partition.test_bk4.TestBK4Category.test_unknown_vehicle) ... ok
+test_unsupported_filter (weaj1.test.blackbox.category_partition.test_bk4.TestBK4Category.test_unsupported_filter) ... ok
+test_booking_ownership (weaj1.test.blackbox.equivalence_partitioning.test_bk4.TestBK4Equivalence.test_booking_ownership) ... ok
+test_chronological_order (weaj1.test.blackbox.equivalence_partitioning.test_bk4.TestBK4Equivalence.test_chronological_order) ... ok
+test_invalid_date_format (weaj1.test.blackbox.equivalence_partitioning.test_bk4.TestBK4Equivalence.test_invalid_date_format) ... ok
+test_invalid_date_range (weaj1.test.blackbox.equivalence_partitioning.test_bk4.TestBK4Equivalence.test_invalid_date_range) ... ok
+test_invalid_status (weaj1.test.blackbox.equivalence_partitioning.test_bk4.TestBK4Equivalence.test_invalid_status) ... ok
+test_invalid_vehicle (weaj1.test.blackbox.equivalence_partitioning.test_bk4.TestBK4Equivalence.test_invalid_vehicle) ... ok
+test_missing_member (weaj1.test.blackbox.equivalence_partitioning.test_bk4.TestBK4Equivalence.test_missing_member) ... ok
+test_multiple_filters (weaj1.test.blackbox.equivalence_partitioning.test_bk4.TestBK4Equivalence.test_multiple_filters) ... ok
+test_no_results (weaj1.test.blackbox.equivalence_partitioning.test_bk4.TestBK4Equivalence.test_no_results) ... ok
+test_status_filter (weaj1.test.blackbox.equivalence_partitioning.test_bk4.TestBK4Equivalence.test_status_filter) ... ok
+test_unknown_member (weaj1.test.blackbox.equivalence_partitioning.test_bk4.TestBK4Equivalence.test_unknown_member) ... ok
+test_valid_member (weaj1.test.blackbox.equivalence_partitioning.test_bk4.TestBK4Equivalence.test_valid_member) ... ok
+test_vehicle_filter (weaj1.test.blackbox.equivalence_partitioning.test_bk4.TestBK4Equivalence.test_vehicle_filter) ... ok
+test_random_filters (weaj1.test.blackbox.random_testing.test_bk4.TestBK4Random.test_random_filters) ... ok
+test_all_filters_valid (weaj1.test.whitebox.condition_testing.test_bk4.TestBK4Conditions.test_all_filters_valid) ... ok
+test_empty_filters (weaj1.test.whitebox.condition_testing.test_bk4.TestBK4Conditions.test_empty_filters) ... ok
+test_end_date_only (weaj1.test.whitebox.condition_testing.test_bk4.TestBK4Conditions.test_end_date_only) ... ok
+test_equal_dates (weaj1.test.whitebox.condition_testing.test_bk4.TestBK4Conditions.test_equal_dates) ... ok
+test_incorrect_date_format (weaj1.test.whitebox.condition_testing.test_bk4.TestBK4Conditions.test_incorrect_date_format) ... ok
+test_invalid_filter_type (weaj1.test.whitebox.condition_testing.test_bk4.TestBK4Conditions.test_invalid_filter_type) ... ok
+test_invalid_member_type (weaj1.test.whitebox.condition_testing.test_bk4.TestBK4Conditions.test_invalid_member_type) ... ok
+test_invalid_vehicle_type (weaj1.test.whitebox.condition_testing.test_bk4.TestBK4Conditions.test_invalid_vehicle_type) ... ok
+test_none_filters (weaj1.test.whitebox.condition_testing.test_bk4.TestBK4Conditions.test_none_filters) ... ok
+test_start_date_only (weaj1.test.whitebox.condition_testing.test_bk4.TestBK4Conditions.test_start_date_only) ... ok
+test_exclusion_paths (weaj1.test.whitebox.symbolic.test_bk4.TestBK4Symbolic.test_exclusion_paths) ... ok
+test_matching_filters (weaj1.test.whitebox.symbolic.test_bk4.TestBK4Symbolic.test_matching_filters) ... ok
+test_unfiltered_history (weaj1.test.whitebox.symbolic.test_bk4.TestBK4Symbolic.test_unfiltered_history) ... ok
+test_validation_paths (weaj1.test.whitebox.symbolic.test_bk4.TestBK4Symbolic.test_validation_paths) ... ok
+test_filter_flips (weaj1.test.whitebox.concolic.test_bk4.TestBK4Concolic.test_filter_flips) ... ok
+test_owner_flip (weaj1.test.whitebox.concolic.test_bk4.TestBK4Concolic.test_owner_flip) ... ok
+test_seed (weaj1.test.whitebox.concolic.test_bk4.TestBK4Concolic.test_seed) ... ok
+test_validation_flips (weaj1.test.whitebox.concolic.test_bk4.TestBK4Concolic.test_validation_flips) ... ok
+
+----------------------------------------------------------------------
+Ran 47 tests in 0.013s
+
+OK
