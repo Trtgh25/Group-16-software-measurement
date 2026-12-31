@@ -1,0 +1,11 @@
+Vehicle:
+  Same vehicle.
+  Different vehicle.
+Booking status:
+  Confirmed.
+  Cancelled.
+  Completed.
+Booking period:
+  Overlapping.
+  Consecutive.
+  Separate.

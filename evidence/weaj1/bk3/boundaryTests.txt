@@ -1,0 +1,11 @@
+test_end_at_start (weaj1.test.blackbox.boundary_value.test_bk3.TestBK3Boundary.test_end_at_start) ... ok
+test_end_one_minute_after (weaj1.test.blackbox.boundary_value.test_bk3.TestBK3Boundary.test_end_one_minute_after) ... ok
+test_end_one_minute_before (weaj1.test.blackbox.boundary_value.test_bk3.TestBK3Boundary.test_end_one_minute_before) ... ok
+test_start_at_end (weaj1.test.blackbox.boundary_value.test_bk3.TestBK3Boundary.test_start_at_end) ... ok
+test_start_one_minute_after (weaj1.test.blackbox.boundary_value.test_bk3.TestBK3Boundary.test_start_one_minute_after) ... ok
+test_start_one_minute_before (weaj1.test.blackbox.boundary_value.test_bk3.TestBK3Boundary.test_start_one_minute_before) ... ok
+
+----------------------------------------------------------------------
+Ran 6 tests in 0.019s
+
+OK

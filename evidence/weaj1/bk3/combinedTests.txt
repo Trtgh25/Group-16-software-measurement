@@ -1,0 +1,48 @@
+test_end_at_start (weaj1.test.blackbox.boundary_value.test_bk3.TestBK3Boundary.test_end_at_start) ... ok
+test_end_one_minute_after (weaj1.test.blackbox.boundary_value.test_bk3.TestBK3Boundary.test_end_one_minute_after) ... ok
+test_end_one_minute_before (weaj1.test.blackbox.boundary_value.test_bk3.TestBK3Boundary.test_end_one_minute_before) ... ok
+test_start_at_end (weaj1.test.blackbox.boundary_value.test_bk3.TestBK3Boundary.test_start_at_end) ... ok
+test_start_one_minute_after (weaj1.test.blackbox.boundary_value.test_bk3.TestBK3Boundary.test_start_one_minute_after) ... ok
+test_start_one_minute_before (weaj1.test.blackbox.boundary_value.test_bk3.TestBK3Boundary.test_start_one_minute_before) ... ok
+test_booking_combinations (weaj1.test.blackbox.category_partition.test_bk3.TestBK3Category.test_booking_combinations) ... ok
+test_booking_inside_existing (weaj1.test.blackbox.equivalence_partitioning.test_bk3.TestBK3Equivalence.test_booking_inside_existing) ... ok
+test_booking_surrounds_existing (weaj1.test.blackbox.equivalence_partitioning.test_bk3.TestBK3Equivalence.test_booking_surrounds_existing) ... ok
+test_cancelled_booking (weaj1.test.blackbox.equivalence_partitioning.test_bk3.TestBK3Equivalence.test_cancelled_booking) ... ok
+test_completed_booking (weaj1.test.blackbox.equivalence_partitioning.test_bk3.TestBK3Equivalence.test_completed_booking) ... ok
+test_different_vehicle (weaj1.test.blackbox.equivalence_partitioning.test_bk3.TestBK3Equivalence.test_different_vehicle) ... ok
+test_identical_booking (weaj1.test.blackbox.equivalence_partitioning.test_bk3.TestBK3Equivalence.test_identical_booking) ... ok
+test_partial_overlap_end (weaj1.test.blackbox.equivalence_partitioning.test_bk3.TestBK3Equivalence.test_partial_overlap_end) ... ok
+test_partial_overlap_start (weaj1.test.blackbox.equivalence_partitioning.test_bk3.TestBK3Equivalence.test_partial_overlap_start) ... ok
+test_separate_booking (weaj1.test.blackbox.equivalence_partitioning.test_bk3.TestBK3Equivalence.test_separate_booking) ... ok
+test_random_booking_clashes (weaj1.test.blackbox.random_testing.test_bk3.TestBK3Random.test_random_booking_clashes) ... ok
+test_both_conditions_true (weaj1.test.whitebox.condition_testing.test_bk3.TestBK3Conditions.test_both_conditions_true) ... ok
+test_cancelled_status (weaj1.test.whitebox.condition_testing.test_bk3.TestBK3Conditions.test_cancelled_status) ... ok
+test_completed_status (weaj1.test.whitebox.condition_testing.test_bk3.TestBK3Conditions.test_completed_status) ... ok
+test_different_vehicle (weaj1.test.whitebox.condition_testing.test_bk3.TestBK3Conditions.test_different_vehicle) ... ok
+test_end_before_existing_start (weaj1.test.whitebox.condition_testing.test_bk3.TestBK3Conditions.test_end_before_existing_start) ... ok
+test_invalid_requested_period (weaj1.test.whitebox.condition_testing.test_bk3.TestBK3Conditions.test_invalid_requested_period) ... ok
+test_invalid_stored_period (weaj1.test.whitebox.condition_testing.test_bk3.TestBK3Conditions.test_invalid_stored_period) ... ok
+test_invalid_times (weaj1.test.whitebox.condition_testing.test_bk3.TestBK3Conditions.test_invalid_times) ... ok
+test_invalid_vehicle (weaj1.test.whitebox.condition_testing.test_bk3.TestBK3Conditions.test_invalid_vehicle) ... ok
+test_multiple_bookings (weaj1.test.whitebox.condition_testing.test_bk3.TestBK3Conditions.test_multiple_bookings) ... ok
+test_no_existing_bookings (weaj1.test.whitebox.condition_testing.test_bk3.TestBK3Conditions.test_no_existing_bookings) ... ok
+test_single_digit_hour (weaj1.test.whitebox.condition_testing.test_bk3.TestBK3Conditions.test_single_digit_hour) ... ok
+test_start_after_existing_end (weaj1.test.whitebox.condition_testing.test_bk3.TestBK3Conditions.test_start_after_existing_end) ... ok
+test_empty_bookings (weaj1.test.whitebox.symbolic.test_bk3.TestBK3Symbolic.test_empty_bookings) ... ok
+test_ignored_bookings (weaj1.test.whitebox.symbolic.test_bk3.TestBK3Symbolic.test_ignored_bookings) ... ok
+test_invalid_stored_period (weaj1.test.whitebox.symbolic.test_bk3.TestBK3Symbolic.test_invalid_stored_period) ... ok
+test_invalid_time_paths (weaj1.test.whitebox.symbolic.test_bk3.TestBK3Symbolic.test_invalid_time_paths) ... ok
+test_invalid_vehicle_paths (weaj1.test.whitebox.symbolic.test_bk3.TestBK3Symbolic.test_invalid_vehicle_paths) ... ok
+test_later_clash (weaj1.test.whitebox.symbolic.test_bk3.TestBK3Symbolic.test_later_clash) ... ok
+test_overlap_conditions (weaj1.test.whitebox.symbolic.test_bk3.TestBK3Symbolic.test_overlap_conditions) ... ok
+test_loop_flip (weaj1.test.whitebox.concolic.test_bk3.TestBK3Concolic.test_loop_flip) ... ok
+test_record_flips (weaj1.test.whitebox.concolic.test_bk3.TestBK3Concolic.test_record_flips) ... ok
+test_requested_time_flips (weaj1.test.whitebox.concolic.test_bk3.TestBK3Concolic.test_requested_time_flips) ... ok
+test_seed_and_time_flips (weaj1.test.whitebox.concolic.test_bk3.TestBK3Concolic.test_seed_and_time_flips) ... ok
+test_stored_time_flip (weaj1.test.whitebox.concolic.test_bk3.TestBK3Concolic.test_stored_time_flip) ... ok
+test_vehicle_flips (weaj1.test.whitebox.concolic.test_bk3.TestBK3Concolic.test_vehicle_flips) ... ok
+
+----------------------------------------------------------------------
+Ran 43 tests in 0.041s
+
+OK
