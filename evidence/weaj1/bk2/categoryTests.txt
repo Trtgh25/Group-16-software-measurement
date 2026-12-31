@@ -1,0 +1,16 @@
+test_advance_booking (weaj1.test.blackbox.category_partition.test_bk2.TestBK2Category.test_advance_booking) ... ok
+test_end_before_start (weaj1.test.blackbox.category_partition.test_bk2.TestBK2Category.test_end_before_start) ... ok
+test_equal_times (weaj1.test.blackbox.category_partition.test_bk2.TestBK2Category.test_equal_times) ... ok
+test_long_duration (weaj1.test.blackbox.category_partition.test_bk2.TestBK2Category.test_long_duration) ... ok
+test_malformed_end (weaj1.test.blackbox.category_partition.test_bk2.TestBK2Category.test_malformed_end) ... ok
+test_malformed_start (weaj1.test.blackbox.category_partition.test_bk2.TestBK2Category.test_malformed_start) ... ok
+test_missing_end (weaj1.test.blackbox.category_partition.test_bk2.TestBK2Category.test_missing_end) ... ok
+test_missing_start (weaj1.test.blackbox.category_partition.test_bk2.TestBK2Category.test_missing_start) ... ok
+test_past_start (weaj1.test.blackbox.category_partition.test_bk2.TestBK2Category.test_past_start) ... ok
+test_short_duration (weaj1.test.blackbox.category_partition.test_bk2.TestBK2Category.test_short_duration) ... ok
+test_valid_window (weaj1.test.blackbox.category_partition.test_bk2.TestBK2Category.test_valid_window) ... ok
+
+----------------------------------------------------------------------
+Ran 11 tests in 0.008s
+
+OK
