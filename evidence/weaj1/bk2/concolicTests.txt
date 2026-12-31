@@ -1,0 +1,8 @@
+test_default_clock (weaj1.test.whitebox.concolic.test_bk2.TestBK2Concolic.test_default_clock) ... ok
+test_input_flips (weaj1.test.whitebox.concolic.test_bk2.TestBK2Concolic.test_input_flips) ... ok
+test_seed_and_time_flips (weaj1.test.whitebox.concolic.test_bk2.TestBK2Concolic.test_seed_and_time_flips) ... ok
+
+----------------------------------------------------------------------
+Ran 3 tests in 0.012s
+
+OK

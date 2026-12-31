@@ -1,0 +1,14 @@
+test_end_before_start (weaj1.test.blackbox.equivalence_partitioning.test_bk2.TestBK2Equivalence.test_end_before_start) ... ok
+test_invalid_format (weaj1.test.blackbox.equivalence_partitioning.test_bk2.TestBK2Equivalence.test_invalid_format) ... ok
+test_missing_end (weaj1.test.blackbox.equivalence_partitioning.test_bk2.TestBK2Equivalence.test_missing_end) ... ok
+test_missing_start (weaj1.test.blackbox.equivalence_partitioning.test_bk2.TestBK2Equivalence.test_missing_start) ... ok
+test_past_booking (weaj1.test.blackbox.equivalence_partitioning.test_bk2.TestBK2Equivalence.test_past_booking) ... ok
+test_too_far_ahead (weaj1.test.blackbox.equivalence_partitioning.test_bk2.TestBK2Equivalence.test_too_far_ahead) ... ok
+test_too_long (weaj1.test.blackbox.equivalence_partitioning.test_bk2.TestBK2Equivalence.test_too_long) ... ok
+test_too_short (weaj1.test.blackbox.equivalence_partitioning.test_bk2.TestBK2Equivalence.test_too_short) ... ok
+test_valid_booking (weaj1.test.blackbox.equivalence_partitioning.test_bk2.TestBK2Equivalence.test_valid_booking) ... ok
+
+----------------------------------------------------------------------
+Ran 9 tests in 0.007s
+
+OK
