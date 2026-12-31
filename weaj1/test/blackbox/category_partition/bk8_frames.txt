@@ -1,0 +1,95 @@
+Test Case 1  		<error>
+   Booking ID :  Missing
+
+
+Test Case 2  		<error>
+   Booking ID :  Unknown
+
+
+Test Case 3  		<error>
+   Member :  Missing
+
+
+Test Case 4  		<error>
+   Member :  Unknown
+
+
+Test Case 5  		<error>
+   Member :  Incorrect member
+
+
+Test Case 6  		<error>
+   Booking status :  Cancelled
+
+
+Test Case 7  		<error>
+   Booking status :  Completed
+
+
+Test Case 8  		<error>
+   Booking status :  Active
+
+
+Test Case 9  		<error>
+   Booking status :  No show
+
+
+Test Case 10 		<error>
+   Collection time :  Before booking start
+
+
+Test Case 11 		<error>
+   Vehicle :  Unavailable
+
+
+Test Case 12 		<error>
+   Starting mileage :  Missing
+
+
+Test Case 13 		<error>
+   Starting mileage :  Negative
+
+
+Test Case 14 		<error>
+   Starting mileage :  Invalid format
+
+
+Test Case 15 		(Key = 1.1.1.1.1.1.1.)
+   Booking ID       :  Valid
+   Member           :  Correct member
+   Booking status   :  Confirmed
+   Collection time  :  Within collection period
+   Vehicle          :  Available
+   Starting mileage :  Valid mileage
+   Pricing          :  Available
+
+
+Test Case 16 		(Key = 1.1.1.1.1.1.2.)
+   Booking ID       :  Valid
+   Member           :  Correct member
+   Booking status   :  Confirmed
+   Collection time  :  Within collection period
+   Vehicle          :  Available
+   Starting mileage :  Valid mileage
+   Pricing          :  Unavailable
+
+
+Test Case 17 		(Key = 1.1.1.2.1.1.1.)
+   Booking ID       :  Valid
+   Member           :  Correct member
+   Booking status   :  Confirmed
+   Collection time  :  After collection deadline
+   Vehicle          :  Available
+   Starting mileage :  Valid mileage
+   Pricing          :  Available
+
+
+Test Case 18 		(Key = 1.1.1.2.1.1.2.)
+   Booking ID       :  Valid
+   Member           :  Correct member
+   Booking status   :  Confirmed
+   Collection time  :  After collection deadline
+   Vehicle          :  Available
+   Starting mileage :  Valid mileage
+   Pricing          :  Unavailable
+

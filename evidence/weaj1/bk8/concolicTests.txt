@@ -1,0 +1,10 @@
+test_booking_ends_at_limit (weaj1.test.whitebox.concolic.test_bk8.TestBK8Concolic.test_booking_ends_at_limit) ... ok
+test_calculated_price_failure (weaj1.test.whitebox.concolic.test_bk8.TestBK8Concolic.test_calculated_price_failure) ... ok
+test_one_second_late (weaj1.test.whitebox.concolic.test_bk8.TestBK8Concolic.test_one_second_late) ... ok
+test_seed (weaj1.test.whitebox.concolic.test_bk8.TestBK8Concolic.test_seed) ... ok
+test_stored_price_failure (weaj1.test.whitebox.concolic.test_bk8.TestBK8Concolic.test_stored_price_failure) ... ok
+
+----------------------------------------------------------------------
+Ran 5 tests in 0.045s
+
+OK
