@@ -1,0 +1,30 @@
+Booking ID:
+    Valid.
+    Missing. [error]
+    Unknown. [error]
+
+Ownership:
+    Correct member.
+    Incorrect member. [error]
+
+Booking status:
+    Confirmed.
+    Cancelled. [error]
+    Completed. [error]
+    Active. [error]
+
+Cancellation period:
+    At least 24 hours before start.
+    Between 2 and 24 hours before start excluding 24 hours.
+    Less than 2 hours before start.
+    Exactly at start. [error]
+    Already started. [error]
+
+Booking price:
+    Existing price.
+    Price requires calculation.
+
+Pricing:
+    Successful calculation.
+    Pricing unavailable. [error]
+    Failed calculation. [error]
