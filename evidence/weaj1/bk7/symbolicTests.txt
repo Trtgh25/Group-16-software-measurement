@@ -1,0 +1,11 @@
+test_clash (weaj1.test.whitebox.symbolic.test_bk7.TestBK7Symbolic.test_clash) ... ok
+test_expiry (weaj1.test.whitebox.symbolic.test_bk7.TestBK7Symbolic.test_expiry) ... ok
+test_join_and_duplicate (weaj1.test.whitebox.symbolic.test_bk7.TestBK7Symbolic.test_join_and_duplicate) ... ok
+test_leave (weaj1.test.whitebox.symbolic.test_bk7.TestBK7Symbolic.test_leave) ... ok
+test_notifications (weaj1.test.whitebox.symbolic.test_bk7.TestBK7Symbolic.test_notifications) ... ok
+test_validation (weaj1.test.whitebox.symbolic.test_bk7.TestBK7Symbolic.test_validation) ... ok
+
+----------------------------------------------------------------------
+Ran 6 tests in 0.015s
+
+OK

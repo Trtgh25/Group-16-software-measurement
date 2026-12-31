@@ -1,0 +1,7 @@
+test_duplicate_conditions (weaj1.test.whitebox.condition_testing.test_bk7.TestBK7Condition.test_duplicate_conditions) ... ok
+test_notification_conditions (weaj1.test.whitebox.condition_testing.test_bk7.TestBK7Condition.test_notification_conditions) ... ok
+
+----------------------------------------------------------------------
+Ran 2 tests in 0.012s
+
+OK

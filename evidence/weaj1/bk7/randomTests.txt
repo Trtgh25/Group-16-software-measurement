@@ -1,0 +1,6 @@
+test_random_waiting_lists (weaj1.test.blackbox.random_testing.test_bk7.TestBK7Random.test_random_waiting_lists) ... ok
+
+----------------------------------------------------------------------
+Ran 1 test in 0.022s
+
+OK
