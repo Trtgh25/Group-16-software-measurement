@@ -1,0 +1,9 @@
+test_at_start (weaj1.test.whitebox.concolic.test_bk6.TestBK6Concolic.test_at_start) ... ok
+test_fee_failure_after_quote (weaj1.test.whitebox.concolic.test_bk6.TestBK6Concolic.test_fee_failure_after_quote) ... ok
+test_missing_price (weaj1.test.whitebox.concolic.test_bk6.TestBK6Concolic.test_missing_price) ... ok
+test_seed (weaj1.test.whitebox.concolic.test_bk6.TestBK6Concolic.test_seed) ... ok
+
+----------------------------------------------------------------------
+Ran 4 tests in 0.028s
+
+OK
