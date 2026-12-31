@@ -1,0 +1,20 @@
+test_booking_clash (weaj1.test.blackbox.equivalence_partitioning.test_bk5.TestBK5Equivalence.test_booking_clash) ... ok
+test_booking_id_unchanged (weaj1.test.blackbox.equivalence_partitioning.test_bk5.TestBK5Equivalence.test_booking_id_unchanged) ... ok
+test_cancelled_booking (weaj1.test.blackbox.equivalence_partitioning.test_bk5.TestBK5Equivalence.test_cancelled_booking) ... ok
+test_change_vehicle (weaj1.test.blackbox.equivalence_partitioning.test_bk5.TestBK5Equivalence.test_change_vehicle) ... ok
+test_completed_booking (weaj1.test.blackbox.equivalence_partitioning.test_bk5.TestBK5Equivalence.test_completed_booking) ... ok
+test_empty_changes (weaj1.test.blackbox.equivalence_partitioning.test_bk5.TestBK5Equivalence.test_empty_changes) ... ok
+test_invalid_booking_id (weaj1.test.blackbox.equivalence_partitioning.test_bk5.TestBK5Equivalence.test_invalid_booking_id) ... ok
+test_invalid_changes (weaj1.test.blackbox.equivalence_partitioning.test_bk5.TestBK5Equivalence.test_invalid_changes) ... ok
+test_original_booking_unchanged (weaj1.test.blackbox.equivalence_partitioning.test_bk5.TestBK5Equivalence.test_original_booking_unchanged) ... ok
+test_past_booking (weaj1.test.blackbox.equivalence_partitioning.test_bk5.TestBK5Equivalence.test_past_booking) ... ok
+test_price_recalculation (weaj1.test.blackbox.equivalence_partitioning.test_bk5.TestBK5Equivalence.test_price_recalculation) ... ok
+test_unavailable_vehicle (weaj1.test.blackbox.equivalence_partitioning.test_bk5.TestBK5Equivalence.test_unavailable_vehicle) ... ok
+test_unknown_vehicle (weaj1.test.blackbox.equivalence_partitioning.test_bk5.TestBK5Equivalence.test_unknown_vehicle) ... ok
+test_valid_modification (weaj1.test.blackbox.equivalence_partitioning.test_bk5.TestBK5Equivalence.test_valid_modification) ... ok
+test_wrong_member (weaj1.test.blackbox.equivalence_partitioning.test_bk5.TestBK5Equivalence.test_wrong_member) ... ok
+
+----------------------------------------------------------------------
+Ran 15 tests in 0.018s
+
+OK
