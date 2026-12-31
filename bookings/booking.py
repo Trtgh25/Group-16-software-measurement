@@ -115,9 +115,26 @@ class BookingManager:
         return True, "Valid booking period"
 
     # BK3
+    # BK3
     def check_booking_clash(self, vehicle_id, start_time, end_time):
 
-        # Check existing bookings
+        # Check that the vehicle exists
+        if not isinstance(vehicle_id, str) or vehicle_id not in self.vehicles:
+            raise ValueError("Vehicle not found")
+
+        fmt = "%Y-%m-%d %H:%M"
+
+        # Convert requested times before comparing them
+        try:
+            start = datetime.strptime(start_time, fmt)
+            end = datetime.strptime(end_time, fmt)
+        except (TypeError, ValueError) as error:
+            raise ValueError("Invalid date or time format") from error
+
+        # Check the requested booking period
+        if end <= start:
+            raise ValueError("End time must be after start time")
+
         for booking in self.bookings.values():
 
             # Ignore bookings for other vehicles
@@ -128,8 +145,15 @@ class BookingManager:
             if booking["status"] in ("cancelled", "completed"):
                 continue
 
-            # Check for overlapping booking times
-            if start_time < booking["end_time"] and end_time > booking["start_time"]:
+            booked_start = datetime.strptime(booking["start_time"], fmt)
+            booked_end = datetime.strptime(booking["end_time"], fmt)
+
+            # Check the existing booking period
+            if booked_end <= booked_start:
+                raise ValueError("Invalid stored booking period")
+
+            # Consecutive bookings are allowed
+            if start < booked_end and end > booked_start:
                 return True
 
         return False

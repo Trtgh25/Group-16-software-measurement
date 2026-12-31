@@ -57,3 +57,37 @@ class TestBK3Symbolic(TestCase):
         }
         self.manager.bookings["B2"] = self.booking
         self.assertTrue(self.clash())
+
+    def test_invalid_vehicle_paths(self):
+        for path, vehicle in [("P9", None), ("P10", "V999")]:
+            with self.subTest(path=path):
+                with self.assertRaisesRegex(ValueError, "Vehicle not found"):
+                    self.manager.check_booking_clash(
+                        vehicle,
+                        self.booking["start_time"],
+                        self.booking["end_time"]
+                    )
+
+    def test_invalid_time_paths(self):
+        # P11: requested start cannot be parsed
+        with self.assertRaisesRegex(
+            ValueError, "Invalid date or time format"
+        ):
+            self.clash("25:00", "13:00")
+
+        # P12: requested end equals start
+        with self.assertRaisesRegex(
+            ValueError, "End time must be after start time"
+        ):
+            self.clash("11:00", "11:00")
+
+    def test_invalid_stored_period(self):
+        # P13: existing booking ends before it starts
+        self.manager.bookings["B1"] = {
+            **self.booking, "end_time": "2027-01-10 09:00"
+        }
+
+        with self.assertRaisesRegex(
+            ValueError, "Invalid stored booking period"
+        ):
+            self.clash()

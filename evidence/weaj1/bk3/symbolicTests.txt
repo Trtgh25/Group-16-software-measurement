@@ -1,9 +1,12 @@
 test_empty_bookings (weaj1.test.whitebox.symbolic.test_bk3.TestBK3Symbolic.test_empty_bookings) ... ok
 test_ignored_bookings (weaj1.test.whitebox.symbolic.test_bk3.TestBK3Symbolic.test_ignored_bookings) ... ok
+test_invalid_stored_period (weaj1.test.whitebox.symbolic.test_bk3.TestBK3Symbolic.test_invalid_stored_period) ... ok
+test_invalid_time_paths (weaj1.test.whitebox.symbolic.test_bk3.TestBK3Symbolic.test_invalid_time_paths) ... ok
+test_invalid_vehicle_paths (weaj1.test.whitebox.symbolic.test_bk3.TestBK3Symbolic.test_invalid_vehicle_paths) ... ok
 test_later_clash (weaj1.test.whitebox.symbolic.test_bk3.TestBK3Symbolic.test_later_clash) ... ok
 test_overlap_conditions (weaj1.test.whitebox.symbolic.test_bk3.TestBK3Symbolic.test_overlap_conditions) ... ok
 
 ----------------------------------------------------------------------
-Ran 4 tests in 0.001s
+Ran 7 tests in 0.020s
 
 OK

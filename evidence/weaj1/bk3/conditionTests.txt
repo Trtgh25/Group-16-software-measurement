@@ -3,11 +3,16 @@ test_cancelled_status (weaj1.test.whitebox.condition_testing.test_bk3.TestBK3Con
 test_completed_status (weaj1.test.whitebox.condition_testing.test_bk3.TestBK3Conditions.test_completed_status) ... ok
 test_different_vehicle (weaj1.test.whitebox.condition_testing.test_bk3.TestBK3Conditions.test_different_vehicle) ... ok
 test_end_before_existing_start (weaj1.test.whitebox.condition_testing.test_bk3.TestBK3Conditions.test_end_before_existing_start) ... ok
+test_invalid_requested_period (weaj1.test.whitebox.condition_testing.test_bk3.TestBK3Conditions.test_invalid_requested_period) ... ok
+test_invalid_stored_period (weaj1.test.whitebox.condition_testing.test_bk3.TestBK3Conditions.test_invalid_stored_period) ... ok
+test_invalid_times (weaj1.test.whitebox.condition_testing.test_bk3.TestBK3Conditions.test_invalid_times) ... ok
+test_invalid_vehicle (weaj1.test.whitebox.condition_testing.test_bk3.TestBK3Conditions.test_invalid_vehicle) ... ok
 test_multiple_bookings (weaj1.test.whitebox.condition_testing.test_bk3.TestBK3Conditions.test_multiple_bookings) ... ok
 test_no_existing_bookings (weaj1.test.whitebox.condition_testing.test_bk3.TestBK3Conditions.test_no_existing_bookings) ... ok
+test_single_digit_hour (weaj1.test.whitebox.condition_testing.test_bk3.TestBK3Conditions.test_single_digit_hour) ... ok
 test_start_after_existing_end (weaj1.test.whitebox.condition_testing.test_bk3.TestBK3Conditions.test_start_after_existing_end) ... ok
 
 ----------------------------------------------------------------------
-Ran 8 tests in 0.001s
+Ran 13 tests in 0.022s
 
 OK

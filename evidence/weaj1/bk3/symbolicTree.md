@@ -1,59 +1,112 @@
-# BK3 – Detect booking clashes
+# BK3 – Symbolic execution
+
+## Method under test
+
+BookingManager.check_booking_clash()
 
 ## Symbolic inputs
 
-| Symbol | Meaning |
-|--------|---------|
-| V | Requested vehicle ID |
-| S | Requested start time |
-| E | Requested end time |
-| BS | Existing booking start time |
-| BE | Existing booking end time |
-| B | Existing booking status |
+- V = requested vehicle ID
+- S = requested start time
+- E = requested end time
+- BS = existing booking start time
+- BE = existing booking end time
+- ST = existing booking status
 
 ## Symbolic execution tree
 
 ```mermaid
 flowchart TD
-    A[Check booking clash] --> C{Any booking records?}
-    C -->|No| P1[P1: No clash]
-    C -->|Yes| D{Same vehicle?}
-    D -->|No| P2[P2: Ignore different vehicle]
-    D -->|Yes| F{Booking status?}
-    F -->|Cancelled| P3[P3: Ignore cancelled booking]
-    F -->|Completed| P4[P4: Ignore completed booking]
-    F -->|Other| G{Requested start before existing end?}
-    G -->|No| P5[P5: No overlap]
-    G -->|Yes| H{Requested end after existing start?}
-    H -->|No| P6[P6: No overlap]
-    H -->|Yes| P7[P7: Clash detected]
-    P3 --> J{Another overlapping confirmed booking?}
-    J -->|Yes| P8[P8: Later clash detected]
-    J -->|No| K[No clash]
+    A{Vehicle ID is a string?}
+    A -->|No| P9[Vehicle not found]
+    A -->|Yes| B{Vehicle exists?}
+    B -->|No| P10[Vehicle not found]
+    B -->|Yes| C{Requested times parse successfully?}
+    C -->|No| P11[Invalid date or time format]
+    C -->|Yes| D{End after start?}
+    D -->|No| P12[Invalid requested period]
+    D -->|Yes| E{More bookings to examine?}
+    E -->|No| F[Return False]
+    E -->|Yes| G{Same vehicle?}
+    G -->|No| E
+    G -->|Yes| H{Cancelled or completed?}
+    H -->|Yes| E
+    H -->|No| I[Parse existing booking times]
+    I --> J{Existing end after start?}
+    J -->|No| P13[Invalid stored booking period]
+    J -->|Yes| K{S less than BE?}
+    K -->|No| E
+    K -->|Yes| L{E greater than BS?}
+    L -->|No| E
+    L -->|Yes| M[Return True]
 ```
 
-## Path conditions
+## Path conditions and test inputs
 
-The existing booking is for vehicle V001 between 10:00 and
-12:00 on 10 January 2027.
+The existing booking uses vehicle V001 and runs
+from 10:00 to 12:00 on 10 January 2027 unless
+a test changes these values.
 
-| Path | Condition | Test input | Expected result |
-|------|-----------|------------|-----------------|
-| P1 | No existing bookings | Empty dictionary | False |
-| P2 | Different vehicle | V002 | False |
-| P3 | B = cancelled | Cancelled booking | False |
-| P4 | B = completed | Completed booking | False |
+| Path | Path condition | Test input | Expected outcome |
+|---|---|---|---|
+| P1 | No existing bookings | Empty booking dictionary | False |
+| P2 | Different vehicle | Existing vehicle V002 | False |
+| P3 | ST is cancelled | cancelled | False |
+| P4 | ST is completed | completed | False |
 | P5 | S >= BE | 12:00 to 13:00 | False |
 | P6 | S < BE and E <= BS | 09:00 to 10:00 | False |
 | P7 | S < BE and E > BS | 11:00 to 13:00 | True |
-| P8 | Cancelled booking followed by a clash | Two records | True |
+| P8 | Ignored record followed by overlap | Cancelled then confirmed | True |
+| P9 | V is not a string | None | Vehicle not found |
+| P10 | V does not exist | V999 | Vehicle not found |
+| P11 | Requested time cannot be parsed | 25:00 | Invalid date or time format |
+| P12 | E <= S | 11:00 to 11:00 | Invalid requested period |
+| P13 | BE <= BS | 10:00 to 09:00 | Invalid stored booking period |
 
-## Test implementation
+## Overlap condition
 
-Eight representative scenarios are exercised through four test
-methods in weaj1/test/whitebox/symbolic/test_bk3.py.
+A clash exists when both overlap conditions are true.
 
-The tests verify the overlap condition, excluded booking statuses,
-consecutive bookings and the handling of multiple booking records.
+    requested_start < existing_end
+    AND
+    requested_end > existing_start
 
-Bookings that start exactly when another booking ends are permitted.
+Consecutive bookings are permitted because equality
+does not satisfy both overlap conditions.
+
+## Input validation
+
+The requested vehicle must exist before existing
+bookings are examined.
+
+Requested and existing booking times are converted
+to datetime objects before comparison.
+
+The requested end time must be after the requested
+start time. Existing booking periods are also
+checked for chronological validity.
+
+Invalid inputs raise ValueError while valid requests
+return a Boolean result.
+
+## Test design
+
+The symbolic paths represent the validation decisions,
+booking iteration, vehicle matching, booking status
+and overlap conditions.
+
+Separate paths exercise each outcome of the compound
+overlap expression.
+
+Multiple booking records are included to check that
+an ignored booking does not stop the search before
+a later conflicting reservation is examined.
+
+## Cyclomatic complexity
+
+Radon reports a cyclomatic complexity of 11 for
+check_booking_clash() on the revised BK3 branch.
+
+## Corresponding tests
+
+weaj1/test/whitebox/symbolic/test_bk3.py

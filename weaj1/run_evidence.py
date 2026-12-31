@@ -2,6 +2,7 @@ import sys
 import subprocess
 from tempfile import TemporaryDirectory
 from pathlib import Path
+import json
 
 
 groups = {
@@ -56,6 +57,22 @@ def generate(story):
                 text=True
             )
 
+            if story == "bk3":
+                raw = subprocess.check_output(
+                    cmd + ["json", data, "-o", "-", "bookings/booking.py"],
+                    text=True
+                )
+
+                file = next(iter(json.loads(raw)["files"].values()))
+                method = "BookingManager.check_booking_clash"
+                stats = file["functions"][method]["summary"]
+
+                summary += (
+                    f"\n{method}\n"
+                    f"Statements: {stats['covered_lines']}/{stats['num_statements']}\n"
+                    f"Branches: {stats['covered_branches']}/{stats['num_branches']}\n"
+                    f"Coverage: {stats['percent_covered']:.2f}%\n"
+                )
             report.write_text(summary, encoding="utf-8")
             print(name, run.stdout.strip().splitlines()[-1])
 

@@ -1,5 +1,10 @@
 Name                  Stmts   Miss Branch BrPart  Cover   Missing
 -----------------------------------------------------------------
-bookings/booking.py      74     50     40      0    28%   26-70, 76-115, 139, 143, 147, 151, 155, 159
+bookings/booking.py      88     50     46      0    39%   26-70, 76-115, 163, 167, 171, 175, 179, 183
 -----------------------------------------------------------------
-TOTAL                    74     50     40      0    28%
+TOTAL                    88     50     46      0    39%
+
+BookingManager.check_booking_clash
+Statements: 22/22
+Branches: 14/14
+Coverage: 100.00%

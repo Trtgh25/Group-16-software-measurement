@@ -9,6 +9,6 @@ test_partial_overlap_start (weaj1.test.blackbox.equivalence_partitioning.test_bk
 test_separate_booking (weaj1.test.blackbox.equivalence_partitioning.test_bk3.TestBK3Equivalence.test_separate_booking) ... ok
 
 ----------------------------------------------------------------------
-Ran 9 tests in 0.009s
+Ran 9 tests in 0.020s
 
 OK

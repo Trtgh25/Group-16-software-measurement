@@ -51,3 +51,35 @@ class TestBK3Concolic(TestCase):
             "end_time": self.day + "14:00"
         }
         self.assertTrue(self.clash("12:00", "13:00"))
+
+    def test_vehicle_flips(self):
+        # C08 and C09: change the requested vehicle from C01
+        for case, vehicle in [("C08", None), ("C09", "V999")]:
+            with self.subTest(case=case):
+                with self.assertRaisesRegex(ValueError, "Vehicle not found"):
+                    self.manager.check_booking_clash(
+                        vehicle, self.day + "11:00", self.day + "13:00"
+                    )
+
+    def test_requested_time_flips(self):
+        # C10: invalid end time format
+        with self.assertRaisesRegex(
+            ValueError, "Invalid date or time format"
+        ):
+            self.clash(end="13:60")
+
+        # C11: end time equals start time
+        with self.assertRaisesRegex(
+            ValueError, "End time must be after start time"
+        ):
+            self.clash(end="11:00")
+
+    def test_stored_time_flip(self):
+        # C12: existing booking has zero duration
+        booking = self.manager.bookings["B1"]
+        booking["end_time"] = booking["start_time"]
+
+        with self.assertRaisesRegex(
+            ValueError, "Invalid stored booking period"
+        ):
+            self.clash()

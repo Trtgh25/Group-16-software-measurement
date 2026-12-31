@@ -77,3 +77,46 @@ class TestBK3Conditions(TestCase):
         self.assertTrue(self.check_clash(
             "2027-01-05 15:00", "2027-01-05 17:00"
         ))
+
+    def test_invalid_vehicle(self):
+        for vehicle in (None, "V999"):
+            with self.subTest(vehicle=vehicle):
+                with self.assertRaisesRegex(ValueError, "Vehicle not found"):
+                    self.manager.check_booking_clash(
+                        vehicle, "2027-01-05 10:00", "2027-01-05 11:00"
+                    )
+
+    def test_invalid_times(self):
+        cases = [
+            (None, "2027-01-05 11:00"),
+            ("2027-02-30 10:00", "2027-03-01 11:00"),
+            ("2027-01-05 10:00", "bad time")
+        ]
+
+        for start, end in cases:
+            with self.subTest(start=start, end=end):
+                with self.assertRaisesRegex(
+                        ValueError, "Invalid date or time format"
+                ):
+                    self.check_clash(start, end)
+
+    def test_invalid_requested_period(self):
+        for end in ("2027-01-05 10:00", "2027-01-05 09:59"):
+            with self.subTest(end=end):
+                with self.assertRaisesRegex(
+                        ValueError, "End time must be after start time"
+                ):
+                    self.check_clash("2027-01-05 10:00", end)
+
+    def test_invalid_stored_period(self):
+        self.manager.bookings["B001"]["end_time"] = "2027-01-05 09:00"
+
+        with self.assertRaisesRegex(
+                ValueError, "Invalid stored booking period"
+        ):
+            self.check_clash("2027-01-05 10:00", "2027-01-05 11:00")
+
+    def test_single_digit_hour(self):
+        self.assertTrue(
+            self.check_clash("2027-01-05 9:30", "2027-01-05 10:30")
+        )
