@@ -1,0 +1,14 @@
+test_filter_combinations (weaj1.test.blackbox.category_partition.test_bk4.TestBK4Category.test_filter_combinations) ... ok
+test_invalid_filter_type (weaj1.test.blackbox.category_partition.test_bk4.TestBK4Category.test_invalid_filter_type) ... ok
+test_invalid_status (weaj1.test.blackbox.category_partition.test_bk4.TestBK4Category.test_invalid_status) ... ok
+test_malformed_date (weaj1.test.blackbox.category_partition.test_bk4.TestBK4Category.test_malformed_date) ... ok
+test_missing_member (weaj1.test.blackbox.category_partition.test_bk4.TestBK4Category.test_missing_member) ... ok
+test_reversed_dates (weaj1.test.blackbox.category_partition.test_bk4.TestBK4Category.test_reversed_dates) ... ok
+test_unknown_member (weaj1.test.blackbox.category_partition.test_bk4.TestBK4Category.test_unknown_member) ... ok
+test_unknown_vehicle (weaj1.test.blackbox.category_partition.test_bk4.TestBK4Category.test_unknown_vehicle) ... ok
+test_unsupported_filter (weaj1.test.blackbox.category_partition.test_bk4.TestBK4Category.test_unsupported_filter) ... ok
+
+----------------------------------------------------------------------
+Ran 9 tests in 0.008s
+
+OK
