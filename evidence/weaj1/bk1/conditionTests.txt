@@ -1,0 +1,9 @@
+test_both_missing (weaj1.test.whitebox.condition_testing.test_bk1.TestConditions.test_both_missing) ... ok
+test_missing_end (weaj1.test.whitebox.condition_testing.test_bk1.TestConditions.test_missing_end) ... ok
+test_missing_start (weaj1.test.whitebox.condition_testing.test_bk1.TestConditions.test_missing_start) ... ok
+test_valid_booking (weaj1.test.whitebox.condition_testing.test_bk1.TestConditions.test_valid_booking) ... ok
+
+----------------------------------------------------------------------
+Ran 4 tests in 0.009s
+
+OK
