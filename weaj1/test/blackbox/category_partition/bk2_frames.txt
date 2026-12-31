@@ -1,0 +1,47 @@
+
+Test Case 1  		<error>
+   Start :  Missing
+
+
+Test Case 2  		<error>
+   Start :  Malformed
+
+
+Test Case 3  		<error>
+   Start :  Past
+
+
+Test Case 4  		<error>
+   End :  Missing
+
+
+Test Case 5  		<error>
+   End :  Malformed
+
+
+Test Case 6  		<error>
+   End :  Before start
+
+
+Test Case 7  		<error>
+   End :  Equal to start
+
+
+Test Case 8  		<error>
+   Duration :  Less than 30 minutes
+
+
+Test Case 9  		<error>
+   Duration :  More than 7 days
+
+
+Test Case 10 		<error>
+   Advance booking :  More than 30 days
+
+
+Test Case 11 		(Key = 1.1.1.1.)
+   Start           :  Valid
+   End             :  After start
+   Duration        :  Between 30 minutes and 7 days inclusive
+   Advance booking :  Within 30 days
+

@@ -1,0 +1,7 @@
+test_input_paths (weaj1.test.whitebox.symbolic.test_bk2.TestBK2Symbolic.test_input_paths) ... ok
+test_time_paths (weaj1.test.whitebox.symbolic.test_bk2.TestBK2Symbolic.test_time_paths) ... ok
+
+----------------------------------------------------------------------
+Ran 2 tests in 0.008s
+
+OK

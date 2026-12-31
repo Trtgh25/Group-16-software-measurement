@@ -1,0 +1,18 @@
+Start:
+  Valid.
+  Missing.[error]
+  Malformed.[error]
+  Past.[error]
+End:
+  After start.
+  Missing.[error]
+  Malformed.[error]
+  Before start.[error]
+  Equal to start.[error]
+Duration:
+  Between 30 minutes and 7 days inclusive.
+  Less than 30 minutes.[error]
+  More than 7 days.[error]
+Advance booking:
+  Within 30 days.
+  More than 30 days.[error]

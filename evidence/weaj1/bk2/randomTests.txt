@@ -1,0 +1,6 @@
+test_random_booking_windows (weaj1.test.blackbox.random_testing.test_bk2.TestBK2Random.test_random_booking_windows) ... ok
+
+----------------------------------------------------------------------
+Ran 1 test in 0.010s
+
+OK

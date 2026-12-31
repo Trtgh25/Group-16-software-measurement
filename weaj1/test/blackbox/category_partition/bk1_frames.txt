@@ -1,12 +1,4 @@
 
-----------------------------------------
-  TSLgenerator
-
-  (C) University of California Irvine,
-      Oregon State University, and
-      Georgia Institute of Technology, 2001-2014
-----------------------------------------
-
 Test Case 1  		<error>
    Member :  Missing
 
