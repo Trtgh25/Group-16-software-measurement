@@ -1,0 +1,10 @@
+test_collection_and_pricing (weaj1.test.blackbox.category_partition.test_bk8.TestBK8Category.test_collection_and_pricing) ... ok
+test_ids (weaj1.test.blackbox.category_partition.test_bk8.TestBK8Category.test_ids) ... ok
+test_mileage (weaj1.test.blackbox.category_partition.test_bk8.TestBK8Category.test_mileage) ... ok
+test_status (weaj1.test.blackbox.category_partition.test_bk8.TestBK8Category.test_status) ... ok
+test_time_and_vehicle (weaj1.test.blackbox.category_partition.test_bk8.TestBK8Category.test_time_and_vehicle) ... ok
+
+----------------------------------------------------------------------
+Ran 5 tests in 0.030s
+
+OK

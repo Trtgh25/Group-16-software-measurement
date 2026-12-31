@@ -1,0 +1,15 @@
+test_available_vehicle (weaj1.test.blackbox.equivalence_partitioning.test_bk7.TestBK7Equivalence.test_available_vehicle) ... ok
+test_booked_vehicle (weaj1.test.blackbox.equivalence_partitioning.test_bk7.TestBK7Equivalence.test_booked_vehicle) ... ok
+test_different_period (weaj1.test.blackbox.equivalence_partitioning.test_bk7.TestBK7Equivalence.test_different_period) ... ok
+test_duplicate (weaj1.test.blackbox.equivalence_partitioning.test_bk7.TestBK7Equivalence.test_duplicate) ... ok
+test_invalid_ids (weaj1.test.blackbox.equivalence_partitioning.test_bk7.TestBK7Equivalence.test_invalid_ids) ... ok
+test_invalid_periods (weaj1.test.blackbox.equivalence_partitioning.test_bk7.TestBK7Equivalence.test_invalid_periods) ... ok
+test_leave (weaj1.test.blackbox.equivalence_partitioning.test_bk7.TestBK7Equivalence.test_leave) ... ok
+test_notification_order (weaj1.test.blackbox.equivalence_partitioning.test_bk7.TestBK7Equivalence.test_notification_order) ... ok
+test_unknown_request (weaj1.test.blackbox.equivalence_partitioning.test_bk7.TestBK7Equivalence.test_unknown_request) ... ok
+test_wrong_owner (weaj1.test.blackbox.equivalence_partitioning.test_bk7.TestBK7Equivalence.test_wrong_owner) ... ok
+
+----------------------------------------------------------------------
+Ran 10 tests in 0.012s
+
+OK

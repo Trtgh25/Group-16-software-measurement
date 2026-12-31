@@ -1,0 +1,14 @@
+test_booking_inside_existing (weaj1.test.blackbox.equivalence_partitioning.test_bk3.TestBK3Equivalence.test_booking_inside_existing) ... ok
+test_booking_surrounds_existing (weaj1.test.blackbox.equivalence_partitioning.test_bk3.TestBK3Equivalence.test_booking_surrounds_existing) ... ok
+test_cancelled_booking (weaj1.test.blackbox.equivalence_partitioning.test_bk3.TestBK3Equivalence.test_cancelled_booking) ... ok
+test_completed_booking (weaj1.test.blackbox.equivalence_partitioning.test_bk3.TestBK3Equivalence.test_completed_booking) ... ok
+test_different_vehicle (weaj1.test.blackbox.equivalence_partitioning.test_bk3.TestBK3Equivalence.test_different_vehicle) ... ok
+test_identical_booking (weaj1.test.blackbox.equivalence_partitioning.test_bk3.TestBK3Equivalence.test_identical_booking) ... ok
+test_partial_overlap_end (weaj1.test.blackbox.equivalence_partitioning.test_bk3.TestBK3Equivalence.test_partial_overlap_end) ... ok
+test_partial_overlap_start (weaj1.test.blackbox.equivalence_partitioning.test_bk3.TestBK3Equivalence.test_partial_overlap_start) ... ok
+test_separate_booking (weaj1.test.blackbox.equivalence_partitioning.test_bk3.TestBK3Equivalence.test_separate_booking) ... ok
+
+----------------------------------------------------------------------
+Ran 9 tests in 0.009s
+
+OK

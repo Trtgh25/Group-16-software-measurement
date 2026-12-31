@@ -1,0 +1,13 @@
+test_access (weaj1.test.whitebox.symbolic.test_bk8.TestBK8Symbolic.test_access) ... ok
+test_at_end_without_price (weaj1.test.whitebox.symbolic.test_bk8.TestBK8Symbolic.test_at_end_without_price) ... ok
+test_collection_at_limit (weaj1.test.whitebox.symbolic.test_bk8.TestBK8Symbolic.test_collection_at_limit) ... ok
+test_late_with_stored_price (weaj1.test.whitebox.symbolic.test_bk8.TestBK8Symbolic.test_late_with_stored_price) ... ok
+test_missing_pricing (weaj1.test.whitebox.symbolic.test_bk8.TestBK8Symbolic.test_missing_pricing) ... ok
+test_missing_vehicle_and_price (weaj1.test.whitebox.symbolic.test_bk8.TestBK8Symbolic.test_missing_vehicle_and_price) ... ok
+test_status_and_time (weaj1.test.whitebox.symbolic.test_bk8.TestBK8Symbolic.test_status_and_time) ... ok
+test_vehicle_and_mileage (weaj1.test.whitebox.symbolic.test_bk8.TestBK8Symbolic.test_vehicle_and_mileage) ... ok
+
+----------------------------------------------------------------------
+Ran 8 tests in 0.071s
+
+OK

@@ -104,6 +104,37 @@ class TestBK6Boundary(unittest.TestCase):
     def test_above_twenty_four_hours(self):
         self.check_boundary(1441, 0)
 
+    def test_cancellation_preserves_seconds(self):
+        now = self.now.replace(second=30)
+        start = self.now + timedelta(hours=2)
+
+        self.manager.bookings["B1"] = {
+            "member_id": "M001",
+            "vehicle_id": "V001",
+            "status": "confirmed",
+            "price": Decimal("8.00"),
+            "start_time": "2027-01-10 12:00",
+            "end_time": "2027-01-10 14:00"
+        }
+
+        with patch("bookings.booking.datetime", wraps=datetime) as clock:
+            clock.now.return_value = now
+
+            self.assertEqual(
+                self.manager.cancel_booking("B1", "M001"), "B1"
+            )
+
+        booking = self.manager.bookings["B1"]
+        saved = datetime.fromisoformat(booking["cancelled_at"])
+
+        self.assertEqual(saved, now)
+        self.assertEqual(booking["cancellation_percentage"], 50)
+
+        recalculated = calcCancelFee(booking["price"], start, saved)
+
+        self.assertEqual(
+            recalculated["feeAmt"], booking["cancellation_fee"]
+        )
 
 if __name__ == "__main__":
     unittest.main()
