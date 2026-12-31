@@ -1,0 +1,14 @@
+test_before_start (weaj1.test.blackbox.equivalence_partitioning.test_bk1.TestEquivalence.test_before_start) ... ok
+test_ineligible_member (weaj1.test.blackbox.equivalence_partitioning.test_bk1.TestEquivalence.test_ineligible_member) ... ok
+test_invalid_start (weaj1.test.blackbox.equivalence_partitioning.test_bk1.TestEquivalence.test_invalid_start) ... ok
+test_non_string_start (weaj1.test.blackbox.equivalence_partitioning.test_bk1.TestEquivalence.test_non_string_start) ... ok
+test_past_start (weaj1.test.blackbox.equivalence_partitioning.test_bk1.TestEquivalence.test_past_start) ... ok
+test_unavailable_vehicle (weaj1.test.blackbox.equivalence_partitioning.test_bk1.TestEquivalence.test_unavailable_vehicle) ... ok
+test_unknown_member (weaj1.test.blackbox.equivalence_partitioning.test_bk1.TestEquivalence.test_unknown_member) ... ok
+test_unknown_vehicle (weaj1.test.blackbox.equivalence_partitioning.test_bk1.TestEquivalence.test_unknown_vehicle) ... ok
+test_valid_booking (weaj1.test.blackbox.equivalence_partitioning.test_bk1.TestEquivalence.test_valid_booking) ... ok
+
+----------------------------------------------------------------------
+Ran 9 tests in 0.010s
+
+OK
