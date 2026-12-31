@@ -35,6 +35,8 @@ class BookingManager:
     # BK1
     def create_booking(self, member_id, vehicle_id, start_time, end_time):
 
+        """Create a vehicle booking and return its ID or a validation error."""
+
         # check the member ID
         if not member_id:
             return "Member ID is required"
@@ -384,7 +386,7 @@ class BookingManager:
         self.bookings[booking_id] = {
             **booking,
             "status": "cancelled",
-            "cancelled_at": now.strftime(fmt),
+            "cancelled_at": now.isoformat(sep=" "),
             "price": price,
             "cancellation_fee": charges["feeAmt"],
                         "cancellation_percentage": charges["feePct"]

@@ -1,0 +1,10 @@
+test_access (weaj1.test.whitebox.symbolic.test_bk6.TestBK6Symbolic.test_access) ... ok
+test_missing_dependencies (weaj1.test.whitebox.symbolic.test_bk6.TestBK6Symbolic.test_missing_dependencies) ... ok
+test_pricing_errors (weaj1.test.whitebox.symbolic.test_bk6.TestBK6Symbolic.test_pricing_errors) ... ok
+test_status_and_time (weaj1.test.whitebox.symbolic.test_bk6.TestBK6Symbolic.test_status_and_time) ... ok
+test_success (weaj1.test.whitebox.symbolic.test_bk6.TestBK6Symbolic.test_success) ... ok
+
+----------------------------------------------------------------------
+Ran 5 tests in 0.029s
+
+OK

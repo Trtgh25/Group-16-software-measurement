@@ -89,8 +89,7 @@ class TestBK6Category(unittest.TestCase):
         )
 
         self.assertEqual(
-            booking["cancelled_at"], now.strftime(self.fmt)
-        )
+            datetime.fromisoformat(booking["cancelled_at"]), now        )
 
         self.assertEqual(len(self.manager.bookings), 1)
 

@@ -1,0 +1,6 @@
+test_random_booking_clashes (weaj1.test.blackbox.random_testing.test_bk3.TestBK3Random.test_random_booking_clashes) ... ok
+
+----------------------------------------------------------------------
+Ran 1 test in 0.009s
+
+OK

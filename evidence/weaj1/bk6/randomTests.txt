@@ -1,0 +1,6 @@
+test_random_cancellations (weaj1.test.blackbox.random_testing.test_bk6.TestBK6Random.test_random_cancellations) ... ok
+
+----------------------------------------------------------------------
+Ran 1 test in 0.024s
+
+OK

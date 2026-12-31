@@ -1,0 +1,18 @@
+test_booking_already_started (weaj1.test.whitebox.condition_testing.test_bk6.TestBK6Condition.test_booking_already_started) ... ok
+test_cancellation_fee_failure (weaj1.test.whitebox.condition_testing.test_bk6.TestBK6Condition.test_cancellation_fee_failure) ... ok
+test_incorrect_owner (weaj1.test.whitebox.condition_testing.test_bk6.TestBK6Condition.test_incorrect_owner) ... ok
+test_non_string_booking_id (weaj1.test.whitebox.condition_testing.test_bk6.TestBK6Condition.test_non_string_booking_id) ... ok
+test_price_already_exists (weaj1.test.whitebox.condition_testing.test_bk6.TestBK6Condition.test_price_already_exists) ... ok
+test_price_requires_calculation (weaj1.test.whitebox.condition_testing.test_bk6.TestBK6Condition.test_price_requires_calculation) ... ok
+test_pricing_unavailable (weaj1.test.whitebox.condition_testing.test_bk6.TestBK6Condition.test_pricing_unavailable) ... ok
+test_successful_cancellation (weaj1.test.whitebox.condition_testing.test_bk6.TestBK6Condition.test_successful_cancellation) ... ok
+test_time_charge_failure (weaj1.test.whitebox.condition_testing.test_bk6.TestBK6Condition.test_time_charge_failure) ... ok
+test_unconfirmed_booking (weaj1.test.whitebox.condition_testing.test_bk6.TestBK6Condition.test_unconfirmed_booking) ... ok
+test_unknown_booking_id (weaj1.test.whitebox.condition_testing.test_bk6.TestBK6Condition.test_unknown_booking_id) ... ok
+test_vehicle_not_found (weaj1.test.whitebox.condition_testing.test_bk6.TestBK6Condition.test_vehicle_not_found) ... ok
+test_zero_price_already_exists (weaj1.test.whitebox.condition_testing.test_bk6.TestBK6Condition.test_zero_price_already_exists) ... ok
+
+----------------------------------------------------------------------
+Ran 13 tests in 0.016s
+
+OK

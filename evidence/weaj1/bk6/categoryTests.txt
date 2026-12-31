@@ -1,0 +1,21 @@
+test_active_booking (weaj1.test.blackbox.category_partition.test_bk6.TestBK6Category.test_active_booking) ... ok
+test_already_started (weaj1.test.blackbox.category_partition.test_bk6.TestBK6Category.test_already_started) ... ok
+test_cancelled_booking (weaj1.test.blackbox.category_partition.test_bk6.TestBK6Category.test_cancelled_booking) ... ok
+test_completed_booking (weaj1.test.blackbox.category_partition.test_bk6.TestBK6Category.test_completed_booking) ... ok
+test_early_calculated_price (weaj1.test.blackbox.category_partition.test_bk6.TestBK6Category.test_early_calculated_price) ... ok
+test_early_existing_price (weaj1.test.blackbox.category_partition.test_bk6.TestBK6Category.test_early_existing_price) ... ok
+test_exactly_at_start (weaj1.test.blackbox.category_partition.test_bk6.TestBK6Category.test_exactly_at_start) ... ok
+test_failed_calculation (weaj1.test.blackbox.category_partition.test_bk6.TestBK6Category.test_failed_calculation) ... ok
+test_incorrect_member (weaj1.test.blackbox.category_partition.test_bk6.TestBK6Category.test_incorrect_member) ... ok
+test_late_calculated_price (weaj1.test.blackbox.category_partition.test_bk6.TestBK6Category.test_late_calculated_price) ... ok
+test_late_existing_price (weaj1.test.blackbox.category_partition.test_bk6.TestBK6Category.test_late_existing_price) ... ok
+test_missing_booking_id (weaj1.test.blackbox.category_partition.test_bk6.TestBK6Category.test_missing_booking_id) ... ok
+test_pricing_unavailable (weaj1.test.blackbox.category_partition.test_bk6.TestBK6Category.test_pricing_unavailable) ... ok
+test_standard_calculated_price (weaj1.test.blackbox.category_partition.test_bk6.TestBK6Category.test_standard_calculated_price) ... ok
+test_standard_existing_price (weaj1.test.blackbox.category_partition.test_bk6.TestBK6Category.test_standard_existing_price) ... ok
+test_unknown_booking_id (weaj1.test.blackbox.category_partition.test_bk6.TestBK6Category.test_unknown_booking_id) ... ok
+
+----------------------------------------------------------------------
+Ran 16 tests in 0.026s
+
+OK

@@ -1,0 +1,9 @@
+test_date_flips (weaj1.test.whitebox.concolic.test_bk1.TestBK1Concolic.test_date_flips) ... ok
+test_member_flips (weaj1.test.whitebox.concolic.test_bk1.TestBK1Concolic.test_member_flips) ... ok
+test_seed_and_time_flips (weaj1.test.whitebox.concolic.test_bk1.TestBK1Concolic.test_seed_and_time_flips) ... ok
+test_vehicle_flips (weaj1.test.whitebox.concolic.test_bk1.TestBK1Concolic.test_vehicle_flips) ... ok
+
+----------------------------------------------------------------------
+Ran 4 tests in 0.010s
+
+OK

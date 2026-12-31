@@ -1,0 +1,10 @@
+test_advance_limit (weaj1.test.blackbox.boundary_value.test_bk7.TestBK7Boundary.test_advance_limit) ... ok
+test_booking_overlap (weaj1.test.blackbox.boundary_value.test_bk7.TestBK7Boundary.test_booking_overlap) ... ok
+test_expiry (weaj1.test.blackbox.boundary_value.test_bk7.TestBK7Boundary.test_expiry) ... ok
+test_maximum_duration (weaj1.test.blackbox.boundary_value.test_bk7.TestBK7Boundary.test_maximum_duration) ... ok
+test_minimum_duration (weaj1.test.blackbox.boundary_value.test_bk7.TestBK7Boundary.test_minimum_duration) ... ok
+
+----------------------------------------------------------------------
+Ran 5 tests in 0.018s
+
+OK

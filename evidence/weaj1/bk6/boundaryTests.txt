@@ -1,0 +1,15 @@
+test_above_twenty_four_hours (weaj1.test.blackbox.boundary_value.test_bk6.TestBK6Boundary.test_above_twenty_four_hours) ... ok
+test_above_two_hours (weaj1.test.blackbox.boundary_value.test_bk6.TestBK6Boundary.test_above_two_hours) ... ok
+test_below_twenty_four_hours (weaj1.test.blackbox.boundary_value.test_bk6.TestBK6Boundary.test_below_twenty_four_hours) ... ok
+test_below_two_hours (weaj1.test.blackbox.boundary_value.test_bk6.TestBK6Boundary.test_below_two_hours) ... ok
+test_cancellation_preserves_seconds (weaj1.test.blackbox.boundary_value.test_bk6.TestBK6Boundary.test_cancellation_preserves_seconds) ... ok
+test_exact_start_time (weaj1.test.blackbox.boundary_value.test_bk6.TestBK6Boundary.test_exact_start_time) ... ok
+test_exactly_twenty_four_hours (weaj1.test.blackbox.boundary_value.test_bk6.TestBK6Boundary.test_exactly_twenty_four_hours) ... ok
+test_exactly_two_hours (weaj1.test.blackbox.boundary_value.test_bk6.TestBK6Boundary.test_exactly_two_hours) ... ok
+test_one_minute_after_start (weaj1.test.blackbox.boundary_value.test_bk6.TestBK6Boundary.test_one_minute_after_start) ... ok
+test_one_minute_before_start (weaj1.test.blackbox.boundary_value.test_bk6.TestBK6Boundary.test_one_minute_before_start) ... ok
+
+----------------------------------------------------------------------
+Ran 10 tests in 0.020s
+
+OK
