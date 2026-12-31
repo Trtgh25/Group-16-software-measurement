@@ -1,0 +1,47 @@
+test_before_start (weaj1.test.blackbox.boundary_value.test_bk1.TestBoundary.test_before_start) ... ok
+test_equal_times (weaj1.test.blackbox.boundary_value.test_bk1.TestBoundary.test_equal_times) ... ok
+test_one_minute (weaj1.test.blackbox.boundary_value.test_bk1.TestBoundary.test_one_minute) ... ok
+test_start_after_now (weaj1.test.blackbox.boundary_value.test_bk1.TestBoundary.test_start_after_now) ... ok
+test_start_at_now (weaj1.test.blackbox.boundary_value.test_bk1.TestBoundary.test_start_at_now) ... ok
+test_start_before_now (weaj1.test.blackbox.boundary_value.test_bk1.TestBoundary.test_start_before_now) ... ok
+test_01_missing_member (weaj1.test.blackbox.category_partition.test_bk1.TestCategoryPartition.test_01_missing_member) ... ok
+test_02_unknown_member (weaj1.test.blackbox.category_partition.test_bk1.TestCategoryPartition.test_02_unknown_member) ... ok
+test_03_ineligible_member (weaj1.test.blackbox.category_partition.test_bk1.TestCategoryPartition.test_03_ineligible_member) ... ok
+test_04_missing_vehicle (weaj1.test.blackbox.category_partition.test_bk1.TestCategoryPartition.test_04_missing_vehicle) ... ok
+test_05_unknown_vehicle (weaj1.test.blackbox.category_partition.test_bk1.TestCategoryPartition.test_05_unknown_vehicle) ... ok
+test_06_unavailable_vehicle (weaj1.test.blackbox.category_partition.test_bk1.TestCategoryPartition.test_06_unavailable_vehicle) ... ok
+test_07_missing_start (weaj1.test.blackbox.category_partition.test_bk1.TestCategoryPartition.test_07_missing_start) ... ok
+test_08_invalid_start (weaj1.test.blackbox.category_partition.test_bk1.TestCategoryPartition.test_08_invalid_start) ... ok
+test_09_past_start (weaj1.test.blackbox.category_partition.test_bk1.TestCategoryPartition.test_09_past_start) ... ok
+test_10_missing_end (weaj1.test.blackbox.category_partition.test_bk1.TestCategoryPartition.test_10_missing_end) ... ok
+test_11_invalid_end (weaj1.test.blackbox.category_partition.test_bk1.TestCategoryPartition.test_11_invalid_end) ... ok
+test_12_before_start (weaj1.test.blackbox.category_partition.test_bk1.TestCategoryPartition.test_12_before_start) ... ok
+test_13_equal_times (weaj1.test.blackbox.category_partition.test_bk1.TestCategoryPartition.test_13_equal_times) ... ok
+test_14_valid_booking (weaj1.test.blackbox.category_partition.test_bk1.TestCategoryPartition.test_14_valid_booking) ... ok
+test_before_start (weaj1.test.blackbox.equivalence_partitioning.test_bk1.TestEquivalence.test_before_start) ... ok
+test_ineligible_member (weaj1.test.blackbox.equivalence_partitioning.test_bk1.TestEquivalence.test_ineligible_member) ... ok
+test_invalid_start (weaj1.test.blackbox.equivalence_partitioning.test_bk1.TestEquivalence.test_invalid_start) ... ok
+test_non_string_start (weaj1.test.blackbox.equivalence_partitioning.test_bk1.TestEquivalence.test_non_string_start) ... ok
+test_past_start (weaj1.test.blackbox.equivalence_partitioning.test_bk1.TestEquivalence.test_past_start) ... ok
+test_unavailable_vehicle (weaj1.test.blackbox.equivalence_partitioning.test_bk1.TestEquivalence.test_unavailable_vehicle) ... ok
+test_unknown_member (weaj1.test.blackbox.equivalence_partitioning.test_bk1.TestEquivalence.test_unknown_member) ... ok
+test_unknown_vehicle (weaj1.test.blackbox.equivalence_partitioning.test_bk1.TestEquivalence.test_unknown_vehicle) ... ok
+test_valid_booking (weaj1.test.blackbox.equivalence_partitioning.test_bk1.TestEquivalence.test_valid_booking) ... ok
+test_random_requests (weaj1.test.blackbox.random_testing.test_bk1.TestRandom.test_random_requests) ... ok
+test_both_missing (weaj1.test.whitebox.condition_testing.test_bk1.TestConditions.test_both_missing) ... ok
+test_missing_end (weaj1.test.whitebox.condition_testing.test_bk1.TestConditions.test_missing_end) ... ok
+test_missing_start (weaj1.test.whitebox.condition_testing.test_bk1.TestConditions.test_missing_start) ... ok
+test_valid_booking (weaj1.test.whitebox.condition_testing.test_bk1.TestConditions.test_valid_booking) ... ok
+test_date_paths (weaj1.test.whitebox.symbolic.test_bk1.TestBK1Symbolic.test_date_paths) ... ok
+test_member_paths (weaj1.test.whitebox.symbolic.test_bk1.TestBK1Symbolic.test_member_paths) ... ok
+test_time_paths (weaj1.test.whitebox.symbolic.test_bk1.TestBK1Symbolic.test_time_paths) ... ok
+test_vehicle_paths (weaj1.test.whitebox.symbolic.test_bk1.TestBK1Symbolic.test_vehicle_paths) ... ok
+test_date_flips (weaj1.test.whitebox.concolic.test_bk1.TestBK1Concolic.test_date_flips) ... ok
+test_member_flips (weaj1.test.whitebox.concolic.test_bk1.TestBK1Concolic.test_member_flips) ... ok
+test_seed_and_time_flips (weaj1.test.whitebox.concolic.test_bk1.TestBK1Concolic.test_seed_and_time_flips) ... ok
+test_vehicle_flips (weaj1.test.whitebox.concolic.test_bk1.TestBK1Concolic.test_vehicle_flips) ... ok
+
+----------------------------------------------------------------------
+Ran 42 tests in 0.024s
+
+OK

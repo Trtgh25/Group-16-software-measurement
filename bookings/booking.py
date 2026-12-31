@@ -21,6 +21,8 @@ class BookingManager:
     # BK1
     def create_booking(self, member_id, vehicle_id, start_time, end_time):
 
+        """Create a vehicle booking and return its ID or a validation error."""
+
         # check the member ID
         if not member_id:
             return "Member ID is required"

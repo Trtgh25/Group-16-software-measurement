@@ -1,0 +1,14 @@
+test_29_minutes (weaj1.test.blackbox.boundary_value.test_bk2.TestBK2Boundary.test_29_minutes) ... ok
+test_30_days (weaj1.test.blackbox.boundary_value.test_bk2.TestBK2Boundary.test_30_days) ... ok
+test_30_minutes (weaj1.test.blackbox.boundary_value.test_bk2.TestBK2Boundary.test_30_minutes) ... ok
+test_31_minutes (weaj1.test.blackbox.boundary_value.test_bk2.TestBK2Boundary.test_31_minutes) ... ok
+test_7_days (weaj1.test.blackbox.boundary_value.test_bk2.TestBK2Boundary.test_7_days) ... ok
+test_above_30_days (weaj1.test.blackbox.boundary_value.test_bk2.TestBK2Boundary.test_above_30_days) ... ok
+test_above_7_days (weaj1.test.blackbox.boundary_value.test_bk2.TestBK2Boundary.test_above_7_days) ... ok
+test_below_30_days (weaj1.test.blackbox.boundary_value.test_bk2.TestBK2Boundary.test_below_30_days) ... ok
+test_below_7_days (weaj1.test.blackbox.boundary_value.test_bk2.TestBK2Boundary.test_below_7_days) ... ok
+
+----------------------------------------------------------------------
+Ran 9 tests in 0.007s
+
+OK

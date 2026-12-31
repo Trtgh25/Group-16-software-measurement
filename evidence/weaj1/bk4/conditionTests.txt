@@ -1,0 +1,15 @@
+test_all_filters_valid (weaj1.test.whitebox.condition_testing.test_bk4.TestBK4Conditions.test_all_filters_valid) ... ok
+test_empty_filters (weaj1.test.whitebox.condition_testing.test_bk4.TestBK4Conditions.test_empty_filters) ... ok
+test_end_date_only (weaj1.test.whitebox.condition_testing.test_bk4.TestBK4Conditions.test_end_date_only) ... ok
+test_equal_dates (weaj1.test.whitebox.condition_testing.test_bk4.TestBK4Conditions.test_equal_dates) ... ok
+test_incorrect_date_format (weaj1.test.whitebox.condition_testing.test_bk4.TestBK4Conditions.test_incorrect_date_format) ... ok
+test_invalid_filter_type (weaj1.test.whitebox.condition_testing.test_bk4.TestBK4Conditions.test_invalid_filter_type) ... ok
+test_invalid_member_type (weaj1.test.whitebox.condition_testing.test_bk4.TestBK4Conditions.test_invalid_member_type) ... ok
+test_invalid_vehicle_type (weaj1.test.whitebox.condition_testing.test_bk4.TestBK4Conditions.test_invalid_vehicle_type) ... ok
+test_none_filters (weaj1.test.whitebox.condition_testing.test_bk4.TestBK4Conditions.test_none_filters) ... ok
+test_start_date_only (weaj1.test.whitebox.condition_testing.test_bk4.TestBK4Conditions.test_start_date_only) ... ok
+
+----------------------------------------------------------------------
+Ran 10 tests in 0.008s
+
+OK

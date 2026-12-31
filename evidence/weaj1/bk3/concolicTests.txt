@@ -1,0 +1,8 @@
+test_loop_flip (weaj1.test.whitebox.concolic.test_bk3.TestBK3Concolic.test_loop_flip) ... ok
+test_record_flips (weaj1.test.whitebox.concolic.test_bk3.TestBK3Concolic.test_record_flips) ... ok
+test_seed_and_time_flips (weaj1.test.whitebox.concolic.test_bk3.TestBK3Concolic.test_seed_and_time_flips) ... ok
+
+----------------------------------------------------------------------
+Ran 3 tests in 0.001s
+
+OK

@@ -1,0 +1,16 @@
+test_above_maximum_duration (weaj1.test.whitebox.condition_testing.test_bk2.TestBK2Conditions.test_above_maximum_duration) ... ok
+test_all_conditions_valid (weaj1.test.whitebox.condition_testing.test_bk2.TestBK2Conditions.test_all_conditions_valid) ... ok
+test_below_minimum_duration (weaj1.test.whitebox.condition_testing.test_bk2.TestBK2Conditions.test_below_minimum_duration) ... ok
+test_both_missing (weaj1.test.whitebox.condition_testing.test_bk2.TestBK2Conditions.test_both_missing) ... ok
+test_end_equals_start (weaj1.test.whitebox.condition_testing.test_bk2.TestBK2Conditions.test_end_equals_start) ... ok
+test_end_missing (weaj1.test.whitebox.condition_testing.test_bk2.TestBK2Conditions.test_end_missing) ... ok
+test_exceeds_advance_limit (weaj1.test.whitebox.condition_testing.test_bk2.TestBK2Conditions.test_exceeds_advance_limit) ... ok
+test_incorrect_end_format (weaj1.test.whitebox.condition_testing.test_bk2.TestBK2Conditions.test_incorrect_end_format) ... ok
+test_incorrect_start_format (weaj1.test.whitebox.condition_testing.test_bk2.TestBK2Conditions.test_incorrect_start_format) ... ok
+test_start_in_past (weaj1.test.whitebox.condition_testing.test_bk2.TestBK2Conditions.test_start_in_past) ... ok
+test_start_missing (weaj1.test.whitebox.condition_testing.test_bk2.TestBK2Conditions.test_start_missing) ... ok
+
+----------------------------------------------------------------------
+Ran 11 tests in 0.008s
+
+OK
