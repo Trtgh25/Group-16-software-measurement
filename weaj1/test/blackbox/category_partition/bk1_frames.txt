@@ -1,0 +1,70 @@
+
+----------------------------------------
+  TSLgenerator
+
+  (C) University of California Irvine,
+      Oregon State University, and
+      Georgia Institute of Technology, 2001-2014
+----------------------------------------
+
+Test Case 1  		<error>
+   Member :  Missing
+
+
+Test Case 2  		<error>
+   Member :  Unknown
+
+
+Test Case 3  		<error>
+   Member :  Ineligible
+
+
+Test Case 4  		<error>
+   Vehicle :  Missing
+
+
+Test Case 5  		<error>
+   Vehicle :  Unknown
+
+
+Test Case 6  		<error>
+   Vehicle :  Unavailable
+
+
+Test Case 7  		<error>
+   Start :  Missing
+
+
+Test Case 8  		<error>
+   Start :  Malformed
+
+
+Test Case 9  		<error>
+   Start :  Past
+
+
+Test Case 10 		<error>
+   End :  Missing
+
+
+Test Case 11 		<error>
+   End :  Malformed
+
+
+Test Case 12 		<error>
+   End :  Before start
+
+
+Test Case 13 		<error>
+   End :  Equal to start
+
+
+Test Case 14 		(Key = 1.1.1.1.)
+   Member  :  Eligible
+   Vehicle :  Available
+   Start   :  Future
+   End     :  After start
+
+
+	14 test frames generated and written to the standard output
+
