@@ -367,8 +367,7 @@ class BookingManager:
         self.bookings[booking_id] = {
             **booking,
             "status": "cancelled",
-            "cancelled_at": now.strftime(fmt),
-            "price": price,
+            "cancelled_at": now.isoformat(sep=" "),            "price": price,
             "cancellation_fee": charges["feeAmt"],
             "cancellation_percentage": charges["feePct"]
         }
