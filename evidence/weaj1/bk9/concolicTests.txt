@@ -1,0 +1,10 @@
+test_decreasing_mileage (weaj1.test.whitebox.concolic.test_bk9.TestBK9Concolic.test_decreasing_mileage) ... ok
+test_fee_failure (weaj1.test.whitebox.concolic.test_bk9.TestBK9Concolic.test_fee_failure) ... ok
+test_mileage_limits (weaj1.test.whitebox.concolic.test_bk9.TestBK9Concolic.test_mileage_limits) ... ok
+test_one_second_late (weaj1.test.whitebox.concolic.test_bk9.TestBK9Concolic.test_one_second_late) ... ok
+test_seed (weaj1.test.whitebox.concolic.test_bk9.TestBK9Concolic.test_seed) ... ok
+
+----------------------------------------------------------------------
+Ran 5 tests in 0.041s
+
+OK

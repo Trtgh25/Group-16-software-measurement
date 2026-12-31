@@ -1,0 +1,11 @@
+test_inactive_booking (weaj1.test.blackbox.equivalence_partitioning.test_bk9.TestBK9Equivalence.test_inactive_booking) ... ok
+test_invalid_booking (weaj1.test.blackbox.equivalence_partitioning.test_bk9.TestBK9Equivalence.test_invalid_booking) ... ok
+test_invalid_mileage (weaj1.test.blackbox.equivalence_partitioning.test_bk9.TestBK9Equivalence.test_invalid_mileage) ... ok
+test_invalid_vehicle (weaj1.test.blackbox.equivalence_partitioning.test_bk9.TestBK9Equivalence.test_invalid_vehicle) ... ok
+test_valid_return (weaj1.test.blackbox.equivalence_partitioning.test_bk9.TestBK9Equivalence.test_valid_return) ... ok
+test_wrong_vehicle (weaj1.test.blackbox.equivalence_partitioning.test_bk9.TestBK9Equivalence.test_wrong_vehicle) ... ok
+
+----------------------------------------------------------------------
+Ran 6 tests in 0.028s
+
+OK

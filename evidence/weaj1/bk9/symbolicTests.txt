@@ -1,0 +1,13 @@
+test_before_collection (weaj1.test.whitebox.symbolic.test_bk9.TestBK9Symbolic.test_before_collection) ... ok
+test_booking_and_vehicle (weaj1.test.whitebox.symbolic.test_bk9.TestBK9Symbolic.test_booking_and_vehicle) ... ok
+test_late (weaj1.test.whitebox.symbolic.test_bk9.TestBK9Symbolic.test_late) ... ok
+test_late_fee_error (weaj1.test.whitebox.symbolic.test_bk9.TestBK9Symbolic.test_late_fee_error) ... ok
+test_mileage (weaj1.test.whitebox.symbolic.test_bk9.TestBK9Symbolic.test_mileage) ... ok
+test_mileage_error (weaj1.test.whitebox.symbolic.test_bk9.TestBK9Symbolic.test_mileage_error) ... ok
+test_missing_pricing (weaj1.test.whitebox.symbolic.test_bk9.TestBK9Symbolic.test_missing_pricing) ... ok
+test_on_time (weaj1.test.whitebox.symbolic.test_bk9.TestBK9Symbolic.test_on_time) ... ok
+
+----------------------------------------------------------------------
+Ran 8 tests in 0.069s
+
+OK

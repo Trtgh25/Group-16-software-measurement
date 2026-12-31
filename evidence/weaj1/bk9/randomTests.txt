@@ -1,0 +1,6 @@
+test_random_returns (weaj1.test.blackbox.random_testing.test_bk9.TestBK9Random.test_random_returns) ... ok
+
+----------------------------------------------------------------------
+Ran 1 test in 0.049s
+
+OK
