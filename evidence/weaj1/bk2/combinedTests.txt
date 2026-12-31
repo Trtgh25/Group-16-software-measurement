@@ -1,0 +1,51 @@
+test_29_minutes (weaj1.test.blackbox.boundary_value.test_bk2.TestBK2Boundary.test_29_minutes) ... ok
+test_30_days (weaj1.test.blackbox.boundary_value.test_bk2.TestBK2Boundary.test_30_days) ... ok
+test_30_minutes (weaj1.test.blackbox.boundary_value.test_bk2.TestBK2Boundary.test_30_minutes) ... ok
+test_31_minutes (weaj1.test.blackbox.boundary_value.test_bk2.TestBK2Boundary.test_31_minutes) ... ok
+test_7_days (weaj1.test.blackbox.boundary_value.test_bk2.TestBK2Boundary.test_7_days) ... ok
+test_above_30_days (weaj1.test.blackbox.boundary_value.test_bk2.TestBK2Boundary.test_above_30_days) ... ok
+test_above_7_days (weaj1.test.blackbox.boundary_value.test_bk2.TestBK2Boundary.test_above_7_days) ... ok
+test_below_30_days (weaj1.test.blackbox.boundary_value.test_bk2.TestBK2Boundary.test_below_30_days) ... ok
+test_below_7_days (weaj1.test.blackbox.boundary_value.test_bk2.TestBK2Boundary.test_below_7_days) ... ok
+test_advance_booking (weaj1.test.blackbox.category_partition.test_bk2.TestBK2Category.test_advance_booking) ... ok
+test_end_before_start (weaj1.test.blackbox.category_partition.test_bk2.TestBK2Category.test_end_before_start) ... ok
+test_equal_times (weaj1.test.blackbox.category_partition.test_bk2.TestBK2Category.test_equal_times) ... ok
+test_long_duration (weaj1.test.blackbox.category_partition.test_bk2.TestBK2Category.test_long_duration) ... ok
+test_malformed_end (weaj1.test.blackbox.category_partition.test_bk2.TestBK2Category.test_malformed_end) ... ok
+test_malformed_start (weaj1.test.blackbox.category_partition.test_bk2.TestBK2Category.test_malformed_start) ... ok
+test_missing_end (weaj1.test.blackbox.category_partition.test_bk2.TestBK2Category.test_missing_end) ... ok
+test_missing_start (weaj1.test.blackbox.category_partition.test_bk2.TestBK2Category.test_missing_start) ... ok
+test_past_start (weaj1.test.blackbox.category_partition.test_bk2.TestBK2Category.test_past_start) ... ok
+test_short_duration (weaj1.test.blackbox.category_partition.test_bk2.TestBK2Category.test_short_duration) ... ok
+test_valid_window (weaj1.test.blackbox.category_partition.test_bk2.TestBK2Category.test_valid_window) ... ok
+test_end_before_start (weaj1.test.blackbox.equivalence_partitioning.test_bk2.TestBK2Equivalence.test_end_before_start) ... ok
+test_invalid_format (weaj1.test.blackbox.equivalence_partitioning.test_bk2.TestBK2Equivalence.test_invalid_format) ... ok
+test_missing_end (weaj1.test.blackbox.equivalence_partitioning.test_bk2.TestBK2Equivalence.test_missing_end) ... ok
+test_missing_start (weaj1.test.blackbox.equivalence_partitioning.test_bk2.TestBK2Equivalence.test_missing_start) ... ok
+test_past_booking (weaj1.test.blackbox.equivalence_partitioning.test_bk2.TestBK2Equivalence.test_past_booking) ... ok
+test_too_far_ahead (weaj1.test.blackbox.equivalence_partitioning.test_bk2.TestBK2Equivalence.test_too_far_ahead) ... ok
+test_too_long (weaj1.test.blackbox.equivalence_partitioning.test_bk2.TestBK2Equivalence.test_too_long) ... ok
+test_too_short (weaj1.test.blackbox.equivalence_partitioning.test_bk2.TestBK2Equivalence.test_too_short) ... ok
+test_valid_booking (weaj1.test.blackbox.equivalence_partitioning.test_bk2.TestBK2Equivalence.test_valid_booking) ... ok
+test_random_booking_windows (weaj1.test.blackbox.random_testing.test_bk2.TestBK2Random.test_random_booking_windows) ... ok
+test_above_maximum_duration (weaj1.test.whitebox.condition_testing.test_bk2.TestBK2Conditions.test_above_maximum_duration) ... ok
+test_all_conditions_valid (weaj1.test.whitebox.condition_testing.test_bk2.TestBK2Conditions.test_all_conditions_valid) ... ok
+test_below_minimum_duration (weaj1.test.whitebox.condition_testing.test_bk2.TestBK2Conditions.test_below_minimum_duration) ... ok
+test_both_missing (weaj1.test.whitebox.condition_testing.test_bk2.TestBK2Conditions.test_both_missing) ... ok
+test_end_equals_start (weaj1.test.whitebox.condition_testing.test_bk2.TestBK2Conditions.test_end_equals_start) ... ok
+test_end_missing (weaj1.test.whitebox.condition_testing.test_bk2.TestBK2Conditions.test_end_missing) ... ok
+test_exceeds_advance_limit (weaj1.test.whitebox.condition_testing.test_bk2.TestBK2Conditions.test_exceeds_advance_limit) ... ok
+test_incorrect_end_format (weaj1.test.whitebox.condition_testing.test_bk2.TestBK2Conditions.test_incorrect_end_format) ... ok
+test_incorrect_start_format (weaj1.test.whitebox.condition_testing.test_bk2.TestBK2Conditions.test_incorrect_start_format) ... ok
+test_start_in_past (weaj1.test.whitebox.condition_testing.test_bk2.TestBK2Conditions.test_start_in_past) ... ok
+test_start_missing (weaj1.test.whitebox.condition_testing.test_bk2.TestBK2Conditions.test_start_missing) ... ok
+test_input_paths (weaj1.test.whitebox.symbolic.test_bk2.TestBK2Symbolic.test_input_paths) ... ok
+test_time_paths (weaj1.test.whitebox.symbolic.test_bk2.TestBK2Symbolic.test_time_paths) ... ok
+test_default_clock (weaj1.test.whitebox.concolic.test_bk2.TestBK2Concolic.test_default_clock) ... ok
+test_input_flips (weaj1.test.whitebox.concolic.test_bk2.TestBK2Concolic.test_input_flips) ... ok
+test_seed_and_time_flips (weaj1.test.whitebox.concolic.test_bk2.TestBK2Concolic.test_seed_and_time_flips) ... ok
+
+----------------------------------------------------------------------
+Ran 46 tests in 0.015s
+
+OK

@@ -1,0 +1,6 @@
+test_random_requests (weaj1.test.blackbox.random_testing.test_bk1.TestRandom.test_random_requests) ... ok
+
+----------------------------------------------------------------------
+Ran 1 test in 0.013s
+
+OK
