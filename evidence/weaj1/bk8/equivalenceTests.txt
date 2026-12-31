@@ -1,0 +1,11 @@
+test_invalid_details (weaj1.test.blackbox.equivalence_partitioning.test_bk8.TestBK8Equivalence.test_invalid_details) ... ok
+test_invalid_mileage (weaj1.test.blackbox.equivalence_partitioning.test_bk8.TestBK8Equivalence.test_invalid_mileage) ... ok
+test_invalid_status (weaj1.test.blackbox.equivalence_partitioning.test_bk8.TestBK8Equivalence.test_invalid_status) ... ok
+test_no_show_without_pricing (weaj1.test.blackbox.equivalence_partitioning.test_bk8.TestBK8Equivalence.test_no_show_without_pricing) ... ok
+test_unavailable_vehicle (weaj1.test.blackbox.equivalence_partitioning.test_bk8.TestBK8Equivalence.test_unavailable_vehicle) ... ok
+test_valid_collection (weaj1.test.blackbox.equivalence_partitioning.test_bk8.TestBK8Equivalence.test_valid_collection) ... ok
+
+----------------------------------------------------------------------
+Ran 6 tests in 0.025s
+
+OK

@@ -1,0 +1,9 @@
+test_fee_failure_releases_slot (weaj1.test.whitebox.condition_testing.test_bk8.TestBK8Condition.test_fee_failure_releases_slot) ... ok
+test_missing_vehicle_after_deadline (weaj1.test.whitebox.condition_testing.test_bk8.TestBK8Condition.test_missing_vehicle_after_deadline) ... ok
+test_stored_zero_price (weaj1.test.whitebox.condition_testing.test_bk8.TestBK8Condition.test_stored_zero_price) ... ok
+test_vehicle_conditions (weaj1.test.whitebox.condition_testing.test_bk8.TestBK8Condition.test_vehicle_conditions) ... ok
+
+----------------------------------------------------------------------
+Ran 4 tests in 0.027s
+
+OK

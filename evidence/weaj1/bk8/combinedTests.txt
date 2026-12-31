@@ -1,0 +1,37 @@
+test_collection_window (weaj1.test.blackbox.boundary_value.test_bk8.TestBK8Boundary.test_collection_window) ... ok
+test_short_booking_end (weaj1.test.blackbox.boundary_value.test_bk8.TestBK8Boundary.test_short_booking_end) ... ok
+test_starting_mileage (weaj1.test.blackbox.boundary_value.test_bk8.TestBK8Boundary.test_starting_mileage) ... ok
+test_collection_and_pricing (weaj1.test.blackbox.category_partition.test_bk8.TestBK8Category.test_collection_and_pricing) ... ok
+test_ids (weaj1.test.blackbox.category_partition.test_bk8.TestBK8Category.test_ids) ... ok
+test_mileage (weaj1.test.blackbox.category_partition.test_bk8.TestBK8Category.test_mileage) ... ok
+test_status (weaj1.test.blackbox.category_partition.test_bk8.TestBK8Category.test_status) ... ok
+test_time_and_vehicle (weaj1.test.blackbox.category_partition.test_bk8.TestBK8Category.test_time_and_vehicle) ... ok
+test_invalid_details (weaj1.test.blackbox.equivalence_partitioning.test_bk8.TestBK8Equivalence.test_invalid_details) ... ok
+test_invalid_mileage (weaj1.test.blackbox.equivalence_partitioning.test_bk8.TestBK8Equivalence.test_invalid_mileage) ... ok
+test_invalid_status (weaj1.test.blackbox.equivalence_partitioning.test_bk8.TestBK8Equivalence.test_invalid_status) ... ok
+test_no_show_without_pricing (weaj1.test.blackbox.equivalence_partitioning.test_bk8.TestBK8Equivalence.test_no_show_without_pricing) ... ok
+test_unavailable_vehicle (weaj1.test.blackbox.equivalence_partitioning.test_bk8.TestBK8Equivalence.test_unavailable_vehicle) ... ok
+test_valid_collection (weaj1.test.blackbox.equivalence_partitioning.test_bk8.TestBK8Equivalence.test_valid_collection) ... ok
+test_random_collections (weaj1.test.blackbox.random_testing.test_bk8.TestBK8Random.test_random_collections) ... ok
+test_fee_failure_releases_slot (weaj1.test.whitebox.condition_testing.test_bk8.TestBK8Condition.test_fee_failure_releases_slot) ... ok
+test_missing_vehicle_after_deadline (weaj1.test.whitebox.condition_testing.test_bk8.TestBK8Condition.test_missing_vehicle_after_deadline) ... ok
+test_stored_zero_price (weaj1.test.whitebox.condition_testing.test_bk8.TestBK8Condition.test_stored_zero_price) ... ok
+test_vehicle_conditions (weaj1.test.whitebox.condition_testing.test_bk8.TestBK8Condition.test_vehicle_conditions) ... ok
+test_access (weaj1.test.whitebox.symbolic.test_bk8.TestBK8Symbolic.test_access) ... ok
+test_at_end_without_price (weaj1.test.whitebox.symbolic.test_bk8.TestBK8Symbolic.test_at_end_without_price) ... ok
+test_collection_at_limit (weaj1.test.whitebox.symbolic.test_bk8.TestBK8Symbolic.test_collection_at_limit) ... ok
+test_late_with_stored_price (weaj1.test.whitebox.symbolic.test_bk8.TestBK8Symbolic.test_late_with_stored_price) ... ok
+test_missing_pricing (weaj1.test.whitebox.symbolic.test_bk8.TestBK8Symbolic.test_missing_pricing) ... ok
+test_missing_vehicle_and_price (weaj1.test.whitebox.symbolic.test_bk8.TestBK8Symbolic.test_missing_vehicle_and_price) ... ok
+test_status_and_time (weaj1.test.whitebox.symbolic.test_bk8.TestBK8Symbolic.test_status_and_time) ... ok
+test_vehicle_and_mileage (weaj1.test.whitebox.symbolic.test_bk8.TestBK8Symbolic.test_vehicle_and_mileage) ... ok
+test_booking_ends_at_limit (weaj1.test.whitebox.concolic.test_bk8.TestBK8Concolic.test_booking_ends_at_limit) ... ok
+test_calculated_price_failure (weaj1.test.whitebox.concolic.test_bk8.TestBK8Concolic.test_calculated_price_failure) ... ok
+test_one_second_late (weaj1.test.whitebox.concolic.test_bk8.TestBK8Concolic.test_one_second_late) ... ok
+test_seed (weaj1.test.whitebox.concolic.test_bk8.TestBK8Concolic.test_seed) ... ok
+test_stored_price_failure (weaj1.test.whitebox.concolic.test_bk8.TestBK8Concolic.test_stored_price_failure) ... ok
+
+----------------------------------------------------------------------
+Ran 32 tests in 0.102s
+
+OK

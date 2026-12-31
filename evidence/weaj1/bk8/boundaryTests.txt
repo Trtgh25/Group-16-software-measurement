@@ -1,0 +1,8 @@
+test_collection_window (weaj1.test.blackbox.boundary_value.test_bk8.TestBK8Boundary.test_collection_window) ... ok
+test_short_booking_end (weaj1.test.blackbox.boundary_value.test_bk8.TestBK8Boundary.test_short_booking_end) ... ok
+test_starting_mileage (weaj1.test.blackbox.boundary_value.test_bk8.TestBK8Boundary.test_starting_mileage) ... ok
+
+----------------------------------------------------------------------
+Ran 3 tests in 0.036s
+
+OK
