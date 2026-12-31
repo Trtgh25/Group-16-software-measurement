@@ -1,0 +1,10 @@
+test_booking_access (weaj1.test.whitebox.symbolic.test_bk5.TestBK5Symbolic.test_booking_access) ... ok
+test_changes (weaj1.test.whitebox.symbolic.test_bk5.TestBK5Symbolic.test_changes) ... ok
+test_pricing_errors (weaj1.test.whitebox.symbolic.test_bk5.TestBK5Symbolic.test_pricing_errors) ... ok
+test_success (weaj1.test.whitebox.symbolic.test_bk5.TestBK5Symbolic.test_success) ... ok
+test_vehicle (weaj1.test.whitebox.symbolic.test_bk5.TestBK5Symbolic.test_vehicle) ... ok
+
+----------------------------------------------------------------------
+Ran 5 tests in 0.016s
+
+OK

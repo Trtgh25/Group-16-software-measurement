@@ -1,0 +1,119 @@
+Test Case 1  		<error>
+   Booking ID :  Missing
+
+
+Test Case 2  		<error>
+   Booking ID :  Unknown
+
+
+Test Case 3  		<error>
+   Ownership :  Incorrect member
+
+
+Test Case 4  		<error>
+   Booking status :  Cancelled
+
+
+Test Case 5  		<error>
+   Booking status :  Completed
+
+
+Test Case 6  		<error>
+   Booking status :  Already started
+
+
+Test Case 7  		<error>
+   Booking changes :  Empty changes
+
+
+Test Case 8  		<error>
+   Booking changes :  Unsupported changes
+
+
+Test Case 9  		<error>
+   Vehicle :  Unavailable vehicle
+
+
+Test Case 10 		<error>
+   Vehicle :  Unknown vehicle
+
+
+Test Case 11 		<error>
+   Booking period :  Below minimum duration
+
+
+Test Case 12 		<error>
+   Booking period :  Above maximum duration
+
+
+Test Case 13 		<error>
+   Booking period :  Invalid date format
+
+
+Test Case 14 		<error>
+   Booking period :  Overlapping booking
+
+
+Test Case 15 		<error>
+   Pricing :  Failed calculation
+
+
+Test Case 16 		(Key = 1.1.1.1.1.1.1.)
+   Booking ID      :  Valid
+   Ownership       :  Correct member
+   Booking status  :  Upcoming confirmed
+   Booking changes :  Valid changes
+   Vehicle         :  Original vehicle
+   Booking period  :  Extended duration
+   Pricing         :  Successful calculation
+
+
+Test Case 17 		(Key = 1.1.1.1.1.2.1.)
+   Booking ID      :  Valid
+   Ownership       :  Correct member
+   Booking status  :  Upcoming confirmed
+   Booking changes :  Valid changes
+   Vehicle         :  Original vehicle
+   Booking period  :  Reduced duration
+   Pricing         :  Successful calculation
+
+
+Test Case 18 		(Key = 1.1.1.1.1.3.1.)
+   Booking ID      :  Valid
+   Ownership       :  Correct member
+   Booking status  :  Upcoming confirmed
+   Booking changes :  Valid changes
+   Vehicle         :  Original vehicle
+   Booking period  :  Different booking date
+   Pricing         :  Successful calculation
+
+
+Test Case 19 		(Key = 1.1.1.1.2.1.1.)
+   Booking ID      :  Valid
+   Ownership       :  Correct member
+   Booking status  :  Upcoming confirmed
+   Booking changes :  Valid changes
+   Vehicle         :  Different available vehicle
+   Booking period  :  Extended duration
+   Pricing         :  Successful calculation
+
+
+Test Case 20 		(Key = 1.1.1.1.2.2.1.)
+   Booking ID      :  Valid
+   Ownership       :  Correct member
+   Booking status  :  Upcoming confirmed
+   Booking changes :  Valid changes
+   Vehicle         :  Different available vehicle
+   Booking period  :  Reduced duration
+   Pricing         :  Successful calculation
+
+
+Test Case 21 		(Key = 1.1.1.1.2.3.1.)
+   Booking ID      :  Valid
+   Ownership       :  Correct member
+   Booking status  :  Upcoming confirmed
+   Booking changes :  Valid changes
+   Vehicle         :  Different available vehicle
+   Booking period  :  Different booking date
+   Pricing         :  Successful calculation
+

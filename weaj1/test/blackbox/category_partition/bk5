@@ -1,0 +1,32 @@
+Booking ID:
+  Valid.
+  Missing.[error]
+  Unknown.[error]
+Ownership:
+  Correct member.
+  Incorrect member.[error]
+Booking status:
+  Upcoming confirmed.
+  Cancelled.[error]
+  Completed.[error]
+  Already started.[error]
+Booking changes:
+  Valid changes.
+  Empty changes.[error]
+  Unsupported changes.[error]
+Vehicle:
+  Original vehicle.
+  Different available vehicle.
+  Unavailable vehicle.[error]
+  Unknown vehicle.[error]
+Booking period:
+  Extended duration.
+  Reduced duration.
+  Different booking date.
+  Below minimum duration.[error]
+  Above maximum duration.[error]
+  Invalid date format.[error]
+  Overlapping booking.[error]
+Pricing:
+  Successful calculation.
+  Failed calculation.[error]
