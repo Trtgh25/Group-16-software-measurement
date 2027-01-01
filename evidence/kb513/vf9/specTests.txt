@@ -1,0 +1,22 @@
+testAgeBoundary (kb513.test.blackbox.specBased.testCanRetireSpec.canRetireSpecTests.testAgeBoundary) ... ok
+testAlreadyRetired (kb513.test.blackbox.specBased.testCanRetireSpec.canRetireSpecTests.testAlreadyRetired) ... ok
+testBadBookingsFlag (kb513.test.blackbox.specBased.testCanRetireSpec.canRetireSpecTests.testBadBookingsFlag) ... ok
+testBadNumbers (kb513.test.blackbox.specBased.testCanRetireSpec.canRetireSpecTests.testBadNumbers) ... ok
+testElectricMileage (kb513.test.blackbox.specBased.testCanRetireSpec.canRetireSpecTests.testElectricMileage) ... ok
+testKeep (kb513.test.blackbox.specBased.testCanRetireSpec.canRetireSpecTests.testKeep) ... ok
+testMarketValue (kb513.test.blackbox.specBased.testCanRetireSpec.canRetireSpecTests.testMarketValue) ... ok
+testMileageBoundary (kb513.test.blackbox.specBased.testCanRetireSpec.canRetireSpecTests.testMileageBoundary) ... ok
+testOpenBookings (kb513.test.blackbox.specBased.testCanRetireSpec.canRetireSpecTests.testOpenBookings) ... ok
+testOtherStatuses (kb513.test.blackbox.specBased.testCanRetireSpec.canRetireSpecTests.testOtherStatuses) ... ok
+testReasonShowsRule (kb513.test.blackbox.specBased.testCanRetireSpec.canRetireSpecTests.testReasonShowsRule) ... ok
+testRepairBoundary (kb513.test.blackbox.specBased.testCanRetireSpec.canRetireSpecTests.testRepairBoundary) ... ok
+testRepairBoundaryPennies (kb513.test.blackbox.specBased.testCanRetireSpec.canRetireSpecTests.testRepairBoundaryPennies) ... ok
+testRetiredBeforeBookings (kb513.test.blackbox.specBased.testCanRetireSpec.canRetireSpecTests.testRetiredBeforeBookings) ... ok
+testSeveralRules (kb513.test.blackbox.specBased.testCanRetireSpec.canRetireSpecTests.testSeveralRules) ... ok
+
+----------------------------------------------------------------------
+Ran 15 tests in 0.003s
+
+OK
+
+Exit code: 0 (PASS)
