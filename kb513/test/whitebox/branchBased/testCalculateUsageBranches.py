@@ -57,6 +57,17 @@ class calculateUsageBranchTests(unittest.TestCase):
         self.assertEqual(usage(maintenance=40)["maintenance_flag"], True)
         self.assertEqual(usage(maintenance=10)["maintenance_flag"], False)
 
+    # Branch 2 true via the third operand of the helper: period is infinite
+    def testPeriodInfinite(self):
+        self.assertEqual(usage(period=float("inf"))["result"], "invalid")
+
+    # Decimal hours on the limits use the same branches as whole hours
+    def testDecimalLevels(self):
+        self.assertEqual(usage(booked=2.26, period=11.3)["result"], "normal")
+        self.assertEqual(usage(booked=9.04, period=11.3)["result"], "normal")
+        self.assertEqual(usage(booked=2.25, period=11.3)["result"], "underused")
+        self.assertEqual(usage(booked=9.05, period=11.3)["result"], "overused")
+
     # The reason shows the percentage
     def testReason(self):
         self.assertEqual(usage(booked=40)["reason"], "Booked 40.0% of the period.")

@@ -1,10 +1,12 @@
 testRandomBadHours (kb513.test.blackbox.randomBased.testCalculateUsageRandom.calculateUsageRandomTests.testRandomBadHours) ... ok
 testRandomBadPeriods (kb513.test.blackbox.randomBased.testCalculateUsageRandom.calculateUsageRandomTests.testRandomBadPeriods) ... ok
+testRandomDecimalHours (kb513.test.blackbox.randomBased.testCalculateUsageRandom.calculateUsageRandomTests.testRandomDecimalHours) ... ok
+testRandomExactLimitsDecimal (kb513.test.blackbox.randomBased.testCalculateUsageRandom.calculateUsageRandomTests.testRandomExactLimitsDecimal) ... ok
 testRandomNearLimits (kb513.test.blackbox.randomBased.testCalculateUsageRandom.calculateUsageRandomTests.testRandomNearLimits) ... ok
 testRandomVehicles (kb513.test.blackbox.randomBased.testCalculateUsageRandom.calculateUsageRandomTests.testRandomVehicles) ... ok
 
 ----------------------------------------------------------------------
-Ran 4 tests in 0.021s
+Ran 6 tests in 0.059s
 
 OK
 

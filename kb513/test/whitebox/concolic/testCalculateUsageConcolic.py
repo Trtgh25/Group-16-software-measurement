@@ -55,6 +55,21 @@ class calculateUsageConcolicTests(unittest.TestCase):
     def testC10FlipRetired(self):
         self.assertEqual(usage(status="retired"), "skipped")
 
+    # C11 flip "B * 100 >= 20 * P" from the seed, solved exactly at the limit with decimals:
+    # B * 100 = 20 * 11.3 = 226 -> B = 2.26 stays normal, so the flip needs B = 2.25
+    def testC11DecimalLowerEdge(self):
+        self.assertEqual(usage(booked=2.26, period=11.3), "normal")
+        self.assertEqual(usage(booked=2.25, period=11.3), "underused")
+
+    # C12 flip "B * 100 <= 80 * P" at the exact limit with decimals: B = 9.04 is normal, B = 9.05 flips it
+    def testC12DecimalUpperEdge(self):
+        self.assertEqual(usage(booked=9.04, period=11.3), "normal")
+        self.assertEqual(usage(booked=9.05, period=11.3), "overused")
+
+    # C13 flip "P is a good number" again, with the infinite case
+    def testC13FlipPeriodInfinite(self):
+        self.assertEqual(usage(period=float("inf")), "invalid")
+
 
 if __name__ == "__main__":
     unittest.main()

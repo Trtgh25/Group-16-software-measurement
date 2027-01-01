@@ -49,6 +49,16 @@ class calculateUsageSymbolicTests(unittest.TestCase):
                 self.assertEqual(calculate_usage("available", booked, 100, 31, 5)["maintenance_flag"], True)
                 self.assertEqual(calculate_usage("available", booked, 100, 30, 5)["maintenance_flag"], False)
 
+    # P5/P7 edge with decimal hours: B * 100 = 20 * P exactly (2.26 * 100 = 20 * 11.3)
+    def testDecimalEdgeOfP5AndP7(self):
+        self.assertEqual(calculate_usage("available", 2.26, 11.3, 0, 5)["result"], "normal")
+        self.assertEqual(calculate_usage("available", 2.25, 11.3, 0, 5)["result"], "underused")
+
+    # P6/P7 edge with decimal hours: B * 100 = 80 * P exactly (9.04 * 100 = 80 * 11.3)
+    def testDecimalEdgeOfP6AndP7(self):
+        self.assertEqual(calculate_usage("available", 9.04, 11.3, 0, 5)["result"], "normal")
+        self.assertEqual(calculate_usage("available", 9.05, 11.3, 0, 5)["result"], "overused")
+
 
 if __name__ == "__main__":
     unittest.main()

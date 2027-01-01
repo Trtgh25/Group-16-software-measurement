@@ -1,3 +1,5 @@
+testDecimalEdgeOfP5AndP7 (kb513.test.whitebox.symbolic.testCalculateUsageSymbolic.calculateUsageSymbolicTests.testDecimalEdgeOfP5AndP7) ... ok
+testDecimalEdgeOfP6AndP7 (kb513.test.whitebox.symbolic.testCalculateUsageSymbolic.calculateUsageSymbolicTests.testDecimalEdgeOfP6AndP7) ... ok
 testFlagOnEachLevel (kb513.test.whitebox.symbolic.testCalculateUsageSymbolic.calculateUsageSymbolicTests.testFlagOnEachLevel) ... ok
 testP1Retired (kb513.test.whitebox.symbolic.testCalculateUsageSymbolic.calculateUsageSymbolicTests.testP1Retired) ... ok
 testP2BadPeriod (kb513.test.whitebox.symbolic.testCalculateUsageSymbolic.calculateUsageSymbolicTests.testP2BadPeriod) ... ok
@@ -8,7 +10,7 @@ testP6Overused (kb513.test.whitebox.symbolic.testCalculateUsageSymbolic.calculat
 testP7Normal (kb513.test.whitebox.symbolic.testCalculateUsageSymbolic.calculateUsageSymbolicTests.testP7Normal) ... ok
 
 ----------------------------------------------------------------------
-Ran 8 tests in 0.001s
+Ran 10 tests in 0.002s
 
 OK
 

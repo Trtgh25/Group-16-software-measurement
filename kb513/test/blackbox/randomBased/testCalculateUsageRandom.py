@@ -3,6 +3,7 @@
 
 import random
 import unittest
+from fractions import Fraction
 
 from fleet.calculate_usage import calculate_usage
 
@@ -48,6 +49,32 @@ class calculateUsageRandomTests(unittest.TestCase):
             with self.subTest(sample=sample):
                 result = calculate_usage("available", booked, period, 0, 10)
                 self.assertEqual(result["result"], expected("available", booked, period, 0)[0])
+
+    def testRandomDecimalHours(self):
+        # hours with one or two decimals, checked with exact fractions so no rounding error in the oracle
+        for sample in range(500):
+            period = self.rng.randint(1, 5000) / 100
+            booked = self.rng.randint(0, int(period * 100)) / 100
+            maintenance = self.rng.randint(0, int(period * 100)) / 100
+            share = Fraction(str(booked)) / Fraction(str(period))
+            want = "underused" if share < Fraction(1, 5) else ("overused" if share > Fraction(4, 5) else "normal")
+            want_flag = Fraction(str(maintenance)) / Fraction(str(period)) > Fraction(3, 10)
+            with self.subTest(sample=sample, booked=booked, period=period):
+                result = calculate_usage("available", booked, period, maintenance, 10)
+                self.assertEqual(result["result"], want)
+                self.assertEqual(result["maintenance_flag"], want_flag)
+
+    def testRandomExactLimitsDecimal(self):
+        # build hours that are exactly 20%, 80% or 30% of the period
+        for sample in range(200):
+            period = self.rng.randint(5, 5000) / 100
+            scaled = int(round(period * 100))
+            if scaled % 5 != 0:
+                scaled = scaled - scaled % 5 + 5
+                period = scaled / 100
+            exact20 = float(Fraction(scaled, 5) / 100)
+            with self.subTest(sample=sample, period=period):
+                self.assertEqual(calculate_usage("available", exact20, period, 0, 10)["result"], "normal")
 
     def testRandomBadPeriods(self):
         for sample in range(40):

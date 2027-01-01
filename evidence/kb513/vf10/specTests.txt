@@ -1,5 +1,8 @@
 testBookedHours (kb513.test.blackbox.specBased.testCalculateUsageSpec.calculateUsageSpecTests.testBookedHours) ... ok
 testDaysInServiceIgnored (kb513.test.blackbox.specBased.testCalculateUsageSpec.calculateUsageSpecTests.testDaysInServiceIgnored) ... ok
+testDecimalHoursOnLimits (kb513.test.blackbox.specBased.testCalculateUsageSpec.calculateUsageSpecTests.testDecimalHoursOnLimits) ... ok
+testDecimalMaintenanceLimit (kb513.test.blackbox.specBased.testCalculateUsageSpec.calculateUsageSpecTests.testDecimalMaintenanceLimit) ... ok
+testInfiniteHours (kb513.test.blackbox.specBased.testCalculateUsageSpec.calculateUsageSpecTests.testInfiniteHours) ... ok
 testLevelBoundaries (kb513.test.blackbox.specBased.testCalculateUsageSpec.calculateUsageSpecTests.testLevelBoundaries) ... ok
 testMaintenanceBoundary (kb513.test.blackbox.specBased.testCalculateUsageSpec.calculateUsageSpecTests.testMaintenanceBoundary) ... ok
 testMaintenanceHours (kb513.test.blackbox.specBased.testCalculateUsageSpec.calculateUsageSpecTests.testMaintenanceHours) ... ok
@@ -11,7 +14,7 @@ testRetiredSkipped (kb513.test.blackbox.specBased.testCalculateUsageSpec.calcula
 testRetiredWithBadNumbers (kb513.test.blackbox.specBased.testCalculateUsageSpec.calculateUsageSpecTests.testRetiredWithBadNumbers) ... ok
 
 ----------------------------------------------------------------------
-Ran 11 tests in 0.002s
+Ran 14 tests in 0.004s
 
 OK
 

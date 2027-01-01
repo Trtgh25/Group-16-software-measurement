@@ -79,6 +79,30 @@ class calculateUsageSpecTests(unittest.TestCase):
                 self.assertEqual(usage(maintenance=hours)["result"], "invalid")
         self.assertEqual(usage(maintenance=100)["maintenance_flag"], True)
 
+    # Decimal hours: exactly 20%, 80% and 30% must not be hit by rounding errors
+    def testDecimalHoursOnLimits(self):
+        cases = [(2.26, 11.3, "normal"), (2.25, 11.3, "underused"), (2.27, 11.3, "normal"),
+                 (0.2, 1.0, "normal"), (0.7, 3.5, "normal"), (0.3, 1.5, "normal"),
+                 (9.04, 11.3, "normal"), (9.05, 11.3, "overused"), (0.8, 1.0, "normal"),
+                 (2.4, 3.0, "normal"), (2.41, 3.0, "overused")]
+        for booked, period, expected in cases:
+            with self.subTest(booked=booked, period=period):
+                self.assertEqual(usage(booked=booked, period=period)["result"], expected)
+
+    # Decimal hours for the maintenance limit (exactly 30% is not flagged)
+    def testDecimalMaintenanceLimit(self):
+        self.assertEqual(usage(period=11.3, booked=5, maintenance=3.39)["maintenance_flag"], False)
+        self.assertEqual(usage(period=11.3, booked=5, maintenance=3.4)["maintenance_flag"], True)
+        self.assertEqual(usage(period=0.3, booked=0.1, maintenance=0.09)["maintenance_flag"], False)
+        self.assertEqual(usage(period=0.7, booked=0.2, maintenance=0.21)["maintenance_flag"], False)
+
+    # Infinite hours are not valid numbers
+    def testInfiniteHours(self):
+        inf = float("inf")
+        for kwargs in [dict(period=inf), dict(booked=inf), dict(maintenance=inf)]:
+            with self.subTest(**kwargs):
+                self.assertEqual(usage(**kwargs)["result"], "invalid")
+
     # The days in service are not used by the story, so they make no difference
     def testDaysInServiceIgnored(self):
         self.assertEqual(usage(days=None)["result"], usage(days=1)["result"])

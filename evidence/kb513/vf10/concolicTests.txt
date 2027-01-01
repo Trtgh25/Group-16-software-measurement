@@ -8,9 +8,12 @@ testC07FlipBookedNumber (kb513.test.whitebox.concolic.testCalculateUsageConcolic
 testC08FlipPeriodZero (kb513.test.whitebox.concolic.testCalculateUsageConcolic.calculateUsageConcolicTests.testC08FlipPeriodZero) ... ok
 testC09FlipPeriodNumber (kb513.test.whitebox.concolic.testCalculateUsageConcolic.calculateUsageConcolicTests.testC09FlipPeriodNumber) ... ok
 testC10FlipRetired (kb513.test.whitebox.concolic.testCalculateUsageConcolic.calculateUsageConcolicTests.testC10FlipRetired) ... ok
+testC11DecimalLowerEdge (kb513.test.whitebox.concolic.testCalculateUsageConcolic.calculateUsageConcolicTests.testC11DecimalLowerEdge) ... ok
+testC12DecimalUpperEdge (kb513.test.whitebox.concolic.testCalculateUsageConcolic.calculateUsageConcolicTests.testC12DecimalUpperEdge) ... ok
+testC13FlipPeriodInfinite (kb513.test.whitebox.concolic.testCalculateUsageConcolic.calculateUsageConcolicTests.testC13FlipPeriodInfinite) ... ok
 
 ----------------------------------------------------------------------
-Ran 10 tests in 0.001s
+Ran 13 tests in 0.002s
 
 OK
 

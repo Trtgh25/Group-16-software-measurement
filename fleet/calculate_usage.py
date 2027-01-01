@@ -1,5 +1,9 @@
+from decimal import Decimal
+from math import isfinite
+
+
 def _is_good_number(value):
-    return type(value) in (int, float) and value >= 0
+    return type(value) in (int, float) and value >= 0 and isfinite(value)
 
 
 def calculate_usage(status, booked_hours, period_hours, maintenance_hours, days_in_service):
@@ -22,17 +26,22 @@ def calculate_usage(status, booked_hours, period_hours, maintenance_hours, days_
         return {"result": "invalid",
                 "reason": "Maintenance hours cannot be negative or more than the period."}
 
-    usage = booked_hours * 100 / period_hours
+    # Decimal(str(x)) keeps hours like 2.26 exact, so 2.26 of 11.3 is exactly 20%
+    booked = Decimal(str(booked_hours))
+    period = Decimal(str(period_hours))
+    maintenance = Decimal(str(maintenance_hours))
+
+    usage = float(booked * 100 / period)
 
     # compare without dividing so the 20% and 80% limits are exact
-    if booked_hours * 100 < 20 * period_hours:
+    if booked * 100 < 20 * period:
         level = "underused"
-    elif booked_hours * 100 > 80 * period_hours:
+    elif booked * 100 > 80 * period:
         level = "overused"
     else:
         level = "normal"
 
-    maintenanceFlag = maintenance_hours * 100 > 30 * period_hours
+    maintenanceFlag = maintenance * 100 > 30 * period
 
     return {"result": level, "reason": "Booked " + str(round(usage, 1)) + "% of the period.",
             "usage_percent": round(usage, 1), "maintenance_flag": maintenanceFlag}
