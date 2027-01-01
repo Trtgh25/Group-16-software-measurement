@@ -1,0 +1,18 @@
+testC01Seed (kb513.test.whitebox.concolic.testChangeStatusConcolic.changeStatusConcolicTests.testC01Seed) ... ok
+testC02FlipOutOfService (kb513.test.whitebox.concolic.testChangeStatusConcolic.changeStatusConcolicTests.testC02FlipOutOfService) ... ok
+testC03FlipInspection (kb513.test.whitebox.concolic.testChangeStatusConcolic.changeStatusConcolicTests.testC03FlipInspection) ... ok
+testC04FlipBooked (kb513.test.whitebox.concolic.testChangeStatusConcolic.changeStatusConcolicTests.testC04FlipBooked) ... ok
+testC05FlipMaintenance (kb513.test.whitebox.concolic.testChangeStatusConcolic.changeStatusConcolicTests.testC05FlipMaintenance) ... ok
+testC06FlipMaintenanceTarget (kb513.test.whitebox.concolic.testChangeStatusConcolic.changeStatusConcolicTests.testC06FlipMaintenanceTarget) ... ok
+testC07FlipRetired (kb513.test.whitebox.concolic.testChangeStatusConcolic.changeStatusConcolicTests.testC07FlipRetired) ... ok
+testC08FlipSame (kb513.test.whitebox.concolic.testChangeStatusConcolic.changeStatusConcolicTests.testC08FlipSame) ... ok
+testC09FlipNewKnown (kb513.test.whitebox.concolic.testChangeStatusConcolic.changeStatusConcolicTests.testC09FlipNewKnown) ... ok
+testC10FlipCurrentKnown (kb513.test.whitebox.concolic.testChangeStatusConcolic.changeStatusConcolicTests.testC10FlipCurrentKnown) ... ok
+testC11FlipBookedTarget (kb513.test.whitebox.concolic.testChangeStatusConcolic.changeStatusConcolicTests.testC11FlipBookedTarget) ... ok
+
+----------------------------------------------------------------------
+Ran 11 tests in 0.001s
+
+OK
+
+Exit code: 0 (PASS)
