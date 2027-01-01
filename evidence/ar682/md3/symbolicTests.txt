@@ -1,0 +1,20 @@
+testP10OlderNotLongEnough (ar682.test.whitebox.symbolic.testYearsHeldSymbolic.yearsHeldSymbolicTests.testP10OlderNotLongEnough) ... ok
+testP11SpecialUnderTwo (ar682.test.whitebox.symbolic.testYearsHeldSymbolic.yearsHeldSymbolicTests.testP11SpecialUnderTwo) ... ok
+testP12NormalUnderTwo (ar682.test.whitebox.symbolic.testYearsHeldSymbolic.yearsHeldSymbolicTests.testP12NormalUnderTwo) ... ok
+testP13AllCars (ar682.test.whitebox.symbolic.testYearsHeldSymbolic.yearsHeldSymbolicTests.testP13AllCars) ... ok
+testP1BadAge (ar682.test.whitebox.symbolic.testYearsHeldSymbolic.yearsHeldSymbolicTests.testP1BadAge) ... ok
+testP2BadToday (ar682.test.whitebox.symbolic.testYearsHeldSymbolic.yearsHeldSymbolicTests.testP2BadToday) ... ok
+testP3BadCategory (ar682.test.whitebox.symbolic.testYearsHeldSymbolic.yearsHeldSymbolicTests.testP3BadCategory) ... ok
+testP4NoIssueNoCode (ar682.test.whitebox.symbolic.testYearsHeldSymbolic.yearsHeldSymbolicTests.testP4NoIssueNoCode) ... ok
+testP5NoIssueWithCode (ar682.test.whitebox.symbolic.testYearsHeldSymbolic.yearsHeldSymbolicTests.testP5NoIssueWithCode) ... ok
+testP6IssueNotDate (ar682.test.whitebox.symbolic.testYearsHeldSymbolic.yearsHeldSymbolicTests.testP6IssueNotDate) ... ok
+testP7FutureIssue (ar682.test.whitebox.symbolic.testYearsHeldSymbolic.yearsHeldSymbolicTests.testP7FutureIssue) ... ok
+testP8IssuedTooYoung (ar682.test.whitebox.symbolic.testYearsHeldSymbolic.yearsHeldSymbolicTests.testP8IssuedTooYoung) ... ok
+testP9YoungNotLongEnough (ar682.test.whitebox.symbolic.testYearsHeldSymbolic.yearsHeldSymbolicTests.testP9YoungNotLongEnough) ... ok
+
+----------------------------------------------------------------------
+Ran 13 tests in 0.004s
+
+OK
+
+Exit code: 0 (PASS)
