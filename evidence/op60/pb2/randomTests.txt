@@ -1,0 +1,24 @@
+testRandomChargedMileage (testMileageRandom.mileageRandomTests.testRandomChargedMileage) ... ok
+testRandomInvalidEndTypes (testMileageRandom.mileageRandomTests.testRandomInvalidEndTypes) ... ok
+testRandomInvalidStartTypes (testMileageRandom.mileageRandomTests.testRandomInvalidStartTypes) ... ok
+testRandomNegativeReadings (testMileageRandom.mileageRandomTests.testRandomNegativeReadings) ... ok
+testRandomNonFiniteEndReadings (testMileageRandom.mileageRandomTests.testRandomNonFiniteEndReadings) ... ok
+testRandomNonFiniteStartReadings (testMileageRandom.mileageRandomTests.testRandomNonFiniteStartReadings) ... ok
+testRandomNonTextCategories (testMileageRandom.mileageRandomTests.testRandomNonTextCategories) ... ok
+testRandomReversedReadings (testMileageRandom.mileageRandomTests.testRandomReversedReadings) ... ok
+testRandomUnknownCategories (testMileageRandom.mileageRandomTests.testRandomUnknownCategories) ... ok
+testRandomWithinAllowance (testMileageRandom.mileageRandomTests.testRandomWithinAllowance) ... ok
+testRandomInvalidEndTypes (testPricingRandom.pricingRandomTests.testRandomInvalidEndTypes) ... ok
+testRandomInvalidStartTypes (testPricingRandom.pricingRandomTests.testRandomInvalidStartTypes) ... ok
+testRandomMixedTimeZones (testPricingRandom.pricingRandomTests.testRandomMixedTimeZones) ... ok
+testRandomNonPositiveDurations (testPricingRandom.pricingRandomTests.testRandomNonPositiveDurations) ... ok
+testRandomNonTextCategories (testPricingRandom.pricingRandomTests.testRandomNonTextCategories) ... ok
+testRandomShortBookings (testPricingRandom.pricingRandomTests.testRandomShortBookings) ... ok
+testRandomUnknownCategories (testPricingRandom.pricingRandomTests.testRandomUnknownCategories) ... ok
+testRandomValidPrices (testPricingRandom.pricingRandomTests.testRandomValidPrices) ... ok
+testRandomWholeHourBookings (testPricingRandom.pricingRandomTests.testRandomWholeHourBookings) ... ok
+
+----------------------------------------------------------------------
+Ran 19 tests in 0.024s
+
+OK

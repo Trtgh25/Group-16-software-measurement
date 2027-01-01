@@ -1,0 +1,27 @@
+testC01Seed (testMileageConcolic.mileageConcolicTests.testC01Seed) ... ok
+testC02FlipAllowance (testMileageConcolic.mileageConcolicTests.testC02FlipAllowance) ... ok
+testC03FlipReadingOrder (testMileageConcolic.mileageConcolicTests.testC03FlipReadingOrder) ... ok
+testC04FlipEndNonNegative (testMileageConcolic.mileageConcolicTests.testC04FlipEndNonNegative) ... ok
+testC05FlipStartNonNegative (testMileageConcolic.mileageConcolicTests.testC05FlipStartNonNegative) ... ok
+testC06FlipEndFinite (testMileageConcolic.mileageConcolicTests.testC06FlipEndFinite) ... ok
+testC07FlipStartFinite (testMileageConcolic.mileageConcolicTests.testC07FlipStartFinite) ... ok
+testC08FlipEndType (testMileageConcolic.mileageConcolicTests.testC08FlipEndType) ... ok
+testC09FlipStartType (testMileageConcolic.mileageConcolicTests.testC09FlipStartType) ... ok
+testC10FlipKnownCategory (testMileageConcolic.mileageConcolicTests.testC10FlipKnownCategory) ... ok
+testC11FlipCategoryType (testMileageConcolic.mileageConcolicTests.testC11FlipCategoryType) ... ok
+testC01WholeHourSeed (testPricingConcolic.pricingConcolicTests.testC01WholeHourSeed) ... ok
+testC02FlipCapCondition (testPricingConcolic.pricingConcolicTests.testC02FlipCapCondition) ... ok
+testC03FlipRoundingCondition (testPricingConcolic.pricingConcolicTests.testC03FlipRoundingCondition) ... ok
+testC04FlipCapAfterRounding (testPricingConcolic.pricingConcolicTests.testC04FlipCapAfterRounding) ... ok
+testC05FlipMinimumDurationCondition (testPricingConcolic.pricingConcolicTests.testC05FlipMinimumDurationCondition) ... ok
+testC06FlipPositiveDurationCondition (testPricingConcolic.pricingConcolicTests.testC06FlipPositiveDurationCondition) ... ok
+testC07FlipCategoryTypeCondition (testPricingConcolic.pricingConcolicTests.testC07FlipCategoryTypeCondition) ... ok
+testC08FlipKnownCategoryCondition (testPricingConcolic.pricingConcolicTests.testC08FlipKnownCategoryCondition) ... ok
+testC09FlipStartTypeCondition (testPricingConcolic.pricingConcolicTests.testC09FlipStartTypeCondition) ... ok
+testC10FlipEndTypeCondition (testPricingConcolic.pricingConcolicTests.testC10FlipEndTypeCondition) ... ok
+testC11FlipTimeZoneCompatibility (testPricingConcolic.pricingConcolicTests.testC11FlipTimeZoneCompatibility) ... ok
+
+----------------------------------------------------------------------
+Ran 22 tests in 0.033s
+
+OK
