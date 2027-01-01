@@ -5,9 +5,10 @@ testP3BadFlag (kb513.test.whitebox.symbolic.testCanRetireSymbolic.canRetireSymbo
 testP4Retired (kb513.test.whitebox.symbolic.testCanRetireSymbolic.canRetireSymbolicTests.testP4Retired) ... ok
 testP5Bookings (kb513.test.whitebox.symbolic.testCanRetireSymbolic.canRetireSymbolicTests.testP5Bookings) ... ok
 testP6toP13 (kb513.test.whitebox.symbolic.testCanRetireSymbolic.canRetireSymbolicTests.testP6toP13) ... ok
+testRepairRuleEdgeInPennies (kb513.test.whitebox.symbolic.testCanRetireSymbolic.canRetireSymbolicTests.testRepairRuleEdgeInPennies) ... ok
 
 ----------------------------------------------------------------------
-Ran 7 tests in 0.001s
+Ran 8 tests in 0.002s
 
 OK
 

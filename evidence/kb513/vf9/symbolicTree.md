@@ -16,7 +16,7 @@ B is True?                            -> P5 rejected
 otherwise three rules, each true or false:
   age rule      A > 12
   mileage rule  M > L
-  repair rule   R * 10 > V * 6   (repair cost more than 60% of the value)
+  repair rule   R * 10 > V * 6   (repair cost more than 60% of the value, worked out with Decimal so pennies are exact)
   any rule true -> retire (reason lists the rules), none true -> keep
 ```
 
@@ -40,6 +40,6 @@ otherwise three rules, each true or false:
 
 The electric check only changes L (150000 to 200000), so it does not add paths, but it is tested separately.
 
-Cyclomatic complexity: 10 `if` decisions + 4 `and`/`or` operators = 14 decisions, so complexity = 15.
+Cyclomatic complexity: 10 `if` decisions + 3 `and`/`or` operators = 13 decisions, so complexity = 14 (this matches the radon report).
 
 Tests: `testCanRetireSymbolic.py` has P1 to P5 and a loop over P6 to P13.

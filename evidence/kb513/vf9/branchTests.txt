@@ -7,13 +7,14 @@ testBookings (kb513.test.whitebox.branchBased.testCanRetireBranches.canRetireBra
 testElectric (kb513.test.whitebox.branchBased.testCanRetireBranches.canRetireBranchTests.testElectric) ... ok
 testMileageRule (kb513.test.whitebox.branchBased.testCanRetireBranches.canRetireBranchTests.testMileageRule) ... ok
 testRepairRule (kb513.test.whitebox.branchBased.testCanRetireBranches.canRetireBranchTests.testRepairRule) ... ok
+testRepairRulePennies (kb513.test.whitebox.branchBased.testCanRetireBranches.canRetireBranchTests.testRepairRulePennies) ... ok
 testRetired (kb513.test.whitebox.branchBased.testCanRetireBranches.canRetireBranchTests.testRetired) ... ok
 testRulesOrNone (kb513.test.whitebox.branchBased.testCanRetireBranches.canRetireBranchTests.testRulesOrNone) ... ok
 testValueNotNumber (kb513.test.whitebox.branchBased.testCanRetireBranches.canRetireBranchTests.testValueNotNumber) ... ok
 testValueZero (kb513.test.whitebox.branchBased.testCanRetireBranches.canRetireBranchTests.testValueZero) ... ok
 
 ----------------------------------------------------------------------
-Ran 13 tests in 0.001s
+Ran 14 tests in 0.001s
 
 OK
 

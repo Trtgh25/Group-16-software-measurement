@@ -52,6 +52,12 @@ class canRetireSymbolicTests(unittest.TestCase):
                         self.assertEqual("60%" in result["reason"], repairRule)
                     number += 1
 
+    # P6 and P7 again at the exact edge of the repair rule, using pennies:
+    # R * 10 = V * 6 is false for the rule (keep), and one penny more makes it true (retire)
+    def testRepairRuleEdgeInPennies(self):
+        self.assertEqual(can_retire(5, 50000, "petrol", 6000.09, 10000.15, "available", False)["result"], "keep")
+        self.assertEqual(can_retire(5, 50000, "petrol", 6000.10, 10000.15, "available", False)["result"], "retire")
+
     # The mileage rule when L is 200000 (F is electric)
     def testElectricLimit(self):
         self.assertEqual(can_retire(5, 160000, "electric", 100, 10000, "available", False)["result"], "keep")

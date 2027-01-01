@@ -39,6 +39,16 @@ class canRetireRandomTests(unittest.TestCase):
                 self.assertEqual(result["result"],
                                  expected(age, mileage, fuel, repair, value, status, bookings))
 
+    def testRandomPennies(self):
+        # Values and repair costs in whole pennies, with the answer worked out in whole pennies
+        for sample in range(400):
+            valuePence = self.rng.randint(100, 5000000)
+            repairPence = max(0, (valuePence * 6) // 10 + self.rng.randint(-3, 3))
+            with self.subTest(sample=sample, valuePence=valuePence, repairPence=repairPence):
+                result = can_retire(5, 1000, "petrol", repairPence / 100, valuePence / 100, "available", False)
+                moreThanSixty = repairPence * 10 > valuePence * 6
+                self.assertEqual(result["result"], "retire" if moreThanSixty else "keep")
+
     def testRandomBadNumbers(self):
         for sample in range(60):
             bad = self.rng.choice([-self.rng.randint(1, 500), "100", None, [4]])

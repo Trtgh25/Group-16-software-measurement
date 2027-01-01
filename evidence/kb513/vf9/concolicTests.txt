@@ -11,9 +11,10 @@ testC10FlipValueType (kb513.test.whitebox.concolic.testCanRetireConcolic.canReti
 testC11FlipRepairNumber (kb513.test.whitebox.concolic.testCanRetireConcolic.canRetireConcolicTests.testC11FlipRepairNumber) ... ok
 testC12FlipMileageNumber (kb513.test.whitebox.concolic.testCanRetireConcolic.canRetireConcolicTests.testC12FlipMileageNumber) ... ok
 testC13FlipAgeNumber (kb513.test.whitebox.concolic.testCanRetireConcolic.canRetireConcolicTests.testC13FlipAgeNumber) ... ok
+testC14RepairEdgePennies (kb513.test.whitebox.concolic.testCanRetireConcolic.canRetireConcolicTests.testC14RepairEdgePennies) ... ok
 
 ----------------------------------------------------------------------
-Ran 13 tests in 0.001s
+Ran 14 tests in 0.002s
 
 OK
 

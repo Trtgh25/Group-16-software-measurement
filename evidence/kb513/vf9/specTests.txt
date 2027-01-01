@@ -10,11 +10,12 @@ testOpenBookings (kb513.test.blackbox.specBased.testCanRetireSpec.canRetireSpecT
 testOtherStatuses (kb513.test.blackbox.specBased.testCanRetireSpec.canRetireSpecTests.testOtherStatuses) ... ok
 testReasonShowsRule (kb513.test.blackbox.specBased.testCanRetireSpec.canRetireSpecTests.testReasonShowsRule) ... ok
 testRepairBoundary (kb513.test.blackbox.specBased.testCanRetireSpec.canRetireSpecTests.testRepairBoundary) ... ok
+testRepairBoundaryPennies (kb513.test.blackbox.specBased.testCanRetireSpec.canRetireSpecTests.testRepairBoundaryPennies) ... ok
 testRetiredBeforeBookings (kb513.test.blackbox.specBased.testCanRetireSpec.canRetireSpecTests.testRetiredBeforeBookings) ... ok
 testSeveralRules (kb513.test.blackbox.specBased.testCanRetireSpec.canRetireSpecTests.testSeveralRules) ... ok
 
 ----------------------------------------------------------------------
-Ran 14 tests in 0.002s
+Ran 15 tests in 0.003s
 
 OK
 

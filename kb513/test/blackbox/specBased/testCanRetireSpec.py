@@ -50,6 +50,16 @@ class canRetireSpecTests(unittest.TestCase):
                 self.assertEqual(retire(repair=repair)["result"], expected)
 
     # The reason says which rule caused the result
+    # Boundary with pennies: exactly 60% must be kept, one penny more must be retired
+    # (regression test: 6000.09 on 10000.15 used to be wrongly retired because of float rounding)
+    def testRepairBoundaryPennies(self):
+        cases = [(6000.08, "keep"), (6000.09, "keep"), (6000.10, "retire"), (6000.11, "retire")]
+        for repair, expected in cases:
+            with self.subTest(repair=repair):
+                self.assertEqual(retire(repair=repair, value=10000.15)["result"], expected)
+        self.assertEqual(retire(repair=0.6, value=1)["result"], "keep")
+        self.assertEqual(retire(repair=0.61, value=1)["result"], "retire")
+
     def testReasonShowsRule(self):
         self.assertIn("12 years", retire(age=13)["reason"])
         self.assertIn("150000 miles", retire(mileage=160000)["reason"])

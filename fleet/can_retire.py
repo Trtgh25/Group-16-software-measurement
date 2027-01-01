@@ -1,3 +1,5 @@
+from decimal import Decimal
+
 AGE_LIMIT = 12
 MILEAGE_LIMIT = 150000
 ELECTRIC_MILEAGE_LIMIT = 200000
@@ -38,8 +40,9 @@ def can_retire(age_years, mileage, fuel, repair_cost, market_value, status, has_
     if mileage > mileageLimit:
         rules.append("Mileage is over " + str(mileageLimit) + " miles.")
 
-    # repair cost more than 60% of the value (kept as whole-number maths)
-    if repair_cost * 10 > market_value * 6:
+    # repair cost more than 60% of the value. Decimal is used so that pennies are exact
+    # (6000.09 on 10000.15 is exactly 60%, and normal floats get this wrong)
+    if Decimal(str(repair_cost)) * 10 > Decimal(str(market_value)) * 6:
         rules.append("Repair cost is more than 60% of its value.")
 
     if rules:

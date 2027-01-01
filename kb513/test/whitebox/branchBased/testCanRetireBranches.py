@@ -65,6 +65,11 @@ class canRetireBranchTests(unittest.TestCase):
         self.assertEqual(retire(repair=7000)["reason"], "Repair cost is more than 60% of its value.")
         self.assertEqual(retire(repair=6000)["result"], "keep")
 
+    # Repair rule at exactly 60% with pennies (regression test for float rounding)
+    def testRepairRulePennies(self):
+        self.assertEqual(retire(repair=6000.09, value=10000.15)["result"], "keep")
+        self.assertEqual(retire(repair=6000.10, value=10000.15)["result"], "retire")
+
     # Final branch: some rule applies, or none does
     def testRulesOrNone(self):
         self.assertEqual(retire(age=14)["result"], "retire")

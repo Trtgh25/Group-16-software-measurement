@@ -24,6 +24,12 @@ class canRetireConcolicTests(unittest.TestCase):
     def testC02FlipRepair(self):
         self.assertEqual(retire(repair=7000), "retire")
 
+    # C14 from C02 solve "R * 10 > V * 6" again at its edge with pennies: V = 10000.15 gives
+    # V * 6 = 60000.90, so R = 6000.09 keeps and R = 6000.10 retires
+    def testC14RepairEdgePennies(self):
+        self.assertEqual(retire(repair=6000.09, value=10000.15), "keep")
+        self.assertEqual(retire(repair=6000.10, value=10000.15), "retire")
+
     # C03 flip "M <= 150000" -> M = 160,000
     def testC03FlipMileage(self):
         self.assertEqual(retire(mileage=160000), "retire")
