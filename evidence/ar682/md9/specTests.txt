@@ -1,0 +1,14 @@
+testAccountStatuses (ar682.test.blackbox.specBased.testCollectionSpec.collectionSpecTests.testAccountStatuses) ... ok
+testCleared (ar682.test.blackbox.specBased.testCollectionSpec.collectionSpecTests.testCleared) ... ok
+testEveryReasonListed (ar682.test.blackbox.specBased.testCollectionSpec.collectionSpecTests.testEveryReasonListed) ... ok
+testInvalidInputs (ar682.test.blackbox.specBased.testCollectionSpec.collectionSpecTests.testInvalidInputs) ... ok
+testReportAbusiveFlag (ar682.test.blackbox.specBased.testCollectionSpec.collectionSpecTests.testReportAbusiveFlag) ... ok
+testRestrictedProfession (ar682.test.blackbox.specBased.testCollectionSpec.collectionSpecTests.testRestrictedProfession) ... ok
+testSingleRefusals (ar682.test.blackbox.specBased.testCollectionSpec.collectionSpecTests.testSingleRefusals) ... ok
+
+----------------------------------------------------------------------
+Ran 7 tests in 0.004s
+
+OK
+
+Exit code: 0 (PASS)

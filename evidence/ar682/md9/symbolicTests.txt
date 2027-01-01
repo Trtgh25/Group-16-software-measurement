@@ -1,0 +1,13 @@
+testP10Restricted (ar682.test.whitebox.symbolic.testCollectionSymbolic.collectionSymbolicTests.testP10Restricted) ... ok
+testP11Cleared (ar682.test.whitebox.symbolic.testCollectionSymbolic.collectionSymbolicTests.testP11Cleared) ... ok
+testP1NotBoolean (ar682.test.whitebox.symbolic.testCollectionSymbolic.collectionSymbolicTests.testP1NotBoolean) ... ok
+testP2BadStatus (ar682.test.whitebox.symbolic.testCollectionSymbolic.collectionSymbolicTests.testP2BadStatus) ... ok
+testP3toP8SingleRefusal (ar682.test.whitebox.symbolic.testCollectionSymbolic.collectionSymbolicTests.testP3toP8SingleRefusal) ... ok
+testP9AllRefusals (ar682.test.whitebox.symbolic.testCollectionSymbolic.collectionSymbolicTests.testP9AllRefusals) ... ok
+
+----------------------------------------------------------------------
+Ran 6 tests in 0.002s
+
+OK
+
+Exit code: 0 (PASS)
