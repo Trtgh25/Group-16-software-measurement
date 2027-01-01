@@ -1,0 +1,12 @@
+testRandomBadValues (ar682.test.blackbox.randomBased.testLicenceRandom.licenceRandomTests.testRandomBadValues) ... ok
+testRandomDatesAndTransmissions (ar682.test.blackbox.randomBased.testLicenceRandom.licenceRandomTests.testRandomDatesAndTransmissions) ... ok
+testRandomMissingField (ar682.test.blackbox.randomBased.testLicenceRandom.licenceRandomTests.testRandomMissingField) ... ok
+testRandomRejectionReasons (ar682.test.blackbox.randomBased.testLicenceRandom.licenceRandomTests.testRandomRejectionReasons) ... ok
+testRandomRentalEndBeforeStart (ar682.test.blackbox.randomBased.testLicenceRandom.licenceRandomTests.testRandomRentalEndBeforeStart) ... ok
+
+----------------------------------------------------------------------
+Ran 5 tests in 0.004s
+
+OK
+
+Exit code: 0 (PASS)
