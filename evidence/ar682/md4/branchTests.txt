@@ -1,0 +1,18 @@
+testBadAge (ar682.test.whitebox.branchBased.testPointsBranches.pointsBranchTests.testBadAge) ... ok
+testBlankCode (ar682.test.whitebox.branchBased.testPointsBranches.pointsBranchTests.testBlankCode) ... ok
+testDvlaNotBoolean (ar682.test.whitebox.branchBased.testPointsBranches.pointsBranchTests.testDvlaNotBoolean) ... ok
+testEndorsementsNotList (ar682.test.whitebox.branchBased.testPointsBranches.pointsBranchTests.testEndorsementsNotList) ... ok
+testLowPoints (ar682.test.whitebox.branchBased.testPointsBranches.pointsBranchTests.testLowPoints) ... ok
+testMediumPoints (ar682.test.whitebox.branchBased.testPointsBranches.pointsBranchTests.testMediumPoints) ... ok
+testNegativePoints (ar682.test.whitebox.branchBased.testPointsBranches.pointsBranchTests.testNegativePoints) ... ok
+testNinePoints (ar682.test.whitebox.branchBased.testPointsBranches.pointsBranchTests.testNinePoints) ... ok
+testNoDvlaCode (ar682.test.whitebox.branchBased.testPointsBranches.pointsBranchTests.testNoDvlaCode) ... ok
+testSeriousEndorsement (ar682.test.whitebox.branchBased.testPointsBranches.pointsBranchTests.testSeriousEndorsement) ... ok
+testYoungSevenPoints (ar682.test.whitebox.branchBased.testPointsBranches.pointsBranchTests.testYoungSevenPoints) ... ok
+
+----------------------------------------------------------------------
+Ran 11 tests in 0.003s
+
+OK
+
+Exit code: 0 (PASS)

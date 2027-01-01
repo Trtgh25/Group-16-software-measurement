@@ -1,0 +1,18 @@
+testP10AllCars (ar682.test.whitebox.symbolic.testPointsSymbolic.pointsSymbolicTests.testP10AllCars) ... ok
+testP11NormalCarsOnly (ar682.test.whitebox.symbolic.testPointsSymbolic.pointsSymbolicTests.testP11NormalCarsOnly) ... ok
+testP1BadAge (ar682.test.whitebox.symbolic.testPointsSymbolic.pointsSymbolicTests.testP1BadAge) ... ok
+testP2DvlaNotBoolean (ar682.test.whitebox.symbolic.testPointsSymbolic.pointsSymbolicTests.testP2DvlaNotBoolean) ... ok
+testP3EndorsementsNotList (ar682.test.whitebox.symbolic.testPointsSymbolic.pointsSymbolicTests.testP3EndorsementsNotList) ... ok
+testP4BadCode (ar682.test.whitebox.symbolic.testPointsSymbolic.pointsSymbolicTests.testP4BadCode) ... ok
+testP5NoDvla (ar682.test.whitebox.symbolic.testPointsSymbolic.pointsSymbolicTests.testP5NoDvla) ... ok
+testP6BadPoints (ar682.test.whitebox.symbolic.testPointsSymbolic.pointsSymbolicTests.testP6BadPoints) ... ok
+testP7Serious (ar682.test.whitebox.symbolic.testPointsSymbolic.pointsSymbolicTests.testP7Serious) ... ok
+testP8NinePlus (ar682.test.whitebox.symbolic.testPointsSymbolic.pointsSymbolicTests.testP8NinePlus) ... ok
+testP9YoungSevenPlus (ar682.test.whitebox.symbolic.testPointsSymbolic.pointsSymbolicTests.testP9YoungSevenPlus) ... ok
+
+----------------------------------------------------------------------
+Ran 11 tests in 0.003s
+
+OK
+
+Exit code: 0 (PASS)

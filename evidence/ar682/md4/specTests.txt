@@ -1,0 +1,16 @@
+testAgeBoundary (ar682.test.blackbox.specBased.testPointsSpec.pointsSpecTests.testAgeBoundary) ... ok
+testInvalidEndorsements (ar682.test.blackbox.specBased.testPointsSpec.pointsSpecTests.testInvalidEndorsements) ... ok
+testInvalidInputs (ar682.test.blackbox.specBased.testPointsSpec.pointsSpecTests.testInvalidInputs) ... ok
+testInvalidPoints (ar682.test.blackbox.specBased.testPointsSpec.pointsSpecTests.testInvalidPoints) ... ok
+testMinorEndorsements (ar682.test.blackbox.specBased.testPointsSpec.pointsSpecTests.testMinorEndorsements) ... ok
+testNoDvlaCode (ar682.test.blackbox.specBased.testPointsSpec.pointsSpecTests.testNoDvlaCode) ... ok
+testPointBoundariesOlderDriver (ar682.test.blackbox.specBased.testPointsSpec.pointsSpecTests.testPointBoundariesOlderDriver) ... ok
+testPointBoundariesYoungDriver (ar682.test.blackbox.specBased.testPointsSpec.pointsSpecTests.testPointBoundariesYoungDriver) ... ok
+testSeriousEndorsements (ar682.test.blackbox.specBased.testPointsSpec.pointsSpecTests.testSeriousEndorsements) ... ok
+
+----------------------------------------------------------------------
+Ran 9 tests in 0.004s
+
+OK
+
+Exit code: 0 (PASS)
