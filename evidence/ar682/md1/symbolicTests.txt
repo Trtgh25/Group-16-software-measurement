@@ -1,0 +1,16 @@
+testP1Missing (ar682.test.whitebox.symbolic.testAgeSymbolic.ageSymbolicTests.testP1Missing) ... ok
+testP2NotANumber (ar682.test.whitebox.symbolic.testAgeSymbolic.ageSymbolicTests.testP2NotANumber) ... ok
+testP3NotWhole (ar682.test.whitebox.symbolic.testAgeSymbolic.ageSymbolicTests.testP3NotWhole) ... ok
+testP4Negative (ar682.test.whitebox.symbolic.testAgeSymbolic.ageSymbolicTests.testP4Negative) ... ok
+testP5TooHigh (ar682.test.whitebox.symbolic.testAgeSymbolic.ageSymbolicTests.testP5TooHigh) ... ok
+testP6Rejected (ar682.test.whitebox.symbolic.testAgeSymbolic.ageSymbolicTests.testP6Rejected) ... ok
+testP7YoungDriver (ar682.test.whitebox.symbolic.testAgeSymbolic.ageSymbolicTests.testP7YoungDriver) ... ok
+testP8Under30 (ar682.test.whitebox.symbolic.testAgeSymbolic.ageSymbolicTests.testP8Under30) ... ok
+testP9AllCars (ar682.test.whitebox.symbolic.testAgeSymbolic.ageSymbolicTests.testP9AllCars) ... ok
+
+----------------------------------------------------------------------
+Ran 9 tests in 0.001s
+
+OK
+
+Exit code: 0 (PASS)
