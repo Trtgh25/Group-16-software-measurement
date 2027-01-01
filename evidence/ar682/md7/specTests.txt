@@ -1,0 +1,17 @@
+testApproved (ar682.test.blackbox.specBased.testAdditionalDriverSpec.additionalDriverSpecTests.testApproved) ... ok
+testDriverFailsChecks (ar682.test.blackbox.specBased.testAdditionalDriverSpec.additionalDriverSpecTests.testDriverFailsChecks) ... ok
+testDriverLimit (ar682.test.blackbox.specBased.testAdditionalDriverSpec.additionalDriverSpecTests.testDriverLimit) ... ok
+testDuplicates (ar682.test.blackbox.specBased.testAdditionalDriverSpec.additionalDriverSpecTests.testDuplicates) ... ok
+testInvalidInputs (ar682.test.blackbox.specBased.testAdditionalDriverSpec.additionalDriverSpecTests.testInvalidInputs) ... ok
+testMainRenterStatus (ar682.test.blackbox.specBased.testAdditionalDriverSpec.additionalDriverSpecTests.testMainRenterStatus) ... ok
+testMissingDetails (ar682.test.blackbox.specBased.testAdditionalDriverSpec.additionalDriverSpecTests.testMissingDetails) ... ok
+testNotMainRenter (ar682.test.blackbox.specBased.testAdditionalDriverSpec.additionalDriverSpecTests.testNotMainRenter) ... ok
+testRentalStarted (ar682.test.blackbox.specBased.testAdditionalDriverSpec.additionalDriverSpecTests.testRentalStarted) ... ok
+testRestrictedDriver (ar682.test.blackbox.specBased.testAdditionalDriverSpec.additionalDriverSpecTests.testRestrictedDriver) ... ok
+
+----------------------------------------------------------------------
+Ran 10 tests in 0.003s
+
+OK
+
+Exit code: 0 (PASS)

@@ -1,0 +1,10 @@
+testRandomDuplicates (ar682.test.blackbox.randomBased.testAdditionalDriverRandom.additionalDriverRandomTests.testRandomDuplicates) ... ok
+testRandomInvalidInputs (ar682.test.blackbox.randomBased.testAdditionalDriverRandom.additionalDriverRandomTests.testRandomInvalidInputs) ... ok
+testRandomRequests (ar682.test.blackbox.randomBased.testAdditionalDriverRandom.additionalDriverRandomTests.testRandomRequests) ... ok
+
+----------------------------------------------------------------------
+Ran 3 tests in 0.008s
+
+OK
+
+Exit code: 0 (PASS)
