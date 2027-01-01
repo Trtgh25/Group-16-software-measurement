@@ -1,0 +1,10 @@
+testRandomBadTypes (ar682.test.blackbox.randomBased.testAccountStatusRandom.accountStatusRandomTests.testRandomBadTypes) ... ok
+testRandomHistories (ar682.test.blackbox.randomBased.testAccountStatusRandom.accountStatusRandomTests.testRandomHistories) ... ok
+testRandomNegativeCounts (ar682.test.blackbox.randomBased.testAccountStatusRandom.accountStatusRandomTests.testRandomNegativeCounts) ... ok
+
+----------------------------------------------------------------------
+Ran 3 tests in 0.005s
+
+OK
+
+Exit code: 0 (PASS)

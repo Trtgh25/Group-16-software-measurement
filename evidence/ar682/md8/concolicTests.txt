@@ -1,0 +1,16 @@
+testC01Seed (ar682.test.whitebox.concolic.testAccountStatusConcolic.accountStatusConcolicTests.testC01Seed) ... ok
+testC02FlipWarning (ar682.test.whitebox.concolic.testAccountStatusConcolic.accountStatusConcolicTests.testC02FlipWarning) ... ok
+testC03FlipTwoAndTwo (ar682.test.whitebox.concolic.testAccountStatusConcolic.accountStatusConcolicTests.testC03FlipTwoAndTwo) ... ok
+testC04FlipThree (ar682.test.whitebox.concolic.testAccountStatusConcolic.accountStatusConcolicTests.testC04FlipThree) ... ok
+testC05FlipOwes (ar682.test.whitebox.concolic.testAccountStatusConcolic.accountStatusConcolicTests.testC05FlipOwes) ... ok
+testC06FlipAbusive (ar682.test.whitebox.concolic.testAccountStatusConcolic.accountStatusConcolicTests.testC06FlipAbusive) ... ok
+testC07FlipBooleans (ar682.test.whitebox.concolic.testAccountStatusConcolic.accountStatusConcolicTests.testC07FlipBooleans) ... ok
+testC08FlipNegative (ar682.test.whitebox.concolic.testAccountStatusConcolic.accountStatusConcolicTests.testC08FlipNegative) ... ok
+testC09FlipWhole (ar682.test.whitebox.concolic.testAccountStatusConcolic.accountStatusConcolicTests.testC09FlipWhole) ... ok
+
+----------------------------------------------------------------------
+Ran 9 tests in 0.002s
+
+OK
+
+Exit code: 0 (PASS)

@@ -1,0 +1,16 @@
+testP1NotWhole (ar682.test.whitebox.symbolic.testAccountStatusSymbolic.accountStatusSymbolicTests.testP1NotWhole) ... ok
+testP2Negative (ar682.test.whitebox.symbolic.testAccountStatusSymbolic.accountStatusSymbolicTests.testP2Negative) ... ok
+testP3NotBoolean (ar682.test.whitebox.symbolic.testAccountStatusSymbolic.accountStatusSymbolicTests.testP3NotBoolean) ... ok
+testP4Banned (ar682.test.whitebox.symbolic.testAccountStatusSymbolic.accountStatusSymbolicTests.testP4Banned) ... ok
+testP5Owes (ar682.test.whitebox.symbolic.testAccountStatusSymbolic.accountStatusSymbolicTests.testP5Owes) ... ok
+testP6ThreeOrMore (ar682.test.whitebox.symbolic.testAccountStatusSymbolic.accountStatusSymbolicTests.testP6ThreeOrMore) ... ok
+testP7TwoAndTwo (ar682.test.whitebox.symbolic.testAccountStatusSymbolic.accountStatusSymbolicTests.testP7TwoAndTwo) ... ok
+testP8Warning (ar682.test.whitebox.symbolic.testAccountStatusSymbolic.accountStatusSymbolicTests.testP8Warning) ... ok
+testP9Active (ar682.test.whitebox.symbolic.testAccountStatusSymbolic.accountStatusSymbolicTests.testP9Active) ... ok
+
+----------------------------------------------------------------------
+Ran 9 tests in 0.002s
+
+OK
+
+Exit code: 0 (PASS)
