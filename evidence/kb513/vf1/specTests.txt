@@ -1,0 +1,25 @@
+testBadCurrentYear (kb513.test.blackbox.specBased.testRegisterVehicleSpec.registerVehicleSpecTests.testBadCurrentYear) ... ok
+testBadExistingPlates (kb513.test.blackbox.specBased.testRegisterVehicleSpec.registerVehicleSpecTests.testBadExistingPlates) ... ok
+testBadTypeAndFuel (kb513.test.blackbox.specBased.testRegisterVehicleSpec.registerVehicleSpecTests.testBadTypeAndFuel) ... ok
+testDuplicatePlate (kb513.test.blackbox.specBased.testRegisterVehicleSpec.registerVehicleSpecTests.testDuplicatePlate) ... ok
+testDuplicatePlateSpacing (kb513.test.blackbox.specBased.testRegisterVehicleSpec.registerVehicleSpecTests.testDuplicatePlateSpacing) ... ok
+testExistingPlatesKinds (kb513.test.blackbox.specBased.testRegisterVehicleSpec.registerVehicleSpecTests.testExistingPlatesKinds) ... ok
+testMissingPlate (kb513.test.blackbox.specBased.testRegisterVehicleSpec.registerVehicleSpecTests.testMissingPlate) ... ok
+testNewPlateIsAccepted (kb513.test.blackbox.specBased.testRegisterVehicleSpec.registerVehicleSpecTests.testNewPlateIsAccepted) ... ok
+testSeatsBoundary (kb513.test.blackbox.specBased.testRegisterVehicleSpec.registerVehicleSpecTests.testSeatsBoundary) ... ok
+testSeatsWrongType (kb513.test.blackbox.specBased.testRegisterVehicleSpec.registerVehicleSpecTests.testSeatsWrongType) ... ok
+testTypeAndFuelAreTidied (kb513.test.blackbox.specBased.testRegisterVehicleSpec.registerVehicleSpecTests.testTypeAndFuelAreTidied) ... ok
+testValidFuels (kb513.test.blackbox.specBased.testRegisterVehicleSpec.registerVehicleSpecTests.testValidFuels) ... ok
+testValidTypes (kb513.test.blackbox.specBased.testRegisterVehicleSpec.registerVehicleSpecTests.testValidTypes) ... ok
+testVinBoundary (kb513.test.blackbox.specBased.testRegisterVehicleSpec.registerVehicleSpecTests.testVinBoundary) ... ok
+testVinNotText (kb513.test.blackbox.specBased.testRegisterVehicleSpec.registerVehicleSpecTests.testVinNotText) ... ok
+testVinWithSpaces (kb513.test.blackbox.specBased.testRegisterVehicleSpec.registerVehicleSpecTests.testVinWithSpaces) ... ok
+testYearBoundary (kb513.test.blackbox.specBased.testRegisterVehicleSpec.registerVehicleSpecTests.testYearBoundary) ... ok
+testYearWrongType (kb513.test.blackbox.specBased.testRegisterVehicleSpec.registerVehicleSpecTests.testYearWrongType) ... ok
+
+----------------------------------------------------------------------
+Ran 18 tests in 0.003s
+
+OK
+
+Exit code: 0 (PASS)
