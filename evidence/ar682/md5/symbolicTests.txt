@@ -1,0 +1,21 @@
+testP10ProofFuture (ar682.test.whitebox.symbolic.testDocumentsSymbolic.documentsSymbolicTests.testP10ProofFuture) ... ok
+testP11ProofOld (ar682.test.whitebox.symbolic.testDocumentsSymbolic.documentsSymbolicTests.testP11ProofOld) ... ok
+testP12Address (ar682.test.whitebox.symbolic.testDocumentsSymbolic.documentsSymbolicTests.testP12Address) ... ok
+testP13ProofName (ar682.test.whitebox.symbolic.testDocumentsSymbolic.documentsSymbolicTests.testP13ProofName) ... ok
+testP14Approved (ar682.test.whitebox.symbolic.testDocumentsSymbolic.documentsSymbolicTests.testP14Approved) ... ok
+testP1Missing (ar682.test.whitebox.symbolic.testDocumentsSymbolic.documentsSymbolicTests.testP1Missing) ... ok
+testP2NotDate (ar682.test.whitebox.symbolic.testDocumentsSymbolic.documentsSymbolicTests.testP2NotDate) ... ok
+testP3BadText (ar682.test.whitebox.symbolic.testDocumentsSymbolic.documentsSymbolicTests.testP3BadText) ... ok
+testP4RentalEndPast (ar682.test.whitebox.symbolic.testDocumentsSymbolic.documentsSymbolicTests.testP4RentalEndPast) ... ok
+testP5IdType (ar682.test.whitebox.symbolic.testDocumentsSymbolic.documentsSymbolicTests.testP5IdType) ... ok
+testP6IdExpired (ar682.test.whitebox.symbolic.testDocumentsSymbolic.documentsSymbolicTests.testP6IdExpired) ... ok
+testP7IdExpiresDuring (ar682.test.whitebox.symbolic.testDocumentsSymbolic.documentsSymbolicTests.testP7IdExpiresDuring) ... ok
+testP8IdName (ar682.test.whitebox.symbolic.testDocumentsSymbolic.documentsSymbolicTests.testP8IdName) ... ok
+testP9ProofType (ar682.test.whitebox.symbolic.testDocumentsSymbolic.documentsSymbolicTests.testP9ProofType) ... ok
+
+----------------------------------------------------------------------
+Ran 14 tests in 0.005s
+
+OK
+
+Exit code: 0 (PASS)
