@@ -4,7 +4,7 @@ testP3BadMot (kb513.test.whitebox.symbolic.testCheckComplianceSymbolic.checkComp
 testP4toP15 (kb513.test.whitebox.symbolic.testCheckComplianceSymbolic.checkComplianceSymbolicTests.testP4toP15) ... ok
 
 ----------------------------------------------------------------------
-Ran 4 tests in 0.001s
+Ran 4 tests in 0.002s
 
 OK
 

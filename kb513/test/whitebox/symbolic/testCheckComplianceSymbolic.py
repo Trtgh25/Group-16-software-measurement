@@ -58,6 +58,13 @@ class checkComplianceSymbolicTests(unittest.TestCase):
                 with self.subTest(path="P" + str(number), mot=mot, insurance=insurance):
                     result = check_compliance(age, motDate, INSURANCE[insurance], TODAY)
                     self.assertEqual(result["result"], want)
+                    if want == "ok":
+                        # P6 skips the MOT, so its reason must say so; P15 checks both
+                        if mot == "skip":
+                            self.assertEqual(result["reason"],
+                                             "Insurance is in date. MOT check skipped because the vehicle is under 3 years old.")
+                        else:
+                            self.assertEqual(result["reason"], "MOT and insurance are in date.")
                 number += 1
 
 

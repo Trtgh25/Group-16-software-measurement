@@ -72,6 +72,12 @@ class checkComplianceSpecTests(unittest.TestCase):
         self.assertEqual(check(age=1, mot=None)["result"], "ok")
         self.assertEqual(check(age=1, mot=None, insurance=-5)["result"], "blocked")
 
+    # The reason says when the MOT check was skipped, and not "MOT ... in date"
+    def testMotSkippedReason(self):
+        self.assertEqual(check(age=1, mot=None)["reason"],
+                         "Insurance is in date. MOT check skipped because the vehicle is under 3 years old.")
+        self.assertEqual(check(age=5)["reason"], "MOT and insurance are in date.")
+
     # An older vehicle must have an MOT date
     def testOldVehicleNeedsMot(self):
         self.assertEqual(check(age=3, mot=None)["result"], "invalid")

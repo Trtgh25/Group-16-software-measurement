@@ -71,6 +71,11 @@ class checkComplianceBranchTests(unittest.TestCase):
     def testWarning(self):
         self.assertEqual(check(insurance=day(1))["result"], "warning")
 
+    # Final branch: ok but the MOT check was skipped (under 3 years old)
+    def testOkMotSkipped(self):
+        self.assertEqual(check(age=1, mot=None)["reason"],
+                         "Insurance is in date. MOT check skipped because the vehicle is under 3 years old.")
+
     def testOk(self):
         self.assertEqual(check()["reason"], "MOT and insurance are in date.")
 

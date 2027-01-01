@@ -3,7 +3,7 @@ testRandomNewVehiclesWithoutMot (kb513.test.blackbox.randomBased.testCheckCompli
 testRandomVehicles (kb513.test.blackbox.randomBased.testCheckComplianceRandom.checkComplianceRandomTests.testRandomVehicles) ... ok
 
 ----------------------------------------------------------------------
-Ran 3 tests in 0.014s
+Ran 3 tests in 0.020s
 
 OK
 

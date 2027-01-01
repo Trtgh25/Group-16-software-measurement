@@ -11,11 +11,12 @@ testMotMissing (kb513.test.whitebox.branchBased.testCheckComplianceBranches.chec
 testMotWarning (kb513.test.whitebox.branchBased.testCheckComplianceBranches.checkComplianceBranchTests.testMotWarning) ... ok
 testNewVehicleSkipsMot (kb513.test.whitebox.branchBased.testCheckComplianceBranches.checkComplianceBranchTests.testNewVehicleSkipsMot) ... ok
 testOk (kb513.test.whitebox.branchBased.testCheckComplianceBranches.checkComplianceBranchTests.testOk) ... ok
+testOkMotSkipped (kb513.test.whitebox.branchBased.testCheckComplianceBranches.checkComplianceBranchTests.testOkMotSkipped) ... ok
 testTodayNotDate (kb513.test.whitebox.branchBased.testCheckComplianceBranches.checkComplianceBranchTests.testTodayNotDate) ... ok
 testWarning (kb513.test.whitebox.branchBased.testCheckComplianceBranches.checkComplianceBranchTests.testWarning) ... ok
 
 ----------------------------------------------------------------------
-Ran 15 tests in 0.001s
+Ran 16 tests in 0.002s
 
 OK
 

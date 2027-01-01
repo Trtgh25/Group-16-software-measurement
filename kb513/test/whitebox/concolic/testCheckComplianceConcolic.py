@@ -45,6 +45,11 @@ class checkComplianceConcolicTests(unittest.TestCase):
     def testC06FlipAge(self):
         self.assertEqual(check(age=2, mot=day(-1)), "ok")
 
+    # C12 from C01 flip "A >= 3" -> A = 2 with fine insurance: the MOT check is skipped and the reason says so
+    def testC12FlipAgeReason(self):
+        self.assertEqual(check_compliance(2, None, day(100), TODAY)["reason"],
+                         "Insurance is in date. MOT check skipped because the vehicle is under 3 years old.")
+
     # C07 flip "M is a date" -> M = None
     def testC07FlipMotType(self):
         self.assertEqual(check(mot=None), "invalid")

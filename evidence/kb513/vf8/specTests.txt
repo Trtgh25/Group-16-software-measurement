@@ -7,12 +7,13 @@ testBothWarnings (kb513.test.blackbox.specBased.testCheckComplianceSpec.checkCom
 testExpiredAndWarning (kb513.test.blackbox.specBased.testCheckComplianceSpec.checkComplianceSpecTests.testExpiredAndWarning) ... ok
 testInsuranceBoundary (kb513.test.blackbox.specBased.testCheckComplianceSpec.checkComplianceSpecTests.testInsuranceBoundary) ... ok
 testMotBoundary (kb513.test.blackbox.specBased.testCheckComplianceSpec.checkComplianceSpecTests.testMotBoundary) ... ok
+testMotSkippedReason (kb513.test.blackbox.specBased.testCheckComplianceSpec.checkComplianceSpecTests.testMotSkippedReason) ... ok
 testNewVehicleNoMot (kb513.test.blackbox.specBased.testCheckComplianceSpec.checkComplianceSpecTests.testNewVehicleNoMot) ... ok
 testOldVehicleNeedsMot (kb513.test.blackbox.specBased.testCheckComplianceSpec.checkComplianceSpecTests.testOldVehicleNeedsMot) ... ok
 testReasonShown (kb513.test.blackbox.specBased.testCheckComplianceSpec.checkComplianceSpecTests.testReasonShown) ... ok
 
 ----------------------------------------------------------------------
-Ran 12 tests in 0.002s
+Ran 13 tests in 0.002s
 
 OK
 

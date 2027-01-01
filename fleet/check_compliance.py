@@ -38,4 +38,7 @@ def check_compliance(vehicle_age_years, mot_expiry, insurance_expiry, today):
     if warnings:
         return {"result": "warning", "reason": " ".join(warnings)}
 
+    if not needsMot:
+        return {"result": "ok", "reason": "Insurance is in date. MOT check skipped because the vehicle is under 3 years old."}
+
     return {"result": "ok", "reason": "MOT and insurance are in date."}

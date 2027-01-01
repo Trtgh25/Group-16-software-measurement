@@ -17,6 +17,7 @@ MOT part:   not N                          -> skipped
             N and m > 30                   -> fine
 insurance part:  i < 0 -> expired,  0 <= i <= 30 -> soon,  i > 30 -> fine
 result: any expired -> blocked, else any soon -> warning, else ok
+        (ok with the MOT skipped says "Insurance is in date. MOT check skipped because the vehicle is under 3 years old.")
 ```
 
 ## Path conditions
@@ -28,7 +29,7 @@ result: any expired -> blocked, else any soon -> warning, else ok
 | P3 | N and M not a date | - | invalid |
 | P4 | skipped | expired | blocked |
 | P5 | skipped | soon | warning |
-| P6 | skipped | fine | ok |
+| P6 | skipped | fine | ok (reason says the MOT check was skipped) |
 | P7 | expired | expired | blocked |
 | P8 | expired | soon | blocked |
 | P9 | expired | fine | blocked |
@@ -39,6 +40,6 @@ result: any expired -> blocked, else any soon -> warning, else ok
 | P14 | fine | soon | warning |
 | P15 | fine | fine | ok |
 
-Cyclomatic complexity: 10 `if`/`elif` decisions + 3 `and`/`or` operators = 13 decisions, so complexity = 14.
+Cyclomatic complexity: 11 `if`/`elif` decisions + 3 `and`/`or` operators = 14 decisions, so complexity = 15.
 
 Tests: `testCheckComplianceSymbolic.py` has P1 to P3 and a loop over P4 to P15.

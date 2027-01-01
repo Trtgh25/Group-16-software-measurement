@@ -1,5 +1,5 @@
 Name                        Stmts   Miss Branch BrPart  Cover   Missing
 -----------------------------------------------------------------------
-fleet\check_compliance.py      27      0     20      0   100%
+fleet\check_compliance.py      29      0     22      0   100%
 -----------------------------------------------------------------------
-TOTAL                          27      0     20      0   100%
+TOTAL                          29      0     22      0   100%
