@@ -8,10 +8,11 @@ testP5SkippedByType (kb513.test.whitebox.symbolic.testSearchFleetSymbolic.search
 testP6SkippedBySeats (kb513.test.whitebox.symbolic.testSearchFleetSymbolic.searchFleetSymbolicTests.testP6SkippedBySeats) ... ok
 testP7SkippedByFuel (kb513.test.whitebox.symbolic.testSearchFleetSymbolic.searchFleetSymbolicTests.testP7SkippedByFuel) ... ok
 testP8SkippedByStatus (kb513.test.whitebox.symbolic.testSearchFleetSymbolic.searchFleetSymbolicTests.testP8SkippedByStatus) ... ok
+testP9DefaultFilters (kb513.test.whitebox.symbolic.testSearchFleetSymbolic.searchFleetSymbolicTests.testP9DefaultFilters) ... ok
 testP9KeptNoSort (kb513.test.whitebox.symbolic.testSearchFleetSymbolic.searchFleetSymbolicTests.testP9KeptNoSort) ... ok
 
 ----------------------------------------------------------------------
-Ran 11 tests in 0.002s
+Ran 12 tests in 0.001s
 
 OK
 

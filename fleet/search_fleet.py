@@ -1,7 +1,7 @@
 SORTS = ("seats", "price", "mileage")
 
 
-def search_fleet(fleet, vehicle_type, min_seats, fuel, only_available, sort_by):
+def search_fleet(fleet, vehicle_type=None, min_seats=None, fuel=None, only_available=False, sort_by=None):
     """VF7: Find vehicles that match the filters, with an optional sort."""
     if type(fleet) is not list:
         return {"result": "invalid", "reason": "Fleet must be a list of vehicles.", "vehicles": []}

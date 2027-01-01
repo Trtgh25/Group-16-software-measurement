@@ -32,6 +32,14 @@ class searchFleetSpecTests(unittest.TestCase):
         self.assertEqual(search_fleet(FLEET, None, None, None, False, None)["result"], "found")
         self.assertEqual(find(), ["11", "22", "33", "44", "55"])
 
+    # Every filter is optional: giving only the fleet works and returns everything
+    def testFiltersAreOptional(self):
+        result = search_fleet(FLEET)
+        self.assertEqual(result["result"], "found")
+        self.assertEqual(len(result["vehicles"]), 5)
+        self.assertEqual(search_fleet(FLEET, vehicle_type="van")["result"], "found")
+        self.assertEqual(search_fleet([])["result"], "none")
+
     # Type filter (capitals and spaces are tidied)
     def testTypeFilter(self):
         self.assertEqual(find(kind="car"), ["11", "33", "44"])

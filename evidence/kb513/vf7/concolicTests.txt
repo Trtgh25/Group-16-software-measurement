@@ -12,9 +12,10 @@ testC11FlipFleetType (kb513.test.whitebox.concolic.testSearchFleetConcolic.searc
 testC12FlipFiltersGiven (kb513.test.whitebox.concolic.testSearchFleetConcolic.searchFleetConcolicTests.testC12FlipFiltersGiven) ... ok
 testC13FlipOnlyAvailable (kb513.test.whitebox.concolic.testSearchFleetConcolic.searchFleetConcolicTests.testC13FlipOnlyAvailable) ... ok
 testC14FlipFleetNotEmpty (kb513.test.whitebox.concolic.testSearchFleetConcolic.searchFleetConcolicTests.testC14FlipFleetNotEmpty) ... ok
+testC15FlipDefaults (kb513.test.whitebox.concolic.testSearchFleetConcolic.searchFleetConcolicTests.testC15FlipDefaults) ... ok
 
 ----------------------------------------------------------------------
-Ran 14 tests in 0.001s
+Ran 15 tests in 0.002s
 
 OK
 

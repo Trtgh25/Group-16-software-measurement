@@ -79,6 +79,10 @@ class searchFleetConcolicTests(unittest.TestCase):
     def testC13FlipOnlyAvailable(self):
         self.assertEqual(run([with_changes(status="booked")], only=False), "found")
 
+    # C15 flip "the filters are passed in" -> the filters are left out so the defaults are used
+    def testC15FlipDefaults(self):
+        self.assertEqual(search_fleet([with_changes(type="van", status="booked")])["result"], "found")
+
     # C14 flip "the fleet has a vehicle" -> empty fleet
     def testC14FlipFleetNotEmpty(self):
         self.assertEqual(run([]), "none")

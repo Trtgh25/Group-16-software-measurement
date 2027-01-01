@@ -3,6 +3,7 @@ testBadMinSeats (kb513.test.blackbox.specBased.testSearchFleetSpec.searchFleetSp
 testBadSorts (kb513.test.blackbox.specBased.testSearchFleetSpec.searchFleetSpecTests.testBadSorts) ... ok
 testCombinedFilters (kb513.test.blackbox.specBased.testSearchFleetSpec.searchFleetSpecTests.testCombinedFilters) ... ok
 testEmptyFleet (kb513.test.blackbox.specBased.testSearchFleetSpec.searchFleetSpecTests.testEmptyFleet) ... ok
+testFiltersAreOptional (kb513.test.blackbox.specBased.testSearchFleetSpec.searchFleetSpecTests.testFiltersAreOptional) ... ok
 testFuelFilter (kb513.test.blackbox.specBased.testSearchFleetSpec.searchFleetSpecTests.testFuelFilter) ... ok
 testNoFilters (kb513.test.blackbox.specBased.testSearchFleetSpec.searchFleetSpecTests.testNoFilters) ... ok
 testNoVehiclesFound (kb513.test.blackbox.specBased.testSearchFleetSpec.searchFleetSpecTests.testNoVehiclesFound) ... ok
@@ -13,7 +14,7 @@ testSorting (kb513.test.blackbox.specBased.testSearchFleetSpec.searchFleetSpecTe
 testTypeFilter (kb513.test.blackbox.specBased.testSearchFleetSpec.searchFleetSpecTests.testTypeFilter) ... ok
 
 ----------------------------------------------------------------------
-Ran 13 tests in 0.002s
+Ran 14 tests in 0.002s
 
 OK
 

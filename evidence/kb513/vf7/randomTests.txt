@@ -1,10 +1,11 @@
 testRandomBadFleets (kb513.test.blackbox.randomBased.testSearchFleetRandom.searchFleetRandomTests.testRandomBadFleets) ... ok
 testRandomBadMinSeats (kb513.test.blackbox.randomBased.testSearchFleetRandom.searchFleetRandomTests.testRandomBadMinSeats) ... ok
 testRandomBadSorts (kb513.test.blackbox.randomBased.testSearchFleetRandom.searchFleetRandomTests.testRandomBadSorts) ... ok
+testRandomFiltersLeftOut (kb513.test.blackbox.randomBased.testSearchFleetRandom.searchFleetRandomTests.testRandomFiltersLeftOut) ... ok
 testRandomSearches (kb513.test.blackbox.randomBased.testSearchFleetRandom.searchFleetRandomTests.testRandomSearches) ... ok
 
 ----------------------------------------------------------------------
-Ran 4 tests in 0.033s
+Ran 5 tests in 0.035s
 
 OK
 

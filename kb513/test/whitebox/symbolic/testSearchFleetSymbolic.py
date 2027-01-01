@@ -55,6 +55,11 @@ class searchFleetSymbolicTests(unittest.TestCase):
     def testP9KeptNoSort(self):
         self.assertEqual(search_fleet([car()], "car", 5, "petrol", True, None)["result"], "found")
 
+    # P9 again with the filters left out, so every one takes its default value
+    # (T, S, U and O are None and A is False)
+    def testP9DefaultFilters(self):
+        self.assertEqual(search_fleet([car(status="booked")])["result"], "found")
+
     # P10: one vehicle kept AND O is not None (the list is sorted)
     def testP10KeptSorted(self):
         result = search_fleet([car(plate="C2", price=50), car(plate="C1", price=30)], None, None, None, False, "price")

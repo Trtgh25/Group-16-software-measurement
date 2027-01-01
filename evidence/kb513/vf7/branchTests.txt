@@ -1,4 +1,5 @@
 testBadSort (kb513.test.whitebox.branchBased.testSearchFleetBranches.searchFleetBranchTests.testBadSort) ... ok
+testDefaultFilters (kb513.test.whitebox.branchBased.testSearchFleetBranches.searchFleetBranchTests.testDefaultFilters) ... ok
 testEmptyFleet (kb513.test.whitebox.branchBased.testSearchFleetBranches.searchFleetBranchTests.testEmptyFleet) ... ok
 testFleetNotList (kb513.test.whitebox.branchBased.testSearchFleetBranches.searchFleetBranchTests.testFleetNotList) ... ok
 testFuelFilter (kb513.test.whitebox.branchBased.testSearchFleetBranches.searchFleetBranchTests.testFuelFilter) ... ok
@@ -13,7 +14,7 @@ testSortBranch (kb513.test.whitebox.branchBased.testSearchFleetBranches.searchFl
 testTypeFilter (kb513.test.whitebox.branchBased.testSearchFleetBranches.searchFleetBranchTests.testTypeFilter) ... ok
 
 ----------------------------------------------------------------------
-Ran 13 tests in 0.001s
+Ran 14 tests in 0.001s
 
 OK
 

@@ -1,6 +1,8 @@
 # VF7 Search and filter the fleet - symbolic execution tree
 
-Function: `search_fleet(fleet, vehicle_type, min_seats, fuel, only_available, sort_by)` in `fleet/search_fleet.py`
+Function: `search_fleet(fleet, vehicle_type=None, min_seats=None, fuel=None, only_available=False, sort_by=None)` in `fleet/search_fleet.py`
+
+Every filter has a default value, so `search_fleet(fleet)` on its own is allowed and gives every vehicle back (path P9).
 
 Symbols: F = fleet, T = type filter, S = minimum seats, U = fuel filter, A = only-available flag,
 O = sort. For one vehicle v, the filters that skip it are: T given and v.type != T,

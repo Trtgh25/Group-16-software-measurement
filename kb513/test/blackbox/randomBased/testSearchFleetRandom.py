@@ -50,6 +50,18 @@ class searchFleetRandomTests(unittest.TestCase):
                 self.assertEqual([v["plate"] for v in result["vehicles"]], want)
                 self.assertEqual(result["result"], "found" if want else "none")
 
+    def testRandomFiltersLeftOut(self):
+        # Calling with only the fleet must always give every vehicle back
+        for sample in range(20):
+            fleet = [{"plate": "P" + str(n), "type": self.rng.choice(["car", "van"]), "seats": self.rng.randint(1, 9),
+                      "fuel": self.rng.choice(["petrol", "diesel"]), "status": self.rng.choice(["available", "booked"]),
+                      "price": self.rng.randint(10, 90), "mileage": self.rng.randint(0, 100000)}
+                     for n in range(self.rng.randint(1, 8))]
+            with self.subTest(sample=sample):
+                result = search_fleet(fleet)
+                self.assertEqual(result["result"], "found")
+                self.assertEqual(result["vehicles"], fleet)
+
     def testRandomBadMinSeats(self):
         for sample in range(40):
             bad = self.rng.choice([-self.rng.randint(0, 9), 0, 0.5, 3.5, "2", [2], False])

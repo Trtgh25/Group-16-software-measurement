@@ -38,6 +38,12 @@ class searchFleetBranchTests(unittest.TestCase):
         self.assertEqual(find([CAR], sort="colour")["reason"], "Sort must be seats, price or mileage.")
 
     # Loop is skipped when the fleet is empty
+    # Filters left out: only the fleet is given (the default values are used)
+    def testDefaultFilters(self):
+        fleet = [{"plate": "C1", "type": "car", "seats": 5, "fuel": "petrol",
+                  "status": "booked", "price": 30, "mileage": 1000}]
+        self.assertEqual(search_fleet(fleet)["result"], "found")
+
     def testEmptyFleet(self):
         self.assertEqual(find([])["result"], "none")
 
