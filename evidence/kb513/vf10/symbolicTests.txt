@@ -1,0 +1,17 @@
+testDecimalEdgeOfP5AndP7 (kb513.test.whitebox.symbolic.testCalculateUsageSymbolic.calculateUsageSymbolicTests.testDecimalEdgeOfP5AndP7) ... ok
+testDecimalEdgeOfP6AndP7 (kb513.test.whitebox.symbolic.testCalculateUsageSymbolic.calculateUsageSymbolicTests.testDecimalEdgeOfP6AndP7) ... ok
+testFlagOnEachLevel (kb513.test.whitebox.symbolic.testCalculateUsageSymbolic.calculateUsageSymbolicTests.testFlagOnEachLevel) ... ok
+testP1Retired (kb513.test.whitebox.symbolic.testCalculateUsageSymbolic.calculateUsageSymbolicTests.testP1Retired) ... ok
+testP2BadPeriod (kb513.test.whitebox.symbolic.testCalculateUsageSymbolic.calculateUsageSymbolicTests.testP2BadPeriod) ... ok
+testP3BadBooked (kb513.test.whitebox.symbolic.testCalculateUsageSymbolic.calculateUsageSymbolicTests.testP3BadBooked) ... ok
+testP4BadMaintenance (kb513.test.whitebox.symbolic.testCalculateUsageSymbolic.calculateUsageSymbolicTests.testP4BadMaintenance) ... ok
+testP5Underused (kb513.test.whitebox.symbolic.testCalculateUsageSymbolic.calculateUsageSymbolicTests.testP5Underused) ... ok
+testP6Overused (kb513.test.whitebox.symbolic.testCalculateUsageSymbolic.calculateUsageSymbolicTests.testP6Overused) ... ok
+testP7Normal (kb513.test.whitebox.symbolic.testCalculateUsageSymbolic.calculateUsageSymbolicTests.testP7Normal) ... ok
+
+----------------------------------------------------------------------
+Ran 10 tests in 0.002s
+
+OK
+
+Exit code: 0 (PASS)

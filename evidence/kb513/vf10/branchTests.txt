@@ -1,0 +1,21 @@
+testBookedNotNumber (kb513.test.whitebox.branchBased.testCalculateUsageBranches.calculateUsageBranchTests.testBookedNotNumber) ... ok
+testBookedTooMany (kb513.test.whitebox.branchBased.testCalculateUsageBranches.calculateUsageBranchTests.testBookedTooMany) ... ok
+testDecimalLevels (kb513.test.whitebox.branchBased.testCalculateUsageBranches.calculateUsageBranchTests.testDecimalLevels) ... ok
+testMaintenanceFlag (kb513.test.whitebox.branchBased.testCalculateUsageBranches.calculateUsageBranchTests.testMaintenanceFlag) ... ok
+testMaintenanceNotNumber (kb513.test.whitebox.branchBased.testCalculateUsageBranches.calculateUsageBranchTests.testMaintenanceNotNumber) ... ok
+testMaintenanceTooMany (kb513.test.whitebox.branchBased.testCalculateUsageBranches.calculateUsageBranchTests.testMaintenanceTooMany) ... ok
+testNormal (kb513.test.whitebox.branchBased.testCalculateUsageBranches.calculateUsageBranchTests.testNormal) ... ok
+testOverused (kb513.test.whitebox.branchBased.testCalculateUsageBranches.calculateUsageBranchTests.testOverused) ... ok
+testPeriodInfinite (kb513.test.whitebox.branchBased.testCalculateUsageBranches.calculateUsageBranchTests.testPeriodInfinite) ... ok
+testPeriodNotNumber (kb513.test.whitebox.branchBased.testCalculateUsageBranches.calculateUsageBranchTests.testPeriodNotNumber) ... ok
+testPeriodZero (kb513.test.whitebox.branchBased.testCalculateUsageBranches.calculateUsageBranchTests.testPeriodZero) ... ok
+testReason (kb513.test.whitebox.branchBased.testCalculateUsageBranches.calculateUsageBranchTests.testReason) ... ok
+testRetired (kb513.test.whitebox.branchBased.testCalculateUsageBranches.calculateUsageBranchTests.testRetired) ... ok
+testUnderused (kb513.test.whitebox.branchBased.testCalculateUsageBranches.calculateUsageBranchTests.testUnderused) ... ok
+
+----------------------------------------------------------------------
+Ran 14 tests in 0.002s
+
+OK
+
+Exit code: 0 (PASS)
