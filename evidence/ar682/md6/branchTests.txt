@@ -1,0 +1,17 @@
+testAllCars (ar682.test.whitebox.branchBased.testSummaryBranches.summaryBranchTests.testAllCars) ... ok
+testCategoryNotText (ar682.test.whitebox.branchBased.testSummaryBranches.summaryBranchTests.testCategoryNotText) ... ok
+testCheckInvalid (ar682.test.whitebox.branchBased.testSummaryBranches.summaryBranchTests.testCheckInvalid) ... ok
+testCheckNotDict (ar682.test.whitebox.branchBased.testSummaryBranches.summaryBranchTests.testCheckNotDict) ... ok
+testPending (ar682.test.whitebox.branchBased.testSummaryBranches.summaryBranchTests.testPending) ... ok
+testRejected (ar682.test.whitebox.branchBased.testSummaryBranches.summaryBranchTests.testRejected) ... ok
+testRestrictedNormal (ar682.test.whitebox.branchBased.testSummaryBranches.summaryBranchTests.testRestrictedNormal) ... ok
+testRestrictedSpecial (ar682.test.whitebox.branchBased.testSummaryBranches.summaryBranchTests.testRestrictedSpecial) ... ok
+testUnknownCategory (ar682.test.whitebox.branchBased.testSummaryBranches.summaryBranchTests.testUnknownCategory) ... ok
+testUnknownValue (ar682.test.whitebox.branchBased.testSummaryBranches.summaryBranchTests.testUnknownValue) ... ok
+
+----------------------------------------------------------------------
+Ran 10 tests in 0.002s
+
+OK
+
+Exit code: 0 (PASS)
