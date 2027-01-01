@@ -1,4 +1,4 @@
-This analysis was taken from This analysis was derived manually from calcPromoDiscount.
+This analysis was taken manually from calcPromoDiscount.
 C: promo code, stripped of surrounding whitespace and converted to uppercase.
 
 T: time charge supplied after any membership discount.

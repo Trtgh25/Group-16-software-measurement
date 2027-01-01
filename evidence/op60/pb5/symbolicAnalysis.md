@@ -1,4 +1,4 @@
-This analysis was taken from This analysis was derived manually from calcCancelFee.
+This analysis was derived manually from calcCancelFee.
 T: final time charge supplied after membership and promotional discounts.
 
 S: booking start time.
