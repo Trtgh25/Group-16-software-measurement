@@ -1,0 +1,9 @@
+test_filter_flips (weaj1.test.whitebox.concolic.test_bk4.TestBK4Concolic.test_filter_flips) ... ok
+test_owner_flip (weaj1.test.whitebox.concolic.test_bk4.TestBK4Concolic.test_owner_flip) ... ok
+test_seed (weaj1.test.whitebox.concolic.test_bk4.TestBK4Concolic.test_seed) ... ok
+test_validation_flips (weaj1.test.whitebox.concolic.test_bk4.TestBK4Concolic.test_validation_flips) ... ok
+
+----------------------------------------------------------------------
+Ran 4 tests in 0.008s
+
+OK

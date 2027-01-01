@@ -1,0 +1,159 @@
+Test Case 1  		<error>
+   Member :  Missing
+
+
+Test Case 2  		<error>
+   Member :  Unknown
+
+
+Test Case 3  		<error>
+   Date range :  Reversed date range
+
+
+Test Case 4  		<error>
+   Date range :  Malformed date
+
+
+Test Case 5  		<error>
+   Booking status :  Invalid status
+
+
+Test Case 6  		<error>
+   Vehicle :  Unknown vehicle
+
+
+Test Case 7  		<error>
+   Filter selection :  Unsupported filter
+
+
+Test Case 8  		<error>
+   Filter selection :  Invalid filter type
+
+
+Test Case 9  		(Key = 1.1.1.1.1.)
+   Member           :  Valid
+   Date range       :  No date filter
+   Booking status   :  No status filter
+   Vehicle          :  No vehicle filter
+   Filter selection :  Valid filters
+
+
+Test Case 10 		(Key = 1.1.1.2.1.)
+   Member           :  Valid
+   Date range       :  No date filter
+   Booking status   :  No status filter
+   Vehicle          :  Valid vehicle
+   Filter selection :  Valid filters
+
+
+Test Case 11 		(Key = 1.1.2.1.1.)
+   Member           :  Valid
+   Date range       :  No date filter
+   Booking status   :  Confirmed
+   Vehicle          :  No vehicle filter
+   Filter selection :  Valid filters
+
+
+Test Case 12 		(Key = 1.1.2.2.1.)
+   Member           :  Valid
+   Date range       :  No date filter
+   Booking status   :  Confirmed
+   Vehicle          :  Valid vehicle
+   Filter selection :  Valid filters
+
+
+Test Case 13 		(Key = 1.1.3.1.1.)
+   Member           :  Valid
+   Date range       :  No date filter
+   Booking status   :  Cancelled
+   Vehicle          :  No vehicle filter
+   Filter selection :  Valid filters
+
+
+Test Case 14 		(Key = 1.1.3.2.1.)
+   Member           :  Valid
+   Date range       :  No date filter
+   Booking status   :  Cancelled
+   Vehicle          :  Valid vehicle
+   Filter selection :  Valid filters
+
+
+Test Case 15 		(Key = 1.1.4.1.1.)
+   Member           :  Valid
+   Date range       :  No date filter
+   Booking status   :  Completed
+   Vehicle          :  No vehicle filter
+   Filter selection :  Valid filters
+
+
+Test Case 16 		(Key = 1.1.4.2.1.)
+   Member           :  Valid
+   Date range       :  No date filter
+   Booking status   :  Completed
+   Vehicle          :  Valid vehicle
+   Filter selection :  Valid filters
+
+
+Test Case 17 		(Key = 1.2.1.1.1.)
+   Member           :  Valid
+   Date range       :  Valid date range
+   Booking status   :  No status filter
+   Vehicle          :  No vehicle filter
+   Filter selection :  Valid filters
+
+
+Test Case 18 		(Key = 1.2.1.2.1.)
+   Member           :  Valid
+   Date range       :  Valid date range
+   Booking status   :  No status filter
+   Vehicle          :  Valid vehicle
+   Filter selection :  Valid filters
+
+
+Test Case 19 		(Key = 1.2.2.1.1.)
+   Member           :  Valid
+   Date range       :  Valid date range
+   Booking status   :  Confirmed
+   Vehicle          :  No vehicle filter
+   Filter selection :  Valid filters
+
+
+Test Case 20 		(Key = 1.2.2.2.1.)
+   Member           :  Valid
+   Date range       :  Valid date range
+   Booking status   :  Confirmed
+   Vehicle          :  Valid vehicle
+   Filter selection :  Valid filters
+
+
+Test Case 21 		(Key = 1.2.3.1.1.)
+   Member           :  Valid
+   Date range       :  Valid date range
+   Booking status   :  Cancelled
+   Vehicle          :  No vehicle filter
+   Filter selection :  Valid filters
+
+
+Test Case 22 		(Key = 1.2.3.2.1.)
+   Member           :  Valid
+   Date range       :  Valid date range
+   Booking status   :  Cancelled
+   Vehicle          :  Valid vehicle
+   Filter selection :  Valid filters
+
+
+Test Case 23 		(Key = 1.2.4.1.1.)
+   Member           :  Valid
+   Date range       :  Valid date range
+   Booking status   :  Completed
+   Vehicle          :  No vehicle filter
+   Filter selection :  Valid filters
+
+
+Test Case 24 		(Key = 1.2.4.2.1.)
+   Member           :  Valid
+   Date range       :  Valid date range
+   Booking status   :  Completed
+   Vehicle          :  Valid vehicle
+   Filter selection :  Valid filters
+
