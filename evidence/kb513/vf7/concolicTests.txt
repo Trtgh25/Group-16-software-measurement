@@ -1,0 +1,22 @@
+testC01Seed (kb513.test.whitebox.concolic.testSearchFleetConcolic.searchFleetConcolicTests.testC01Seed) ... ok
+testC02FlipStatus (kb513.test.whitebox.concolic.testSearchFleetConcolic.searchFleetConcolicTests.testC02FlipStatus) ... ok
+testC03FlipFuel (kb513.test.whitebox.concolic.testSearchFleetConcolic.searchFleetConcolicTests.testC03FlipFuel) ... ok
+testC04FlipSeats (kb513.test.whitebox.concolic.testSearchFleetConcolic.searchFleetConcolicTests.testC04FlipSeats) ... ok
+testC05FlipType (kb513.test.whitebox.concolic.testSearchFleetConcolic.searchFleetConcolicTests.testC05FlipType) ... ok
+testC06FlipSortGiven (kb513.test.whitebox.concolic.testSearchFleetConcolic.searchFleetConcolicTests.testC06FlipSortGiven) ... ok
+testC07FlipSortValid (kb513.test.whitebox.concolic.testSearchFleetConcolic.searchFleetConcolicTests.testC07FlipSortValid) ... ok
+testC08FlipSeatsLow (kb513.test.whitebox.concolic.testSearchFleetConcolic.searchFleetConcolicTests.testC08FlipSeatsLow) ... ok
+testC09FlipSeatsType (kb513.test.whitebox.concolic.testSearchFleetConcolic.searchFleetConcolicTests.testC09FlipSeatsType) ... ok
+testC10FlipSeatsGiven (kb513.test.whitebox.concolic.testSearchFleetConcolic.searchFleetConcolicTests.testC10FlipSeatsGiven) ... ok
+testC11FlipFleetType (kb513.test.whitebox.concolic.testSearchFleetConcolic.searchFleetConcolicTests.testC11FlipFleetType) ... ok
+testC12FlipFiltersGiven (kb513.test.whitebox.concolic.testSearchFleetConcolic.searchFleetConcolicTests.testC12FlipFiltersGiven) ... ok
+testC13FlipOnlyAvailable (kb513.test.whitebox.concolic.testSearchFleetConcolic.searchFleetConcolicTests.testC13FlipOnlyAvailable) ... ok
+testC14FlipFleetNotEmpty (kb513.test.whitebox.concolic.testSearchFleetConcolic.searchFleetConcolicTests.testC14FlipFleetNotEmpty) ... ok
+testC15FlipDefaults (kb513.test.whitebox.concolic.testSearchFleetConcolic.searchFleetConcolicTests.testC15FlipDefaults) ... ok
+
+----------------------------------------------------------------------
+Ran 15 tests in 0.002s
+
+OK
+
+Exit code: 0 (PASS)

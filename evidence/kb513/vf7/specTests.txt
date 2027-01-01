@@ -1,0 +1,21 @@
+testBadFleet (kb513.test.blackbox.specBased.testSearchFleetSpec.searchFleetSpecTests.testBadFleet) ... ok
+testBadMinSeats (kb513.test.blackbox.specBased.testSearchFleetSpec.searchFleetSpecTests.testBadMinSeats) ... ok
+testBadSorts (kb513.test.blackbox.specBased.testSearchFleetSpec.searchFleetSpecTests.testBadSorts) ... ok
+testCombinedFilters (kb513.test.blackbox.specBased.testSearchFleetSpec.searchFleetSpecTests.testCombinedFilters) ... ok
+testEmptyFleet (kb513.test.blackbox.specBased.testSearchFleetSpec.searchFleetSpecTests.testEmptyFleet) ... ok
+testFiltersAreOptional (kb513.test.blackbox.specBased.testSearchFleetSpec.searchFleetSpecTests.testFiltersAreOptional) ... ok
+testFuelFilter (kb513.test.blackbox.specBased.testSearchFleetSpec.searchFleetSpecTests.testFuelFilter) ... ok
+testNoFilters (kb513.test.blackbox.specBased.testSearchFleetSpec.searchFleetSpecTests.testNoFilters) ... ok
+testNoVehiclesFound (kb513.test.blackbox.specBased.testSearchFleetSpec.searchFleetSpecTests.testNoVehiclesFound) ... ok
+testOnlyAvailable (kb513.test.blackbox.specBased.testSearchFleetSpec.searchFleetSpecTests.testOnlyAvailable) ... ok
+testSeatsBoundary (kb513.test.blackbox.specBased.testSearchFleetSpec.searchFleetSpecTests.testSeatsBoundary) ... ok
+testSortAndFilter (kb513.test.blackbox.specBased.testSearchFleetSpec.searchFleetSpecTests.testSortAndFilter) ... ok
+testSorting (kb513.test.blackbox.specBased.testSearchFleetSpec.searchFleetSpecTests.testSorting) ... ok
+testTypeFilter (kb513.test.blackbox.specBased.testSearchFleetSpec.searchFleetSpecTests.testTypeFilter) ... ok
+
+----------------------------------------------------------------------
+Ran 14 tests in 0.002s
+
+OK
+
+Exit code: 0 (PASS)

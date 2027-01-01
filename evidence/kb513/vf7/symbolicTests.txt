@@ -1,0 +1,19 @@
+testP10KeptSorted (kb513.test.whitebox.symbolic.testSearchFleetSymbolic.searchFleetSymbolicTests.testP10KeptSorted) ... ok
+testP11OneSkippedOneKept (kb513.test.whitebox.symbolic.testSearchFleetSymbolic.searchFleetSymbolicTests.testP11OneSkippedOneKept) ... ok
+testP1FleetNotList (kb513.test.whitebox.symbolic.testSearchFleetSymbolic.searchFleetSymbolicTests.testP1FleetNotList) ... ok
+testP2BadSeats (kb513.test.whitebox.symbolic.testSearchFleetSymbolic.searchFleetSymbolicTests.testP2BadSeats) ... ok
+testP3BadSort (kb513.test.whitebox.symbolic.testSearchFleetSymbolic.searchFleetSymbolicTests.testP3BadSort) ... ok
+testP4EmptyFleet (kb513.test.whitebox.symbolic.testSearchFleetSymbolic.searchFleetSymbolicTests.testP4EmptyFleet) ... ok
+testP5SkippedByType (kb513.test.whitebox.symbolic.testSearchFleetSymbolic.searchFleetSymbolicTests.testP5SkippedByType) ... ok
+testP6SkippedBySeats (kb513.test.whitebox.symbolic.testSearchFleetSymbolic.searchFleetSymbolicTests.testP6SkippedBySeats) ... ok
+testP7SkippedByFuel (kb513.test.whitebox.symbolic.testSearchFleetSymbolic.searchFleetSymbolicTests.testP7SkippedByFuel) ... ok
+testP8SkippedByStatus (kb513.test.whitebox.symbolic.testSearchFleetSymbolic.searchFleetSymbolicTests.testP8SkippedByStatus) ... ok
+testP9DefaultFilters (kb513.test.whitebox.symbolic.testSearchFleetSymbolic.searchFleetSymbolicTests.testP9DefaultFilters) ... ok
+testP9KeptNoSort (kb513.test.whitebox.symbolic.testSearchFleetSymbolic.searchFleetSymbolicTests.testP9KeptNoSort) ... ok
+
+----------------------------------------------------------------------
+Ran 12 tests in 0.001s
+
+OK
+
+Exit code: 0 (PASS)
