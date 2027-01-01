@@ -1,0 +1,20 @@
+testAgeBoundary (kb513.test.blackbox.specBased.testCheckComplianceSpec.checkComplianceSpecTests.testAgeBoundary) ... ok
+testAllInDate (kb513.test.blackbox.specBased.testCheckComplianceSpec.checkComplianceSpecTests.testAllInDate) ... ok
+testBadAge (kb513.test.blackbox.specBased.testCheckComplianceSpec.checkComplianceSpecTests.testBadAge) ... ok
+testBadDates (kb513.test.blackbox.specBased.testCheckComplianceSpec.checkComplianceSpecTests.testBadDates) ... ok
+testBothExpired (kb513.test.blackbox.specBased.testCheckComplianceSpec.checkComplianceSpecTests.testBothExpired) ... ok
+testBothWarnings (kb513.test.blackbox.specBased.testCheckComplianceSpec.checkComplianceSpecTests.testBothWarnings) ... ok
+testExpiredAndWarning (kb513.test.blackbox.specBased.testCheckComplianceSpec.checkComplianceSpecTests.testExpiredAndWarning) ... ok
+testInsuranceBoundary (kb513.test.blackbox.specBased.testCheckComplianceSpec.checkComplianceSpecTests.testInsuranceBoundary) ... ok
+testMotBoundary (kb513.test.blackbox.specBased.testCheckComplianceSpec.checkComplianceSpecTests.testMotBoundary) ... ok
+testMotSkippedReason (kb513.test.blackbox.specBased.testCheckComplianceSpec.checkComplianceSpecTests.testMotSkippedReason) ... ok
+testNewVehicleNoMot (kb513.test.blackbox.specBased.testCheckComplianceSpec.checkComplianceSpecTests.testNewVehicleNoMot) ... ok
+testOldVehicleNeedsMot (kb513.test.blackbox.specBased.testCheckComplianceSpec.checkComplianceSpecTests.testOldVehicleNeedsMot) ... ok
+testReasonShown (kb513.test.blackbox.specBased.testCheckComplianceSpec.checkComplianceSpecTests.testReasonShown) ... ok
+
+----------------------------------------------------------------------
+Ran 13 tests in 0.002s
+
+OK
+
+Exit code: 0 (PASS)

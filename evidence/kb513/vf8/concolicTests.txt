@@ -1,0 +1,19 @@
+testC01Seed (kb513.test.whitebox.concolic.testCheckComplianceConcolic.checkComplianceConcolicTests.testC01Seed) ... ok
+testC02FlipInsuranceSoon (kb513.test.whitebox.concolic.testCheckComplianceConcolic.checkComplianceConcolicTests.testC02FlipInsuranceSoon) ... ok
+testC03FlipInsuranceExpired (kb513.test.whitebox.concolic.testCheckComplianceConcolic.checkComplianceConcolicTests.testC03FlipInsuranceExpired) ... ok
+testC04FlipMotSoon (kb513.test.whitebox.concolic.testCheckComplianceConcolic.checkComplianceConcolicTests.testC04FlipMotSoon) ... ok
+testC05FlipMotExpired (kb513.test.whitebox.concolic.testCheckComplianceConcolic.checkComplianceConcolicTests.testC05FlipMotExpired) ... ok
+testC06FlipAge (kb513.test.whitebox.concolic.testCheckComplianceConcolic.checkComplianceConcolicTests.testC06FlipAge) ... ok
+testC07FlipMotType (kb513.test.whitebox.concolic.testCheckComplianceConcolic.checkComplianceConcolicTests.testC07FlipMotType) ... ok
+testC08FlipAgeNegative (kb513.test.whitebox.concolic.testCheckComplianceConcolic.checkComplianceConcolicTests.testC08FlipAgeNegative) ... ok
+testC09FlipAgeType (kb513.test.whitebox.concolic.testCheckComplianceConcolic.checkComplianceConcolicTests.testC09FlipAgeType) ... ok
+testC10FlipInsuranceType (kb513.test.whitebox.concolic.testCheckComplianceConcolic.checkComplianceConcolicTests.testC10FlipInsuranceType) ... ok
+testC11FlipTodayType (kb513.test.whitebox.concolic.testCheckComplianceConcolic.checkComplianceConcolicTests.testC11FlipTodayType) ... ok
+testC12FlipAgeReason (kb513.test.whitebox.concolic.testCheckComplianceConcolic.checkComplianceConcolicTests.testC12FlipAgeReason) ... ok
+
+----------------------------------------------------------------------
+Ran 12 tests in 0.002s
+
+OK
+
+Exit code: 0 (PASS)

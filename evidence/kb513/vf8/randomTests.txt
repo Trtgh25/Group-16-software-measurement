@@ -1,0 +1,10 @@
+testRandomBadInputs (kb513.test.blackbox.randomBased.testCheckComplianceRandom.checkComplianceRandomTests.testRandomBadInputs) ... ok
+testRandomNewVehiclesWithoutMot (kb513.test.blackbox.randomBased.testCheckComplianceRandom.checkComplianceRandomTests.testRandomNewVehiclesWithoutMot) ... ok
+testRandomVehicles (kb513.test.blackbox.randomBased.testCheckComplianceRandom.checkComplianceRandomTests.testRandomVehicles) ... ok
+
+----------------------------------------------------------------------
+Ran 3 tests in 0.020s
+
+OK
+
+Exit code: 0 (PASS)

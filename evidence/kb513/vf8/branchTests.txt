@@ -1,0 +1,23 @@
+testAgeNegative (kb513.test.whitebox.branchBased.testCheckComplianceBranches.checkComplianceBranchTests.testAgeNegative) ... ok
+testAgeNotNumber (kb513.test.whitebox.branchBased.testCheckComplianceBranches.checkComplianceBranchTests.testAgeNotNumber) ... ok
+testBlocked (kb513.test.whitebox.branchBased.testCheckComplianceBranches.checkComplianceBranchTests.testBlocked) ... ok
+testInsuranceExpired (kb513.test.whitebox.branchBased.testCheckComplianceBranches.checkComplianceBranchTests.testInsuranceExpired) ... ok
+testInsuranceFine (kb513.test.whitebox.branchBased.testCheckComplianceBranches.checkComplianceBranchTests.testInsuranceFine) ... ok
+testInsuranceNotDate (kb513.test.whitebox.branchBased.testCheckComplianceBranches.checkComplianceBranchTests.testInsuranceNotDate) ... ok
+testInsuranceWarning (kb513.test.whitebox.branchBased.testCheckComplianceBranches.checkComplianceBranchTests.testInsuranceWarning) ... ok
+testMotExpired (kb513.test.whitebox.branchBased.testCheckComplianceBranches.checkComplianceBranchTests.testMotExpired) ... ok
+testMotFine (kb513.test.whitebox.branchBased.testCheckComplianceBranches.checkComplianceBranchTests.testMotFine) ... ok
+testMotMissing (kb513.test.whitebox.branchBased.testCheckComplianceBranches.checkComplianceBranchTests.testMotMissing) ... ok
+testMotWarning (kb513.test.whitebox.branchBased.testCheckComplianceBranches.checkComplianceBranchTests.testMotWarning) ... ok
+testNewVehicleSkipsMot (kb513.test.whitebox.branchBased.testCheckComplianceBranches.checkComplianceBranchTests.testNewVehicleSkipsMot) ... ok
+testOk (kb513.test.whitebox.branchBased.testCheckComplianceBranches.checkComplianceBranchTests.testOk) ... ok
+testOkMotSkipped (kb513.test.whitebox.branchBased.testCheckComplianceBranches.checkComplianceBranchTests.testOkMotSkipped) ... ok
+testTodayNotDate (kb513.test.whitebox.branchBased.testCheckComplianceBranches.checkComplianceBranchTests.testTodayNotDate) ... ok
+testWarning (kb513.test.whitebox.branchBased.testCheckComplianceBranches.checkComplianceBranchTests.testWarning) ... ok
+
+----------------------------------------------------------------------
+Ran 16 tests in 0.002s
+
+OK
+
+Exit code: 0 (PASS)
