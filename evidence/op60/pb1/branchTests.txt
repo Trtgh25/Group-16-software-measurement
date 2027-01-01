@@ -1,0 +1,15 @@
+testDailyCapApplies (testPricingBranches.pricingBranchTests.testDailyCapApplies) ... ok
+testRejectsEndBeforeStart (testPricingBranches.pricingBranchTests.testRejectsEndBeforeStart) ... ok
+testRejectsInvalidEndTime (testPricingBranches.pricingBranchTests.testRejectsInvalidEndTime) ... ok
+testRejectsInvalidStartTime (testPricingBranches.pricingBranchTests.testRejectsInvalidStartTime) ... ok
+testRejectsMixedTimeZones (testPricingBranches.pricingBranchTests.testRejectsMixedTimeZones) ... ok
+testRejectsNonTextCategory (testPricingBranches.pricingBranchTests.testRejectsNonTextCategory) ... ok
+testRejectsShortBooking (testPricingBranches.pricingBranchTests.testRejectsShortBooking) ... ok
+testRejectsUnknownCategory (testPricingBranches.pricingBranchTests.testRejectsUnknownCategory) ... ok
+testValidPartialHourBooking (testPricingBranches.pricingBranchTests.testValidPartialHourBooking) ... ok
+testValidWholeHourBooking (testPricingBranches.pricingBranchTests.testValidWholeHourBooking) ... ok
+
+----------------------------------------------------------------------
+Ran 10 tests in 0.005s
+
+OK

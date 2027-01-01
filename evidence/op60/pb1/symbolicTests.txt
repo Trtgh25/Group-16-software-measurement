@@ -1,0 +1,16 @@
+testS10PartialHoursWithoutCap (testPricingSymbolic.pricingSymbolicTests.testS10PartialHoursWithoutCap) ... ok
+testS11PartialHoursWithCap (testPricingSymbolic.pricingSymbolicTests.testS11PartialHoursWithCap) ... ok
+testS1NonTextCategory (testPricingSymbolic.pricingSymbolicTests.testS1NonTextCategory) ... ok
+testS2UnknownCategory (testPricingSymbolic.pricingSymbolicTests.testS2UnknownCategory) ... ok
+testS3InvalidStartTime (testPricingSymbolic.pricingSymbolicTests.testS3InvalidStartTime) ... ok
+testS4InvalidEndTime (testPricingSymbolic.pricingSymbolicTests.testS4InvalidEndTime) ... ok
+testS5IncompatibleTimeZones (testPricingSymbolic.pricingSymbolicTests.testS5IncompatibleTimeZones) ... ok
+testS6NonPositiveDuration (testPricingSymbolic.pricingSymbolicTests.testS6NonPositiveDuration) ... ok
+testS7BelowMinimumDuration (testPricingSymbolic.pricingSymbolicTests.testS7BelowMinimumDuration) ... ok
+testS8WholeHoursWithoutCap (testPricingSymbolic.pricingSymbolicTests.testS8WholeHoursWithoutCap) ... ok
+testS9WholeHoursWithCap (testPricingSymbolic.pricingSymbolicTests.testS9WholeHoursWithCap) ... ok
+
+----------------------------------------------------------------------
+Ran 11 tests in 0.007s
+
+OK
